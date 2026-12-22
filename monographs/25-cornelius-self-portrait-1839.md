@@ -1,0 +1,9 @@
+# 25 — Robert Cornelius (*Self-Portrait*, 1839)
+
+- **Profile Name:** `Cornelius — Self-Portrait (1839)`
+- **Historical Process:** Early American silver-plated copper daguerreotype — sensitized and exposed outdoors behind his family's lamp and chandelier shop on Chestnut Street, Philadelphia, using an improvised opera-glass lens (October/November 1839).
+- **Rule Broken:** Defied Daguerre's own assumption that portraiture was impractical due to long exposures—stepping in front of his own lens for minutes in raw autumn daylight to produce the earliest known deliberate photographic self-portrait.
+- **Reference:** *Self-Portrait* (Philadelphia, 1839; quarter-plate silvered copper daguerreotype, off-center candid posture).
+- **Lighting & Exposure:** Unmodified open-shade outdoor daylight with directional sky falloff across the face and shoulders; blue-sensitive silver-iodide rendering accentuates weathered skin, dark wool coats, and piercing eyes against a muted antique silver-bronze plate tone.
+- **Optical Translation Caveat:** Early improvised optics and pre-accelerator silver plates yielded softer tonal density and a slightly warmer oxidized silver-copper patina than gilded studio plates of the late 1840s. Adapted for desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 with honest spectral weighting and zero artificial edge tarnish or vignettes.
+- **Failure Mode:** Polished commercial beauty lighting, neutral sterile modern B&W contrast, or synthetic "vintage frame" overlays.

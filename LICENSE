@@ -1,0 +1,53 @@
+Photographers & Masters Profiles — Personal Use & Attribution License (All Rights Reserved)
+Copyright (c) 2026 Marco Suarez (@suarezmarco111). All Rights Reserved.
+
+Free access to this repository is NOT a relinquishment of copyright, authorship,
+or commercial rights. The author retains full ownership of all monographs,
+profile specifications, generator scripts, 3D LUT definitions, and Lightroom
+Enhanced Profiles (.xmp) contained in this project.
+
+================================================================================
+1. WHAT YOU MAY DO (FREE PERSONAL & CREATIVE USE)
+================================================================================
+- Download, install, and use the .xmp profiles and .cube LUTs in Adobe Lightroom,
+  Adobe Camera Raw, or NLE/color-grading software on your own photographs and
+  video footage.
+- Publish, exhibit, license, or sell photographs and videos that YOU capture and
+  grade using these profiles. The creative output of your camera remains 100%
+  yours.
+- Study, inspect, and run the Python generator scripts locally for personal
+  learning, calibration, or non-commercial archival study.
+- Quote brief excerpts of the monographs for educational discussion or review,
+  provided clear attribution is given to the author and this repository.
+
+================================================================================
+2. WHAT YOU MAY NOT DO (ALL COMMERCIAL & REDISTRIBUTION RIGHTS RESERVED)
+================================================================================
+Without prior written permission from the copyright holder, you may NOT:
+- Sell, sublicense, rent, or commercially exploit the profiles (.xmp), LUTs
+  (.cube), monographs, or generator scripts—whether standalone or bundled inside
+  any paid or promotional preset pack, course, app, plugin, or subscription.
+- Repackage, rebrand, mirror, or redistribute original or modified versions of
+  the profiles, LUTs, or monographs on preset marketplaces, social media links,
+  or public/private download repositories.
+- Strip, alter, or obscure copyright notices, authorship credits, or provenance
+  metadata (including crs:Copyright and crs:Description fields inside .xmp
+  files).
+- Ingest the monographs, profile math, or LUT tables into automated preset
+  generators, commercial datasets, or third-party look-cloning products.
+
+================================================================================
+3. PROVENANCE, TRADEMARKS & DISCLAIMER
+================================================================================
+- All monographs and tonal/spectral profiles are independent historical,
+  artistic, and educational studies inspired by published works of photography
+  and cinematography. This project is not affiliated with, endorsed by, or
+  sponsored by any photographer, cinematographer, estate, film studio, camera
+  manufacturer, or Adobe Inc.
+- "Adobe", "Lightroom", "Lightroom Classic", and "Camera Raw" are trademarks of
+  Adobe Inc.
+- THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED.
+
+For commercial licensing, collaboration, or redistribution inquiries, contact:
+Marco Suarez <suarezm@gwu.edu>

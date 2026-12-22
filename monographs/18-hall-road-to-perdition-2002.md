@@ -1,0 +1,9 @@
+# 18 — Conrad Hall (*Road to Perdition*, 2002)
+
+- **Profile Name:** `Hall — Road to Perdition (2002)`
+- **Director / Staging Context:** Sam Mendes (director/staging); credit rain-soaked Depression-era chiaroscuro, silhouette storytelling, and restrained cool-slate tonal poetry to Conrad L. Hall.
+- **Rule Broken:** Rejected brightly lit period nostalgia and exposition-heavy face illumination—using rain-streaked glass, lone streetlamps, and deep slate-blue/green shadow pools to conceal faces until the exact narrative beat demands revelation.
+- **Reference:** *Road to Perdition* (2002; Super 35mm spherical, 2.39:1 Scope aspect ratio).
+- **Lighting & Exposure:** Overcast winter daylight, rain-soaked nocturnal backlights, and single warm interior practicals carved out of deep steel-blue and slate-green shadow fields; meter to preserve wet specular highlights and quiet shadow texture without lifting midtones.
+- **Optical Translation Caveat:** Composed natively for 2.39:1 widescreen (Super 35mm extracted to Scope)—translates directly to Sirui 1.33x / CinemaScope 2.39:1 framing, where rain streaks, corridor frames-within-frames, and horizontal backlight shafts echo Hall's austere visual discipline.
+- **Failure Mode:** Warm sunny afternoon snapshots, evenly filled portraits, or over-brightened shadow recovery that erases silhouetted drama.

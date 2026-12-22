@@ -1,0 +1,10 @@
+# 28 — Bertha Wehnert-Beckmann (*Leipzig Studio Portraits*, c. 1848)
+
+- **Profile Name:** `Beckmann — Leipzig Studio Portraits (1848)`
+- **Authorship & Historical Context:** Bertha Wehnert-Beckmann (née Beckmann, 1815–1901) — recognized as Europe's first professional female daguerreotypist, directing major portrait studios in Leipzig (from 1843) and New York (1849–1851) and photographing figures including Clara and Robert Schumann, Franz Liszt, and Johannes Brahms.
+- **Historical Process:** Bromine-accelerated, gold-chloride-toned (Fizeau-gilded) studio daguerreotype on silvered copper.
+- **Rule Broken:** Broke both the gender barrier of early technical photography and the stiff, clinical stiffness of early studio sittings—combining rigorous chemical precision with dignified, psychologically calm portrait lighting under controlled skylight studios.
+- **Reference:** *Leipzig Studio Daguerreotypes* (c. 1845–1850; gold-toned studio portraiture).
+- **Lighting & Exposure:** Controlled studio skylight and north-window directional light with restrained shadow falloff; gold toning extends shadow depth and warms silver highlights into poised champagne-silver neutrality while blue-dominant halide sensitivity sculpts quiet facial structure.
+- **Optical Translation Caveat:** Mid-19th-century gilded studio plates balance luminous highlight clarity with deeper, richer blacks than 1838–39 mercury plates. On desktop RAW and Sirui 1.33x / CinemaScope 2.39:1, favor deliberate, unhurried portrait composition and quiet negative space rather than artificial "antique" distress.
+- **Failure Mode:** Flat frontal flash, overly warm sepia shifts, or harsh modern contrast that strips away midtone poise in skin and dark silk/wool attire.

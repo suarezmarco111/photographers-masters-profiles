@@ -1,0 +1,40 @@
+# Adobe Lightroom (`.xmp`) Enhanced Profiles
+
+Ready-to-import Lightroom Enhanced Profiles (`crs:PresetType="Look"`) compiled directly from `../scripts/build_xmp.py` using Adobe's DNG SDK `dng_rgb_table` binary format (`32×32×32` 16-bit sRGB 3D LUT, zlib-compressed, Adobe Base-85 encoded, MD5-verified, camera-agnostic, zero baked vignettes).
+
+**No Photoshop or Camera Raw required.**
+
+---
+
+## Quick Import into Adobe Lightroom
+
+### Lightroom Classic
+1. Open **Adobe Lightroom Classic** and switch to the **Develop** module (`D`).
+2. In the top menu bar, click **File → Import Develop Profiles and Presets…**.
+3. Select [`Masters_Lightroom_Profiles.zip`](Masters_Lightroom_Profiles.zip) (or select individual `.xmp` files in this folder) and click **Import**.
+4. Open the **Basic** panel → click the **Profile Browser** (four-squares icon next to *Profile*).
+5. Your profiles appear organized under two groups:
+   - **Masters — Origins of Photography** (`1826`–`1867`: Niépce through Cameron)
+   - **Masters — Anamorphic & CinemaScope** (`1919`–`2023`: Figueroa through van Hoytema)
+
+### Lightroom (Cloud / Desktop)
+1. Open **Adobe Lightroom**.
+2. In the top menu bar, click **File → Import Profiles & Presets…**.
+3. Select [`Masters_Lightroom_Profiles.zip`](Masters_Lightroom_Profiles.zip) and click **Import**.
+4. Open any photo → **Edit** panel → **Profile** → **Browse** to view both groups.
+
+---
+
+## Rebuilding & Verifying `.xmp` Profiles
+
+Run from any working directory using the repository `.venv`:
+
+```bash
+/Users/msuarez/Development/Visual/Profiles/.venv/bin/python \
+  /Users/msuarez/Development/Visual/Profiles/scripts/build_xmp.py --build --verify --zip
+```
+
+### Technical Guarantees Enforced by `--verify`
+- **XML & Metadata:** Strict XML validation, globally unique deterministic 32-char uppercase hex `crs:UUID`, `crs:PresetType="Look"`, `crs:CameraModelRestriction=""` (works on all cameras, RAW/DNG/TIFF/JPEG), `crs:SupportsAmount="True"` (`0`–`200%`, default `100%`).
+- **Spectral Preservation:** `crs:ConvertToGrayscale="False"` on all `mono` and `toned_mono` profiles so Lightroom passes intact RGB data into our panchromatic, orthochromatic, and 19th-century UV/blue halide lookup tables.
+- **Binary Round-Trip:** Decodes every `crs:Table_<MD5>` payload back through Adobe Base-85, zlib decompression, and 16-bit delta reconstruction, verifying exact MD5 match, sRGB primaries/gamma footer (`primaries=0, gamma=1, gamut=0`), neutral-axis monotonicity, primary R/G/B orientation, and `<= 0.5 LSB` (`7.63e-6`) fidelity against `scripts/build_lut.py`.

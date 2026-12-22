@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Generated large artifacts (deterministically rebuilt by scripts/build_lut.py and scripts/build_xmp.py)
+luts/*.cube
+lightroom-xmp/*.zip
