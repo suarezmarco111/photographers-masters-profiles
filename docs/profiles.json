@@ -1,0 +1,2525 @@
+{
+  "version": "1.4.0",
+  "lut_size": 33,
+  "strip_width": 1089,
+  "strip_height": 33,
+  "default_sample": "sample.jpg",
+  "profile_count": 50,
+  "parts": [
+    {
+      "title": "Part I — Origins of Photography (1826–1907)",
+      "summary": "Tonal and color interpretations in the spirit of early pre-orthochromatic, cyanotype, pinhole, platinum/palladium, and additive Autochrome processes—zero fake scratches, grain, blur, or vignettes.",
+      "profiles": [
+        {
+          "id": "23",
+          "slug": "niepce-view-from-le-gras-1826",
+          "name": "Niépce — View from the Window at Le Gras (1826)",
+          "attribution": "Nicéphore Niépce *(heliography on pewter)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/niepce-view-from-le-gras-1826.png",
+          "cube_file": "luts/Niepce_LeGras_1826_65pt.cube",
+          "monograph_path": "monographs/23-niepce-view-from-the-window-at-le-gras-1826.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "23 — Nicéphore Niépce (*View from the Window at Le Gras*, c. 1826)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Niépce — View from the Window at Le Gras (1826)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "Heliography — light-hardened bitumen of Judea coated on a polished pewter plate, washed with oil of lavender and white petroleum (Saint-Loup-de-Varennes, France, c. 1826–1827)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Produced the oldest surviving permanent camera photograph, proving that light itself could permanently fix a camera obscura image onto metal without a human draftsman's hand."
+              },
+              {
+                "label": "Reference",
+                "text": "*View from the Window at Le Gras* (*Point de vue du Gras*, c. 1826–1827; traditionally estimated at ~8 hours of daylight exposure across shifting sun angles, though modern conservation research suggests it may have been longer)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Bold architectural massing and broad sunlit-vs-shadowed planes (courtyards, rooftops, stone walls); relies on strong graphic geometry because heliography compresses extreme highlights and deep blacks into narrow metallic pewter relief."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Bitumen of Judea responds almost exclusively to UV and blue wavelengths, yielding a red-blind, low-contrast pewter-graphite tonality with no modern jet black or bright paper white. Adapted for desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 purely as a spectral and dynamic-range study—zero synthetic plate scratches, borders, or vignettes."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Fine-detail portraits, subtle midtone textures, or modern HDR clarity sliders that destroy heliographic metallic compression."
+              }
+            ],
+            "sources": [
+              "Harry Ransom Center, University of Texas at Austin, *Ransom Center and Getty Conservation Institute Host Symposium on the First Photograph and Beginnings of Photography* (2003): https://www.hrc.utexas.edu/press/releases/2003/at-first-light-symposium.html (supports: holding of Niépce's *View from the Window at Le Gras*, 1826/1827 dating, bitumen of Judea on pewter plate heliography, and conservation science)",
+              "Harry Ransom Center, University of Texas at Austin, *First Photograph To Travel To Europe For First Time in 50 Years* (2012): https://www.hrc.utexas.edu/press/releases/2012/first-photograph-to-travel.html (supports: provenance, pewter heliograph description, and historical significance as the earliest surviving camera photograph)"
+            ],
+            "note": "The traditional ~8-hour exposure figure is an historical estimate; modern conservation research suggests the exposure may have been longer."
+          }
+        },
+        {
+          "id": "24",
+          "slug": "daguerre-boulevard-du-temple-1838",
+          "name": "Daguerre — Boulevard du Temple (1838)",
+          "attribution": "Louis Daguerre *(un-gilded daguerreotype)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/daguerre-boulevard-du-temple-1838.png",
+          "cube_file": "luts/Daguerre_BoulevardDuTemple_1838_65pt.cube",
+          "monograph_path": "monographs/24-daguerre-boulevard-du-temple-1838.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "24 — Louis Daguerre (*Boulevard du Temple*, 1838)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Daguerre — Boulevard du Temple (1838)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "Early un-gilded daguerreotype — silver-plated copper sensitized with iodine vapor, developed over heated mercury, and fixed in hot concentrated common salt (sodium chloride; pre-dating Sir John Herschel's 1839 introduction of sodium thiosulfate and Fizeau's 1840 gold-chloride toning)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Cut exposure times from Niépce's multi-hour heliographs down to minutes—achieving astonishing microscopic optical sharpness and mirror-like tonal resolution on metal."
+              },
+              {
+                "label": "Reference",
+                "text": "*Boulevard du Temple* (Paris, 1838; ~7–10 minute exposure that erased moving street traffic while inadvertently recording the earliest known surviving photograph depicting human figures—a man having his boots shined)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Crisp outdoor architectural daylight with clear structural edges and high-frequency detail; expose cleanly to honor pure silver-iodide blue/UV response (bright skies, darkened warm brickwork, icy metallic silver highlights)."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Un-gilded 1838 silver-mercury amalgams carry a cool, mirror-sharp steel-silver sheen and complete red-blindness. Translating to desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 preserves the cool metallic silver curve and blue-dominant channel weights without faking tarnish edges or viewing-angle solarization."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Soft-focus atmospheric haze, warm sepia nostalgia tints (historically wrong for un-gilded daguerreotypes), or crushed flat shadows lacking silver micro-separation."
+              }
+            ],
+            "sources": [
+              "Victoria and Albert Museum, Louis Daguerre, *Historique et description des procédés du daguerréotype et du diorama* (Paris, 1839): https://collections.vam.ac.uk/item/O1761138 (supports: 1839 publication of Daguerre's silvered-copper mercury-developed daguerreotype process)",
+              "J. Paul Getty Museum, *The Silver Canvas: Daguerreotype Masterpieces from the J. Paul Getty Museum*: https://www.getty.edu/publications-reports/item/248QCZ (supports: Getty publication record on daguerreotype history via JSON-LD; JS-rendered page, does not cover *Boulevard du Temple* specifically)",
+              "*Smithsonian Magazine*, *Where Exactly Were the First Humans to Be Captured in a Photograph Standing?*: https://www.smithsonianmag.com/smart-news/where-exactly-were-the-first-humans-to-be-captured-in-a-photograph-standing-three-obsessed-filmmakers-solved-the-nearly-200-year-old-mystery-180989727/ (supports: 1838 *Boulevard du Temple* Parisian street context and shoe-shiner figures)",
+              "Wikipedia, *Boulevard du Temple (photograph)* (secondary): https://en.wikipedia.org/wiki/Boulevard_du_Temple_(photograph) (supports: secondary summary of 1838/1839 dating debate, estimated 7–10 minute exposure, and loss of the original plate in WWII)"
+            ],
+            "note": "Exact exposure duration (~7–10 minutes) is an historical estimate; scholars also note 1838 vs. early 1839 dating discussions."
+          }
+        },
+        {
+          "id": "25",
+          "slug": "cornelius-self-portrait-1839",
+          "name": "Cornelius — Self-Portrait (1839)",
+          "attribution": "Robert Cornelius *(early American daguerreotype)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/cornelius-self-portrait-1839.png",
+          "cube_file": "luts/Cornelius_SelfPortrait_1839_65pt.cube",
+          "monograph_path": "monographs/25-cornelius-self-portrait-1839.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "25 — Robert Cornelius (*Self-Portrait*, 1839)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Cornelius — Self-Portrait (1839)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "Early American silver-plated copper daguerreotype — sensitized and exposed outdoors behind his family's lamp and chandelier shop on Chestnut Street, Philadelphia, using an improvised opera-glass lens (October/November 1839)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Defied Daguerre's own assumption that portraiture was impractical due to long exposures—stepping in front of his own lens for minutes in raw autumn daylight to produce the earliest known deliberate photographic self-portrait."
+              },
+              {
+                "label": "Reference",
+                "text": "*Self-Portrait* (Philadelphia, 1839; approximate quarter-plate silvered copper daguerreotype, off-center candid posture)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Unmodified open-shade outdoor daylight with directional sky falloff across the face and shoulders; blue-sensitive silver-iodide rendering accentuates weathered skin, dark wool coats, and piercing eyes against a muted antique silver-bronze plate tone."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Early improvised optics and pre-accelerator silver plates yielded softer tonal density and a slightly warmer oxidized silver-copper patina than gilded studio plates of the late 1840s. Adapted for desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 with honest spectral weighting and zero artificial edge tarnish or vignettes."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Polished commercial beauty lighting, neutral sterile modern B&W contrast, or synthetic \"vintage frame\" overlays."
+              }
+            ],
+            "sources": [
+              "Library of Congress, *Timeless* blog, *Robert Cornelius and the First Selfie* (July 2022): https://blogs.loc.gov/loc/2022/07/robert-cornelius-and-the-first-selfie/ (supports: 1839 Philadelphia self-portrait daguerreotype holding at LoC, outdoor yard setting, and early portraiture context)",
+              "Art Institute of Chicago, Robert Cornelius, *Untitled (Portrait of a Girl)* (1841/42): https://www.artic.edu/artworks/249994/untitled-portrait-of-a-girl (supports: related 1841/42 Cornelius daguerreotype holding and medium; different portrait, not the 1839 self-portrait)",
+              "Wikipedia, *Robert Cornelius* (secondary): https://en.wikipedia.org/wiki/Robert_Cornelius (supports: biography, dates, lamp-making silvering background, and secondary exposure estimate)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "26",
+          "slug": "bayard-drowned-man-1840",
+          "name": "Bayard — Self-Portrait as a Drowned Man (1840)",
+          "attribution": "Hippolyte Bayard *(direct-positive salted paper)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/bayard-drowned-man-1840.png",
+          "cube_file": "luts/Bayard_DrownedMan_1840_65pt.cube",
+          "monograph_path": "monographs/26-bayard-self-portrait-as-a-drowned-man-1840.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "26 — Hippolyte Bayard (*Self-Portrait as a Drowned Man*, 1840)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Bayard — Self-Portrait as a Drowned Man (1840)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "Direct-positive salted paper — silver-chloride paper darkened by light, bathed in potassium iodide, and bleached directly into a unique positive print inside the camera (developed independently in 1839–1840)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Invented a direct-positive paper chemistry and created what is widely regarded as the first staged conceptual/narrative photographic self-portrait—protesting the French government's dismissal of his process in favor of Daguerre by staging his own fictional suicide."
+              },
+              {
+                "label": "Reference",
+                "text": "*Self-Portrait as a Drowned Man* (*Autoportrait en noyé*, October 1840; direct-positive salted paper print)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Still, sculptural open-air or studio daylight against matte plaster, stone, and fabric; direct-positive paper renders pale skin luminously while holding soft, lifted matte rag-paper shadows in cool taupe and lavender-ash grays."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Matte cotton-rag direct-positive prints never reach the deep specular blacks of daguerreotypes or glossy gelatin silver. Translating to desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 models the soft matte toe, blue-sensitive halide weights, and restrained bone-gray/lavender-ash paper chemistry without faking paper grain overlays."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Crushed glossy blacks, high-contrast street snap, or overly warm brown sepia toning (Bayard's direct positives sit distinctly cooler and paler than Talbot's salted paper prints)."
+              }
+            ],
+            "sources": [
+              "J. Paul Getty Museum, *Hippolyte Bayard: A Persistent Pioneer* exhibition: https://www.getty.edu/art/exhibitions/bayard/ (supports: Bayard's 1839–1840 direct-positive paper process, biography, and staged *Self-Portrait as a Drowned Man* context)",
+              "J. Paul Getty Museum, *Hippolyte Bayard* collection record: https://www.getty.edu/art/collection/person/103KH7 (supports: artist biography and direct-positive invention summary via JSON-LD; JS-rendered page)",
+              "Art Institute of Chicago, Hippolyte Bayard, *Rue Royale et Restes des Barricades de 1848*: https://www.artic.edu/artworks/23781/rue-royale-et-restes-des-barricades-de-1848 (supports: related 1848 Bayard paper-process holding; different photograph, not *Self-Portrait as a Drowned Man*)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "43",
+          "slug": "atkins-british-algae-cyanotype-1843",
+          "name": "Atkins — British Algae Cyanotype (1843)",
+          "attribution": "Anna Atkins *(cyanotype / Prussian blue ferricyanide)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/atkins-british-algae-cyanotype-1843.png",
+          "cube_file": "luts/Atkins_BritishAlgaeCyanotype_1843_65pt.cube",
+          "monograph_path": "monographs/43-atkins-british-algae-cyanotype-1843.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "43 — Anna Atkins (*Photographs of British Algae*, 1843)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Atkins — British Algae Cyanotype (1843)`"
+              },
+              {
+                "label": "Historical Process & Authorship Context",
+                "text": "**Cyanotype** (invented by Sir John Herschel in 1842—see `#30`—using UV-sensitive ferric ammonium citrate and **potassium ferricyanide** coated on matte cotton watercolor rag paper and washed in plain water to form insoluble **Prussian blue**). Anna Atkins used the process in October 1843 to publish *Photographs of British Algae: Cyanotype Impressions*, the first photographically illustrated book in history."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Proved that simple iron-salt contact photochemistry could replace fallible hand-drawn botanical engravings with scientifically exact, luminous Prussian-blue impressions."
+              },
+              {
+                "label": "Reference",
+                "text": "*Photographs of British Algae: Cyanotype Impressions* (1843–1853; contact cyanotypes on hand-coated rag paper)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "High-contrast graphic silhouettes, botanical forms, sunlit glass, architecture, and clear backlit shapes; UV/blue-dominant spectral response (`B >> R`) renders dark warm forms into deep matte Prussian blue while bright highlights lift cleanly to creamy cotton rag-paper white."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Interprets the UV/blue-leaning spectral emphasis, lifted matte rag shadow floor, and three-stop Prussian-blue tonal range (`#07152E` shadows → `#467DC3` midtones → cotton-paper highlights) without fake brush borders or paper textures. It is a tonal and color interpretation, not a physical reproduction of iron-salt photochemistry."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Busy low-contrast clutter with no strong light/dark silhouette separation, or glossy high-saturation edits that turn authentic matte Prussian blue into neon electric blue."
+              }
+            ],
+            "sources": [
+              "Science Museum Group Collection, Anna Atkins, *Booklet of 'Photographs of British Algae: Cyanotype Impressions'* (1843–1853): https://collection.sciencemuseumgroup.org.uk/objects/co17028/booklet-of-photographs-of- (supports: *Photographs of British Algae: Cyanotype Impressions* holding, 1843–1853 date range, and cyanotype photogram process)",
+              "Science Museum Group Collection, *Anna Atkins* biography: https://collection.sciencemuseumgroup.org.uk/people/cp113991/anna-atkins (supports: biographical dates 1799–1871, botanical illustration background, and connection to Sir John Herschel's cyanotype process)",
+              "Victoria and Albert Museum, Anna Atkins, *Dandelion (Taraxacum Officinale)* (ca. 1854): https://collections.vam.ac.uk/item/O82810 (supports: related ca. 1854 Atkins cyanotype print holding and medium; different botanical plate from *British Algae*)",
+              "J. Paul Getty Museum, *Anna Atkins* collection record: https://www.getty.edu/art/collection/person/103KDM (supports: artist biography and botanical cyanotype summary via JSON-LD; JS-rendered page)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "27",
+          "slug": "talbot-the-open-door-1844",
+          "name": "Talbot — The Open Door (1844)",
+          "attribution": "William Henry Fox Talbot *(calotype / salted paper)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/talbot-the-open-door-1844.png",
+          "cube_file": "luts/Talbot_TheOpenDoor_1844_65pt.cube",
+          "monograph_path": "monographs/27-talbot-the-open-door-1844.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "27 — William Henry Fox Talbot (*The Open Door*, 1844)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Talbot — The Open Door (1844)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "Calotype (Talbotype) paper negative contact-printed onto salted cotton-rag paper — establishing the negative-to-positive reproducible architecture that underpinned photography for the next 160 years."
+              },
+              {
+                "label": "Reference",
+                "text": "*The Open Door* (Plate VI of *The Pencil of Nature*, 1844; Lacock Abbey, England)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected unique, unreproducible metal plates in favor of paper negatives—embracing the soft, velvety tonal breadth of light passing through rag paper fibers and elevating humble vernacular subjects (a broom, a lantern, a stone doorway) into Dutch-master light studies."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Strong raking sunlit exteriors contrasting against deep sheltered interior doorways; blue-sensitive salted paper renders warm wood and stone deeply while holding velvety chestnut-russet shadows and creamy rag-paper highlights."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Contact-printing through a paper negative naturally softened fine edges and limited black density to matte rag absorption. Adapted for desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 as a warm russet-umber salted-paper tonal study—keep lens optics honest rather than adding digital blur or faux paper textures."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "High-clarity sharpening, modern jet-black glossy contrast, or garish orange \"sepia filter\" oversaturation."
+              }
+            ],
+            "sources": [
+              "J. Paul Getty Museum, William Henry Fox Talbot, *The Open Door*: https://www.getty.edu/art/collection/object/104KW3 (supports: *The Open Door* holding and *The Pencil of Nature* (1844–46) context via JSON-LD; JS-rendered page)",
+              "Victoria and Albert Museum, William Henry Fox Talbot, *The Open Door*: https://collections.vam.ac.uk/item/O1387993 (supports: *The Open Door* collection record, salted paper print from calotype negative, and date)",
+              "Victoria and Albert Museum, *William Henry Fox Talbot — Explore the Collections*: https://www.vam.ac.uk/collections/william-henry-fox-talbot (supports: calotype negative-positive paper process overview and historical biography)",
+              "Smith College Museum of Art, *The Open Door*: https://scma.smith.edu/blog/open-door (supports: Plate VI of *The Pencil of Nature*, April 1844 / 1843 dating, salted paper print medium, and Lacock Abbey subject)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "28",
+          "slug": "beckmann-leipzig-studio-1848",
+          "name": "Beckmann — Leipzig Studio Portraits (1848)",
+          "attribution": "Bertha Wehnert-Beckmann *(gold-toned daguerreotype)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/beckmann-leipzig-studio-1848.png",
+          "cube_file": "luts/Beckmann_LeipzigStudio_1848_65pt.cube",
+          "monograph_path": "monographs/28-beckmann-leipzig-studio-portraits-1848.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "28 — Bertha Wehnert-Beckmann (*Leipzig Studio Portraits*, c. 1848)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Beckmann — Leipzig Studio Portraits (1848)`"
+              },
+              {
+                "label": "Authorship & Historical Context",
+                "text": "Bertha Wehnert-Beckmann (née Beckmann, 1815–1901) — recognized as Germany's first professional female photographer and one of Europe's earliest daguerreotypists, directing major portrait studios in Leipzig (from 1843) and New York (1849–1851) and photographing prominent cultural figures including Clara Schumann and Johannes Brahms."
+              },
+              {
+                "label": "Historical Process",
+                "text": "Bromine-accelerated, gold-chloride-toned (Fizeau-gilded) studio daguerreotype on silvered copper."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Broke both the gender barrier of early technical photography and the stiff, clinical stiffness of early studio sittings—combining rigorous chemical precision with dignified, psychologically calm portrait lighting under controlled skylight studios."
+              },
+              {
+                "label": "Reference",
+                "text": "*Leipzig Studio Daguerreotypes* (c. 1845–1850; gold-toned studio portraiture)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Controlled studio skylight and north-window directional light with restrained shadow falloff; gold toning extends shadow depth and warms silver highlights into poised champagne-silver neutrality while blue-dominant halide sensitivity sculpts quiet facial structure."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Mid-19th-century gilded studio plates balance luminous highlight clarity with deeper, richer blacks than 1838–39 mercury plates. On desktop RAW and Sirui 1.33x / CinemaScope 2.39:1, favor deliberate, unhurried portrait composition and quiet negative space rather than artificial \"antique\" distress."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat frontal flash, overly warm sepia shifts, or harsh modern contrast that strips away midtone poise in skin and dark silk/wool attire."
+              }
+            ],
+            "sources": [
+              "Swiss National Museum, *Franziska Möllinger – Switzerland's first female photographer* (Sept 2025): https://blog.nationalmuseum.ch/en/2025/09/switzerlands-first-female-photographer/ (supports: historical context for early European female daguerreotypists in the 1840s alongside Wehnert-Beckmann; primary subject is Franziska Möllinger)",
+              "Hundred Heroines, *Bertha Wehnert-Beckmann*: https://hundredheroines.org/featured/bertha-wehnert-beckmann-2/ (supports: Leipzig studio history, 1840s daguerreotype and later paper-print practice, and biography)",
+              "Wikipedia, *Bertha Beckmann* (secondary): https://en.wikipedia.org/wiki/Bertha_Wehnert-Beckmann (supports: biographical dates, Leipzig and New York studios, and secondary sitter references)"
+            ],
+            "note": "Sitter credits for Clara Schumann and Johannes Brahms are drawn from secondary institutional profiles rather than a primary Leipzig studio ledger."
+          }
+        },
+        {
+          "id": "29",
+          "slug": "southworth-hawes-boston-skylight-1850",
+          "name": "Southworth & Hawes — Boston Skylight Portraits (1850)",
+          "attribution": "Albert Sands Southworth & Josiah Johnson Hawes *(whole-plate daguerreotype)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/southworth-hawes-boston-skylight-1850.png",
+          "cube_file": "luts/SouthworthHawes_BostonSkylight_1850_65pt.cube",
+          "monograph_path": "monographs/29-southworth-hawes-boston-skylight-portraits-1850.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "29 — Southworth & Hawes (*Boston Skylight Portraits*, c. 1850)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Southworth & Hawes — Boston Skylight Portraits (1850)`"
+              },
+              {
+                "label": "Authorship & Historical Context",
+                "text": "Albert Sands Southworth and Josiah Johnson Hawes — Boston whole-plate daguerreotype studio (founded 1843), famed for both expressive fine-art portraiture and the landmark 1847 Massachusetts General Hospital early ether surgery daguerreotypes."
+              },
+              {
+                "label": "Historical Process",
+                "text": "Whole-plate (6.5×8.5\") accelerated, heavily gold-toned daguerreotype exposed beneath a massive north-facing skylight with movable curtains and reflectors."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected assembly-line, head-clamped commercial daguerreotypy—shooting large whole-plate formats under dramatic directional skylight to capture expressive character, gestural immediacy, and pioneering clinical documentary realism."
+              },
+              {
+                "label": "Reference",
+                "text": "*Boston Whole-Plate Skylight Portraits* (c. 1847–1855) and *Early Operation under Ether* (Massachusetts General Hospital, 1847)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "High directional skylight carving crisp chiaroscuro across brow, cheek, and collar with sculptural shadow depth; peak whole-plate gilding yields pearlescent neutral-silver highlights and the richest, deepest dark tones of the daguerreotype era."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Whole-plate large-format Petzval optics produced extraordinary central clarity with natural depth falloff. Translating to desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 preserves the sculpted skylight tonal curve and pearlescent silver-gold scale without baking lens blur or oval studio mats."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat even shadow fill, washed-out gray blacks, or artificial sepia warmth that erases the pearlescent metallic authority of whole-plate daguerreotypy."
+              }
+            ],
+            "sources": [
+              "J. Paul Getty Museum, Southworth & Hawes, *Early Operation Using Ether for Anesthesia* (1847): https://www.getty.edu/art/collection/object/1040HZ (supports: 1847 Massachusetts General Hospital ether-operation daguerreotype holding and context via JSON-LD; JS-rendered page)",
+              "Harvard Medical Library / Countway Center for the History of Medicine, *Photographs of Early Anesthesia Operations*: https://collections.countway.harvard.edu/onview/exhibits/show/introduction/mgh-anesthesia-statistics/ether-anesthesia-photographs (supports: Southworth & Hawes's early MGH ether-anesthesia daguerreotypes and medical documentation history)",
+              "Art Institute of Chicago, Southworth & Hawes, *Untitled (A Woman in Bonnet and Shawl, with her Seated Son)* (c. 1850): https://www.artic.edu/artworks/241942/untitled-a-woman-in-bonnet-and-shawl-with-her-seated-son (supports: related c. 1850 Boston studio daguerreotype holding and medium)",
+              "Paul S. Russell, MD Museum of Medical History and Innovation (MGH), *The Ether Dome*: https://www.russellmuseum.org/ether-dome/ (supports: MGH Ether Dome amphitheater skylight architecture and 1846–1847 medical history)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "30",
+          "slug": "cameron-sir-john-herschel-1867",
+          "name": "Cameron — Sir John Herschel (1867)",
+          "attribution": "Julia Margaret Cameron *(wet-plate collodion albumen)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/cameron-sir-john-herschel-1867.png",
+          "cube_file": "luts/Cameron_SirJohnHerschel_1867_65pt.cube",
+          "monograph_path": "monographs/30-cameron-sir-john-herschel-1867.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "30 — Julia Margaret Cameron (*Sir John Herschel*, 1867)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Cameron — Sir John Herschel (1867)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "Wet-plate collodion glass negative contact-printed onto gold-toned albumen paper (Cameron worked primarily at her home studio, Dimbola Lodge, Freshwater, Isle of Wight, while photographing Herschel at his estate in Kent)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Defied Victorian photographic societies' obsession with clinical, edge-to-edge sharpness and polite distance—bringing massive long-focus brass lenses (Jamin / Dallmeyer Rapid Rectilinear) right into intimate close-up, embracing shallow optical focus, long soulful exposures, and Rembrandt chiaroscuro."
+              },
+              {
+                "label": "Reference",
+                "text": "*Sir John Herschel* (April 1867, photographed at Herschel's home, Collingwood, in Kent, England; wet-plate collodion albumen print from a large-format approx. 12×15\" glass negative)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Dramatic dark-studio single-source skylight emerging from deep darkness (chiaroscuro head-and-shoulders staging); wet-plate collodion's blue/UV sensitivity carves deep sculptural lines in weathered faces while white hair and brow catch warm antique ivory albumen highlights against rich plum-chocolate shadows."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Cameron's signature softness came from genuine optical physics—large-format brass lenses shot wide open at close focus—never from post-processing blur. This LUT models strictly the wet-plate spectral weighting and gold-toned albumen print curve/tonality; pair with wide-open fast glass or vintage optics rather than digital blur filters."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Bright even studio backgrounds, harsh modern clinical sharpening, or lifted flat midtones that destroy the luminous emergence from dark albumen shadow."
+              }
+            ],
+            "sources": [
+              "Science Museum Group Collection, Julia Margaret Cameron, *Sir John Herschel* (April 1867): https://collection.sciencemuseumgroup.org.uk/objects/co8537729/sir-john-herschel (supports: April 1867 date, albumen print from wet collodion negative, and *Herschel Album* provenance)",
+              "Science Museum Group Collection, *The Herschel Album*: https://collection.sciencemuseumgroup.org.uk/objects/co204075/the-herschel-album (supports: 1864–1867 album of 94 portraits dedicated by Cameron to Sir John Herschel)",
+              "J. Paul Getty Museum, Julia Margaret Cameron, *J.F.W. Herschel*: https://www.getty.edu/art/collection/object/104G0S (supports: holding and Cameron/Herschel biographical context via JSON-LD; JS-rendered page)",
+              "Victoria and Albert Museum, Julia Margaret Cameron, *John Frederick William Herschel*: https://collections.vam.ac.uk/item/O1433643 (supports: 1867 portrait holding, wet collodion / albumen print medium, and soft-focus artistic context)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "44",
+          "slug": "davison-the-onion-field-1890",
+          "name": "Davison — The Onion Field (1890)",
+          "attribution": "George Davison *(lensless pinhole / matte tonal approximation)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/davison-the-onion-field-1890.png",
+          "cube_file": "luts/Davison_TheOnionField_1890_65pt.cube",
+          "monograph_path": "monographs/44-davison-the-onion-field-1890.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "44 — George Davison (*The Onion Field*, 1890)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Davison — The Onion Field (1890)`"
+              },
+              {
+                "label": "Historical Process & Optical Context",
+                "text": "**Lensless pinhole photography** (a tiny aperture replacing glass optics) exposed onto an 1890s dry plate and printed on rough matte paper; Davison's *The Onion Field* (*An Old Farmstead*, 1890) won a medal at the Photographic Society of Great Britain's annual exhibition, sparking the Pictorialist debate against clinical sharpness."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Abandoned glass lenses entirely—proving that lensless diffraction, soft overall definition, and rough matte printing could render a humble rural field with atmospheric, painterly calm."
+              },
+              {
+                "label": "Reference",
+                "text": "*The Onion Field* (originally exhibited as *An Old Farmstead*, 1890; lensless pinhole photograph)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Quiet open landscapes, still water, architecture, and slow-moving clouds or figures where long exposure integrates motion into soft tonal breath. Long pinhole exposures encounter the **Schwarzschild effect** (reciprocity failure—a progressive loss of effective emulsion sensitivity as exposure lengthens); this profile does not simulate physical reciprocity failure, instead applying a soft-shoulder, low-contrast matte tone curve as a tonal approximation."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "A 3D LUT cannot—and should not—fake lensless diffraction blur or pinhole corner falloff (`cos⁴θ` vignetting). This profile offers an orthochromatic-leaning tonal interpretation with a muted matte curve; pair with an actual pinhole optic (`f/128`–`f/256`) or unhurried long-exposure tripod work."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "High-clarity digital sharpening, fast frozen street-action snapshots, or fake radial vignettes pasted over sharp modern autofocus glass."
+              }
+            ],
+            "sources": [
+              "National Science and Media Museum, Colin Harding, *O is for... The Onion Field and the great 'fuzzy' photography debate* (Mar 5, 2014): https://blog.scienceandmediamuseum.org.uk/a-z-of-photography-george-davison-pictorialism-vs-straight-photography/ (supports: 1890 pinhole exposure, *The Onion Field* / *An Old Farmstead* history, and the Pictorialism vs. straight-photography debate)",
+              "Philadelphia Museum of Art, George Davison, *The Onion Field* (1890, 1907 photogravure): https://www.philamuseum.org/objects/137346 (supports: 1890 negative date, 1907 photogravure print medium, and holding)",
+              "Victoria and Albert Museum, George Davison, *The Onion Field*: https://collections.vam.ac.uk/item/O1772603 (supports: collection record, title, and process holding)",
+              "J. Paul Getty Museum, George Davison, *The Onion Field* (1890, printed 1907): https://www.getty.edu/art/collection/object/109PP9 (supports: holding and title/date via JSON-LD; JS-rendered page)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "45",
+          "slug": "stieglitz-winter-fifth-avenue-1893",
+          "name": "Stieglitz — Winter, Fifth Avenue (1893)",
+          "attribution": "Alfred Stieglitz *(platinum/palladium tonal interpretation)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/stieglitz-winter-fifth-avenue-1893.png",
+          "cube_file": "luts/Stieglitz_WinterFifthAvenue_1893_65pt.cube",
+          "monograph_path": "monographs/45-stieglitz-winter-fifth-avenue-1893.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "45 — Alfred Stieglitz (*Winter — Fifth Avenue*, 1893)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Stieglitz — Winter, Fifth Avenue (1893)`"
+              },
+              {
+                "label": "Historical Process & Darkroom Craft",
+                "text": "This profile is a tonal interpretation modeled on **platinum / palladium (`Platinotype`)** prints hand-coated onto matte cotton rag paper, which embed noble metal into paper fibers without a glossy gelatin layer to yield an unusually long, luminous neutral-warm midtone scale. Historically, *Winter — Fifth Avenue* is best known through **photogravure** reproductions (published in *Camera Notes* in 1897 and later in *Camera Work*) rather than a single canonical platinum print."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Stood for three hours in a howling New York blizzard with a handheld 4×5 detective camera—defying studio tripod orthodoxy to prove adverse weather and raw street motion belonged in fine-art photography."
+              },
+              {
+                "label": "Reference",
+                "text": "*Winter — Fifth Avenue* (photographed February 22, 1893; best known historically via photogravure editions in *Camera Notes*, 1897, and later in *Camera Work*; modeled here as a platinum/palladium tonal interpretation)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Overcast snow, mist, fog, rain, shaded stone, and subtle atmospheric light where subtle tonal separation from delicate pale highlights through open shadows matters far more than jet-black glossy contrast; matte rag paper anchors shadows at an open velvety charcoal floor rather than shiny mirror black."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Interprets the open shadow floor, extended matte midtone scale, and subtle warm-ivory rag highlight patina associated with platinum/palladium prints. Do not crush the black slider downstream or add glossy digital contrast—let the midtone scale breathe."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Harsh direct flash, high-contrast \"soot and chalk\" curves, or heavy brown sepia shifts (palladium warmth is a whisper of ivory/champagne in rag highlights, never brown)."
+              }
+            ],
+            "sources": [
+              "San Francisco Museum of Modern Art (SFMOMA), *Alfred Stieglitz* artist collection: https://www.sfmoma.org/artist/Alfred_Stieglitz/ (supports: artist biography, 1864–1946 dates, and SFMOMA collection overview; does not cover *Winter, Fifth Avenue* specifically)",
+              "Wikipedia, *Alfred Stieglitz* (secondary): https://en.wikipedia.org/wiki/Alfred_Stieglitz (supports: secondary summary of *Winter, Fifth Avenue* (1893), hand-held snowstorm shooting, *Camera Notes* / *Camera Work* photogravures, and Pictorialist context)"
+            ],
+            "note": "Exact *Camera Work* issue year for *Winter, Fifth Avenue* was not independently verified from a primary issue; no open museum object page specifically for *Winter, Fifth Avenue* was reachable in this session (Met and MoMA HTML pages returned HTTP 403)."
+          }
+        },
+        {
+          "id": "46",
+          "slug": "lumiere-autochrome-1907",
+          "name": "Lumière — Autochrome (1907)",
+          "attribution": "Auguste & Louis Lumière *(additive dyed potato-starch color)*",
+          "mode": "Color (Autochrome)",
+          "lut_png": "luts/lumiere-autochrome-1907.png",
+          "cube_file": "luts/Lumiere_Autochrome_1907_65pt.cube",
+          "monograph_path": "monographs/46-lumiere-autochrome-1907.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "46 — Auguste & Louis Lumière (*Autochrome Lumière*, 1907)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Lumière — Autochrome (1907)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "**Autochrome Lumière** (patented 1903, released commercially 1907) — the **first practical color photographic process in history**. A glass plate coated with a microscopic additive mosaic of potato-starch grains dyed **red-orange, green, and violet-blue** (with carbon black filling the interstices) over a panchromatic silver emulsion, viewed by transmitted light."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Brought true single-exposure color photography out of theoretical physics labs a quarter-century before three-strip Technicolor (1932) and nearly three decades before Kodachrome film (1935)—yielding unmistakable Impressionist color harmony."
+              },
+              {
+                "label": "Reference",
+                "text": "Early *Autochrome Lumière* glass-plate studies (1907–1914; including the Lumière brothers' garden plates and Albert Kahn's *Archives de la Planète*)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Sunlit gardens, portraits in open daylight shade, floral/botanical color, and warm stone architecture; the profile softens bright primaries into muted dusty rose-reds, sage greens, softened slate-blues, and warm antique ivory highlights."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Real Autochrome plates display visible dyed starch-grain pointillism under magnification; honoring this catalog's zero-fake-overlay rule, this profile offers a tonal and color interpretation in the spirit of Autochrome's muted palette and compressed glass-plate latitude—not a physical reproduction of dyed starch-filter transmittance, and with no synthetic grain or vignette."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "High-saturation modern neon signage, harsh digital contrast/clarity boosts, or cool sterile clinical white balance."
+              }
+            ],
+            "sources": [
+              "National Science and Media Museum, *History of the autochrome* (June 5, 2009): https://blog.scienceandmediamuseum.org.uk/autochromes-the-dawn-of-colour-photography/ (supports: Lumière brothers' 1903 patent, 1907 commercial release, and dyed potato-starch mosaic screen process)",
+              "Art Institute of Chicago, *The Alfred Stieglitz Collection — Autochrome*: https://archive.artic.edu/stieglitz/autochrome/ (supports: 1907–1934 era, orange-red/green/violet-blue starch-grain additive color screen, and glass-plate transparency format)",
+              "University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Autochrome*: https://filmcolors.org/timeline-entry/1336/ (supports: detailed technical history of the Autochrome additive color screen process)",
+              "Victoria and Albert Museum, *Lumiere Autochrome Starch Grain Magnified*: https://collections.vam.ac.uk/item/O1679430 (supports: physical starch-grain mosaic microstructure holding)"
+            ],
+            "note": null
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part II — Darkroom, Landscape & Cibachrome (1866–1995)",
+      "summary": "Classic darkroom silver gelatin & selenium toning, American West conservation landscapes, *New Topographics* / New Color clarity, and silver dye-bleach **Cibachrome (Ilfochrome)** fine-art color.",
+      "profiles": [
+        {
+          "id": "31",
+          "slug": "adams-moonrise-hernandez-1941",
+          "name": "Adams — Moonrise, Hernandez (1941)",
+          "attribution": "Ansel Adams *(Zone System; selenium-toned silver gelatin)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/adams-moonrise-hernandez-1941.png",
+          "cube_file": "luts/Adams_MoonriseHernandez_1941_65pt.cube",
+          "monograph_path": "monographs/31-adams-moonrise-hernandez-1941.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "31 — Ansel Adams (*Moonrise, Hernandez, New Mexico*, 1941)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Adams — Moonrise, Hernandez (1941)`"
+              },
+              {
+                "label": "Historical Process & Darkroom Craft",
+                "text": "Ansel Adams is best known for black-and-white large-format photography: 8×10 panchromatic sheet film (Korona View, Cooke Series XV), Zone System pre-visualization, optical Wratten filtration, negative intensification, and **Kodak Rapid Selenium-toned glossy fiber silver gelatin** prints. In *Examples: The Making of Forty Photographs*, Adams documented shooting *Moonrise, Hernandez* (1941) through a **Wratten No. 15 (G) deep yellow-orange filter** and deepening the twilight sky further during later selenium-intensified darkroom printing (while using deeper red filters such as Wratten #25/#29 on other dark-sky landscapes)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected passive snapshot metering and Pictorialist soft-focus sentimentality—codifying the **Zone System** so exposure, development, and selenium darkroom toning act as a musical score spanning pure Zone I obsidian skies to luminous Zone IX cloud/moon highlights."
+              },
+              {
+                "label": "Reference",
+                "text": "*Moonrise, Hernandez, New Mexico* (November 1, 1941; later selenium-intensified exhibition prints where the twilight sky drops to deep obsidian while white adobe crosses and distant Sangre de Cristo snowbanks glow)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "High-contrast directional sunlight raking across stone, cloud, snow, or desert horizon against clear sky; place key shadow texture cleanly in Zone III and protect highlight micro-detail in Zone VIII so selenium D-max depth has an anchor."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Large-format 8×10 negative resolution and deep `f/32`–`f/64` optical depth cannot be fabricated by a LUT. To reproduce Adams's dark-sky separation in a single profile step without local dodging/burning, this LUT models a **Wratten No. 25 (A) deep red filter** class (Kodak Publication No. B-3: negligible transmittance ≤ 580 nm, 50% at 600 nm, >82% ≥ 620 nm) with sRGB opponent blue compensation (`1.08 R, 0.04 G, -0.12 B`), paired with a full-scale Zone S-curve and subtle cool-aubergine selenium D-max toning—zero artificial vignettes or fake grain."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat midday overcast light with no directional shadow anchor, clipped featureless highlights, or warm brown sepia toning (historically wrong for Adams's cool-neutral selenium silver prints). Note also the optical trade-off of deep red filtration: as with a physical red filter, this model sends very saturated blues to near black and renders skin tones and warm stone very light."
+              }
+            ],
+            "sources": [
+              "J. Paul Getty Museum, Ansel Adams, *Moonrise, Hernandez, New Mexico*: https://www.getty.edu/art/collection/object/104EHH (supports: holding, title, and curatorial context via JSON-LD; JS-rendered page)",
+              "San Francisco Museum of Modern Art (SFMOMA), Ansel Adams, *Moonrise, Hernandez, New Mexico*: https://www.sfmoma.org/artwork/83.257/ (supports: 1941 negative date, gelatin silver print medium, dimensions, and holding)",
+              "Victoria and Albert Museum, Ansel Adams, *Moonrise, Hernandez, New Mexico, 1941*: https://collections.vam.ac.uk/item/O1103652 (supports: 1941 date, gelatin silver print medium, and collection record)",
+              "Eastman Kodak, *Special Dye Color Filters* (Wratten 2 #21 technical data sheet): https://www.kodak.com/content/products-brochures/Film/Special-Dye-Color-Filters-W2-21.pdf (supports: Kodak Wratten optical filter spectral density reference; does not document Adams's specific 1941 exposure log)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "32",
+          "slug": "weston-pepper-no-30-1930",
+          "name": "Weston — Pepper No. 30 (1930)",
+          "attribution": "Edward Weston *(Group f/64; 8×10 contact silver gelatin)*",
+          "mode": "Mono",
+          "lut_png": "luts/weston-pepper-no-30-1930.png",
+          "cube_file": "luts/Weston_PepperNo30_1930_65pt.cube",
+          "monograph_path": "monographs/32-weston-pepper-no-30-1930.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "32 — Edward Weston (*Pepper No. 30*, 1930)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Weston — Pepper No. 30 (1930)`"
+              },
+              {
+                "label": "Historical Process & Darkroom Craft",
+                "text": "8×10 view camera sheet film **contact-printed** directly onto glossy silver gelatin paper (zero enlargement, zero cropping; co-founder of Group f/64, 1932)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected Pictorialist soft-focus lenses, textured art papers, and darkroom manipulation—proving that straight, edge-to-edge sharp contact printing with an unbroken midtone silver scale turns an ordinary bell pepper, shell, or sand dune into monumental sculpture."
+              },
+              {
+                "label": "Reference",
+                "text": "*Pepper No. 30* (1930; gelatin silver contact print from a negative made August 2, 1930, in Carmel, California, in fading natural light — commonly described in secondary accounts as a long exposure inside a tin funnel reflector, with reported durations ranging from six minutes to several hours across Weston's 1930 pepper studies)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Continuous, wrapping directional natural light (north window, open shade, low sun on dunes/rock) that creates uninterrupted tonal transitions across open shadows through luminous highlights; avoid harsh flash or dead shadow clipping."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Strictly achromatic (`R == G == B`) full-scale panchromatic silver curve prioritizing supple, sculpted midtone gradation over aggressive black/white crunch. Pair with stopped-down crisp optics and disciplined composition—no cropping rescue or fake clarity sliders."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Busy cluttered backgrounds, harsh direct flash, or over-contrasted \"street grit\" curves that compress Weston's luminous midtone modeling into chalk and soot."
+              }
+            ],
+            "sources": [
+              "San Francisco Museum of Modern Art (SFMOMA), Edward Weston, *Pepper No. 30* (1930): https://www.sfmoma.org/artwork/39.208/ (supports: holding, 1930 date, gelatin silver print medium, dimensions, and August 8, 1930 *Daybooks* audio transcript noting the negative made Saturday, August 2, 1930, in failing light; does not mention exposure duration or tin funnel)",
+              "J. Paul Getty Museum, Edward Weston, *[Pepper]* (1930): https://www.getty.edu/art/collection/object/104EAN (supports: related Weston pepper print holding and still-life context via JSON-LD; different print, JS-rendered page)"
+            ],
+            "note": "Exposure duration (the commonly cited six-minute figure vs. later multi-hour family recollections) and the tin funnel reflector setup were not verified from a primary text of Weston's *Daybooks* read in this session."
+          }
+        },
+        {
+          "id": "33",
+          "slug": "watkins-yosemite-valley-1866",
+          "name": "Watkins — Yosemite Valley (1866)",
+          "attribution": "Carleton Watkins *(mammoth-plate wet collodion albumen)*",
+          "mode": "Toned Mono",
+          "lut_png": "luts/watkins-yosemite-valley-1866.png",
+          "cube_file": "luts/Watkins_YosemiteValley_1866_65pt.cube",
+          "monograph_path": "monographs/33-watkins-yosemite-valley-1866.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "33 — Carleton Watkins (*Yosemite Valley*, 1866)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Watkins — Yosemite Valley (1866)`"
+              },
+              {
+                "label": "Historical Process & Conservation Context",
+                "text": "18×22\" **mammoth-plate wet-plate collodion** glass negatives coated and developed inside a mule-packed darkroom tent, contact-printed onto gold-toned albumen paper. Watkins's 1861 Yosemite mammoth plates directly influenced Congress and President Lincoln to sign the landmark **1864 Yosemite Grant**—the foundation of American wilderness conservation."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Carried a giant 18×22\" glass-plate camera up uncharted Sierra cliffs to compose monumental, balanced wilderness architecture—proving photography could shape national conservation policy, not merely document curiosities."
+              },
+              {
+                "label": "Reference",
+                "text": "*Yosemite Valley from the Best General View* (1866; mammoth-plate albumen print)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Clear morning or late-afternoon mountain sun carving massive granite cliffs and valley mist; wet-plate collodion's blue/UV sensitivity naturally lifts distant valley haze into luminous silver-cream aerial perspective while foreground pines anchor deeply in warm umber albumen shadow."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Blue/UV-dominant spectral response (`B >> R`) renders clear blue mountain skies bright and misty rather than dark-filtered (the exact inverse of Ansel Adams's 20th-century red-filtered skies!). Modeled strictly via spectral sensitivity, aerial-haze latitude, and warm gold-toned landscape albumen chemistry—zero fake plate borders or scratches."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Applying heavy dehaze/clarity sliders that erase atmospheric perspective, or expecting dark dramatic red-filtered skies from a pre-orthochromatic wet-plate emulsion."
+              }
+            ],
+            "sources": [
+              "J. Paul Getty Museum, Carleton Watkins, *[Yosemite Valley from the Best General View]*: https://www.getty.edu/art/collection/object/104EEP (supports: holding, Yosemite subject, and mammoth-plate context via JSON-LD; JS-rendered page)",
+              "San Francisco Museum of Modern Art (SFMOMA), *Carleton Watkins: The Art of Perception*: https://www.sfmoma.org/exhibition/carleton-watkins/ (supports: retrospective exhibition framing and Watkins's 19th-century Western landscape significance)",
+              "San Francisco Museum of Modern Art (SFMOMA), *Carleton E. Watkins* artist profile: https://www.sfmoma.org/artist/Carleton_E._Watkins/ (supports: biography, 1829–1916 dates, Yosemite mammoth-plate wet-collodion work, and conservation legacy)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "34",
+          "slug": "porter-glen-canyon-1962",
+          "name": "Porter — Glen Canyon (1962)",
+          "attribution": "Eliot Porter *(Kodak Dye Transfer conservation color)*",
+          "mode": "Color",
+          "lut_png": "luts/porter-glen-canyon-1962.png",
+          "cube_file": "luts/Porter_GlenCanyon_1962_65pt.cube",
+          "monograph_path": "monographs/34-porter-glen-canyon-1962.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "34 — Eliot Porter (*Glen Canyon*, 1962)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Porter — Glen Canyon (1962)`"
+              },
+              {
+                "label": "Historical Process & Conservation Context",
+                "text": "4×5 color transparencies (primarily **Ektachrome** by the 1960s, following earlier 1940s work on 4×5 Kodachrome) printed personally in his darkroom via the painstaking three-matrix **Kodak Dye Transfer** process; published by the Sierra Club in *In Wildness Is the Preservation of the World* (1962) and *The Place No One Knew: Glen Canyon on the Colorado* (1963), elevating intimate color wilderness photography into both fine art and conservation advocacy."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Challenged both the fine-art dogma that \"serious landscape photography must be black-and-white\" and the postcard cliché of loud, oversaturated color—focusing downward on wet canyon walls, shaded lichen, reflected water, and quiet seasonal intimacy."
+              },
+              {
+                "label": "Reference",
+                "text": "*The Place No One Knew: Glen Canyon on the Colorado* (1962–1963; Kodak Dye Transfer prints)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Shaded canyon bounce light, overcast forest interiors, wet stone, and reflected sky water (avoiding harsh noon glare); Dye Transfer rewards rich, velvety shadow color purity—deep wet terracotta sandstone, honest moss greens, and cool reflected canyon blues."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Dye Transfer prints derived their richness from three separate gelatin relief matrices absorbing pure cyan, magenta, and yellow dyes—delivering nuanced shadow color separation without digital vibrance clipping. Best suited to intimate natural details and reflected light rather than wide midday skies."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Harsh direct midday sun, boosted commercial vibrance/saturation sliders, or synthetic teal-and-orange grading that overwhelms subtle organic color harmony."
+              }
+            ],
+            "sources": [
+              "Art Institute of Chicago, Eliot Porter, *Dungeon Canyon, Glen Canyon* (Aug 29, 1961): https://www.artic.edu/artworks/150777/dungeon-canyon-glen-canyon (supports: August 29, 1961 date, dye imbibition / dye-transfer print medium, and holding)",
+              "Victoria and Albert Museum, Eliot Porter, *Dungeon Canyon, Glen Canyon, Utah 1961–62*: https://collections.vam.ac.uk/item/O1101954 (supports: 1961–62 date, dye-transfer print medium, and collection record)",
+              "Middlebury College Museum of Art, *Eliot Furness Porter: Selected Photographs from the Glen Canyon Portfolio* (2014): https://www.middlebury.edu/museum/exhibitions/2014/eliot-furness-porter-selected-photographs-glen-canyon-portfolio (supports: *Glen Canyon* portfolio context, *Dungeon Canyon* August 29, 1961 dye-transfer print, and conservation background)",
+              "University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Kodak Dye Transfer*: https://filmcolors.org/timeline-entry/39503/ (supports: technical history of the Kodak Dye Transfer three-matrix imbibition printing process)"
+            ],
+            "note": "Exact film stock per *Glen Canyon* plate and the 1951 Kodachrome sheet-film discontinuation date were not verified from a primary Kodak publication."
+          }
+        },
+        {
+          "id": "35",
+          "slug": "baltz-new-industrial-parks-1974",
+          "name": "Baltz — New Industrial Parks (1974)",
+          "attribution": "Lewis Baltz *(New Topographics; Panatomic-X monochrome)*",
+          "mode": "Mono",
+          "lut_png": "luts/baltz-new-industrial-parks-1974.png",
+          "cube_file": "luts/Baltz_NewIndustrialParks_1974_65pt.cube",
+          "monograph_path": "monographs/35-baltz-new-industrial-parks-1974.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "35 — Lewis Baltz (*New Industrial Parks*, 1974)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Baltz — New Industrial Parks (1974)`"
+              },
+              {
+                "label": "Historical Process & Movement Context",
+                "text": "35mm high-acutance Kodak Panatomic-X printed on crisp neutral silver gelatin; cornerstone of the landmark 1975 George Eastman House exhibition ***New Topographics: Photographs of a Man-Altered Landscape***."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Dismantled the romantic American West wilderness myth—turning a cool, clinical, deadpan lens onto tilt-up concrete warehouses, asphalt margins, and suburban industrial geometry in Southern California with Minimalist precision."
+              },
+              {
+                "label": "Reference",
+                "text": "*The New Industrial Parks near Irvine, California* (1974; high-key architectural monochrome series)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Direct, flat, unromantic California daylight casting razor-sharp geometric shadows across bright white concrete, stucco, and glass; high-key neutral silver calibration lifts bright architectural facades cleanly toward luminous white while slicing hard shadow planes with graphic restraint."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Strictly achromatic (`R == G == B`) high-acutance daylight monochrome—keep camera planes parallel, horizons level, and compositions stripped of sentimental drama. Works naturally on wide/anamorphic architectural framing without any vignette or darkroom burn-in."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Soft romantic twilight, warm sepia toning, or heavy shadow-lifting that softens the stark geometric abstraction of sunlit walls and dark doorways."
+              }
+            ],
+            "sources": [
+              "San Francisco Museum of Modern Art (SFMOMA), Lewis Baltz, *Industrial Structure, During Painting, Irvine* (from *The New Industrial Parks near Irvine, California*): https://www.sfmoma.org/artwork/80.472.3/ (supports: 1974 portfolio plate holding, gelatin silver print medium, and title)",
+              "San Francisco Museum of Modern Art (SFMOMA), *New Topographics: Photographs of a Man-Altered Landscape*: https://www.sfmoma.org/exhibition/new-topographics/ (supports: 1975 *New Topographics* exhibition context and deadpan anti-romantic landscape framing)",
+              "Victoria and Albert Museum, Lewis Baltz, *The new industrial parks near Irvine, California* (1974): https://collections.vam.ac.uk/item/O1791473 (supports: 1974 portfolio publication record and title)",
+              "Getty Research Institute, *Lewis Baltz notebooks and ephemera, 1987–2011*: https://www.getty.edu/research/collections/collection/113Y5S (supports: archival existence of Baltz papers via JSON-LD; JS-rendered page, later 1987–2011 date range)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "36",
+          "slug": "shore-uncommon-places-1974",
+          "name": "Shore — Uncommon Places (1974)",
+          "attribution": "Stephen Shore *(8×10 Vericolor II New Color landscape)*",
+          "mode": "Color",
+          "lut_png": "luts/shore-uncommon-places-1974.png",
+          "cube_file": "luts/Shore_UncommonPlaces_1974_65pt.cube",
+          "monograph_path": "monographs/36-shore-uncommon-places-1974.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "36 — Stephen Shore (*Uncommon Places*, 1974)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Shore — Uncommon Places (1974)`"
+              },
+              {
+                "label": "Historical Process & Movement Context",
+                "text": "8×10 large-format view camera on Kodak Vericolor II / Ektacolor color negative film, printed as luminous chromogenic C-prints; pivotal force in the 1970s **New Color** and *New Topographics* redefinition of American landscape photography."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected both dramatic \"golden hour\" spectacle and B&W fine-art snobbery—using the contemplative stillness of an 8×10 view camera in ordinary daylight to reveal the startling visual clarity of gas stations, intersections, motels, and sunlit signage."
+              },
+              {
+                "label": "Reference",
+                "text": "*Uncommon Places* (1973–1979; begun on 4×5 in 1973 and photographed predominantly on 8×10 from 1974–1975 onward on Kodak Ektacolor / Vericolor II daylight C-prints)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Honest, unmanipulated afternoon daylight with open shadow detail, crisp sunlit facades, clear cyan-leaning skies, and unforced color balance; expose cleanly for open midtones and lucid color differentiation rather than moody shadow crushing."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Large-format C-print color negative delivers wide exposure latitude, open shadows, and remarkably honest neutral whites and asphalt grays. On desktop RAW and wide CinemaScope framing, resist adding dark contrast or cinematic split-toning—let ordinary daylight geometry and genuine color relationships carry the frame."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Heavy crushed blacks, moody \"cinematic\" teal-and-orange shifts, or underexposed dreary shadows that contradict Shore's crystalline daylight lucidity."
+              }
+            ],
+            "sources": [
+              "Art Institute of Chicago, Stephen Shore, *Bay Theater, Ashland, Wisconsin* (1973): https://www.artic.edu/artworks/104198/bay-theater-ashland-wisconsin (supports: related 1973 *Uncommon Places* chromogenic print holding and medium; different plate from *Merced River*)",
+              "Art Institute of Chicago, Stephen Shore, *U. S. 10, Post Falls, Idaho* (1974): https://www.artic.edu/artworks/104211/u-s-10-post-falls-idaho (supports: related 1974 *Uncommon Places* chromogenic print holding and medium; different plate from *Merced River*)",
+              "San Francisco Museum of Modern Art (SFMOMA), Stephen Shore, *Fifth Street and Broadway, Eureka, California, September 2, 1974*: https://www.sfmoma.org/artwork/2014.135/ (supports: related 1974 chromogenic print holding and medium; different plate from *Merced River*)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "37",
+          "slug": "burkett-intimations-of-paradise-1995",
+          "name": "Burkett — Intimations of Paradise (1995)",
+          "attribution": "Christopher Burkett *(8×10 hand-masked Cibachrome / Ilfochrome)*",
+          "mode": "Color (Cibachrome)",
+          "lut_png": "luts/burkett-intimations-of-paradise-1995.png",
+          "cube_file": "luts/Burkett_IntimationsOfParadise_1995_65pt.cube",
+          "monograph_path": "monographs/37-burkett-intimations-of-paradise-1995.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "37 — Christopher Burkett (*Intimations of Paradise*, 1995)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Burkett — Intimations of Paradise (1995)`"
+              },
+              {
+                "label": "Historical Process & Cibachrome Craft",
+                "text": "8×10 field-camera color transparencies printed by hand onto ultra-glossy Melinex polyester **Cibachrome (Ilfochrome)** paper using the **silver dye-bleach** process and precision darkroom contrast masks."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Elevated Cibachrome—notorious for its unforgiving, steep slide-to-print contrast—into museum-grade fine-art landscape luminosity by mastering custom contrast masking so pre-embedded **pure azo dyes** glow like stained glass against mirror-deep polyester blacks."
+              },
+              {
+                "label": "Reference",
+                "text": "*Intimations of Paradise* (book published 1999; 8×10 hand-masked Cibachrome / Ilfochrome wilderness prints from the 1980s–1990s)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Backlit autumn leaves, sunlit mist piercing dark evergreen forest, wet dark rock, and jewel-pure natural color under clean directional light; Cibachrome's silver dye-bleach chemistry thrives on high-purity primaries anchored against deep glossy `D-max` shadow structure."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Unlike chromogenic C-prints (where dyes form during development with inevitable cross-channel muddiness), Cibachrome embeds pure cyan, magenta, and yellow azo dyes from the start and bleaches selectively—producing razor-clean primary separation and unmatched glossy black density. Keep RAW highlights unclipped so the masked slide-print shoulder rolls off with luminous depth."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat dusty overcast light with no shadow anchor, muted pastel palettes, or clipped digital channels that turn Cibachrome's jewel-like azo purity into garish oversaturation."
+              }
+            ],
+            "sources": [
+              "Christopher Burkett / West Wind Arts, *Intimations of Paradise* (1999): https://christopherburkett.com/publications/intimations-of-paradise/ (supports: 1999 publication title and Burkett's handmade Cibachrome / Ilfochrome darkroom printing practice)",
+              "University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Cibachrome 1963, after 1991 renamed Ilfochrome*: https://filmcolors.org/timeline-entry/39324/ (supports: silver dye-bleach direct-positive Cibachrome/Ilfochrome process history, 1963 introduction, and 1991 renaming)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "38",
+          "slug": "goldin-ballad-of-sexual-dependency-1985",
+          "name": "Goldin — Ballad of Sexual Dependency (1985)",
+          "attribution": "Nan Goldin *(nocturnal tungsten/flash Cibachrome)*",
+          "mode": "Color (Cibachrome)",
+          "lut_png": "luts/goldin-ballad-of-sexual-dependency-1985.png",
+          "cube_file": "luts/Goldin_BalladOfSexualDependency_1985_65pt.cube",
+          "monograph_path": "monographs/38-goldin-ballad-of-sexual-dependency-1985.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "38 — Nan Goldin (*The Ballad of Sexual Dependency*, 1985)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Goldin — Ballad of Sexual Dependency (1985)`"
+              },
+              {
+                "label": "Historical Process & Cibachrome Craft",
+                "text": "35mm color slide transparencies originally sequenced as a live slide projection and printed as iconic exhibition **Cibachrome** (later renamed Ilfochrome in 1991) silver dye-bleach prints on ultra-glossy polyester base."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Shattered the sterile boundary between snapshot intimacy and museum fine-art color—turning direct on-camera flash, bare tungsten bulbs, and nocturnal interior shadows into raw, luminous Cibachrome exhibition prints with deep glossy polyester blacks and incandescent emotional heat."
+              },
+              {
+                "label": "Reference",
+                "text": "*The Ballad of Sexual Dependency* (1979–1986; 35mm slide transparencies printed as Cibachrome prints)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Bare nocturnal tungsten lamps, direct candid flash against dark rooms, warm hotel/bar interiors, and deep shadow voids; Cibachrome's polyester `D-max` locks dark interiors into rich velvety black while pure azo dyes ignite amber skin, crimson lipstick/fabric, and cool midnight window blues."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Models the intimate, high-contrast nocturnal pole of Cibachrome slide-to-print chemistry—deep glossy blacks, warm tungsten slide timing, and jewel-pure azo reds/ambers—without faking slide-mount borders, grain, or flash falloff vignettes."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Bright evenly lit daytime exteriors, sterile neutral studio LEDs, or lifted matte-gray shadows that rob nocturnal Cibachrome prints of their visceral incandescent glow."
+              }
+            ],
+            "sources": [
+              "Tate, Nan Goldin, *The Ballad of Sexual Dependency* (1979–2019): https://www.tate.org.uk/art/artworks/goldin-the-ballad-of-sexual-dependency-t15556 (supports: series title, 1979–2019 date span, and Tate collection holding)",
+              "Tate Research Publications, Jonah Westerman, *Nan Goldin — Greer and Robert on the Bed, NYC 1982*: https://www.tate.org.uk/research/publications/performance-at-tate/perspectives/nan-goldin (supports: *Ballad* slide-show origin, Cibachrome printing context, flash/intimate snapshot aesthetic, and 1982 plate analysis)",
+              "University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Cibachrome 1963, after 1991 renamed Ilfochrome*: https://filmcolors.org/timeline-entry/39324/ (supports: Cibachrome/Ilfochrome silver dye-bleach process history)"
+            ],
+            "note": "Exact 35mm slide stock per frame (such as Kodachrome or Ektachrome) varies and was not uniformly documented across the series."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part III — Street & Reportage (1932–1980)",
+      "summary": "European 35mm Leica reportage, Japanese *Provoke* (*Are-Bure-Boke*) pushed high-contrast monochrome, and European Kodachrome-era color street photography.",
+      "profiles": [
+        {
+          "id": "47",
+          "slug": "cartier-bresson-gare-saint-lazare-1932",
+          "name": "Cartier-Bresson — Gare Saint-Lazare (1932)",
+          "attribution": "Henri Cartier-Bresson *(35mm Leica European reportage)*",
+          "mode": "Mono",
+          "lut_png": "luts/cartier-bresson-gare-saint-lazare-1932.png",
+          "cube_file": "luts/CartierBresson_GareSaintLazare_1932_65pt.cube",
+          "monograph_path": "monographs/47-cartier-bresson-gare-saint-lazare-1932.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "47 — Henri Cartier-Bresson (*Behind the Gare Saint-Lazare*, 1932)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Cartier-Bresson — Gare Saint-Lazare (1932)`"
+              },
+              {
+                "label": "Historical Process & Street Discipline",
+                "text": "35mm Leica rangefinder with a 50mm lens of the period on panchromatic silver negative; Cartier-Bresson became synonymous with full-frame European neutral silver gelatin reportage and later co-founded Magnum Photos (1947)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected cumbersome view cameras, staged studio setups, and overt darkroom theatrics—elevating the agile 35mm Leica into an extension of the eye to capture fleeting human geometry at \"the decisive moment.\""
+              },
+              {
+                "label": "Reference",
+                "text": "*Behind the Gare Saint-Lazare* (*Derrière la gare Saint-Lazare*, Paris, 1932; neutral-silver reportage print interpretation)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Honest available European daylight—overcast cobblestone plazas, rain puddles, café windows, and directional street shade; strictly achromatic (`R == G == B`) balanced panchromatic weights deliver crisp, un-theatrical midtone truth with grounded blacks and zero melodramatic sky filtration."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot 35mm (3:2) on a 50mm Leica lens of the period. Translates cleanly to desktop RAW and wide framing—avoid heavy darkroom dodging tricks or forced high-contrast \"grit\" that distract from geometry and gesture."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Heavy red-filtered theatrical skies, crushed shadow voids that obliterate human expression, or artificial HDR micro-contrast."
+              }
+            ],
+            "sources": [
+              "Magnum Photos, *The World of Henri Cartier-Bresson*: https://www.magnumphotos.com/newsroom/society/henri-cartier-bresson-the-world-of-henri-cartier-bresson/ (supports: Henri Cartier-Bresson's Leica 35mm reportage practice, Magnum Photos co-founding (1947), and career overview)",
+              "San Francisco Museum of Modern Art (SFMOMA), *Henri Cartier-Bresson* artist collection: https://www.sfmoma.org/artist/Henri_Cartier-Bresson/ (supports: artist biography, 1908–2004 dates, and SFMOMA collection overview; does not cover *Behind the Gare Saint-Lazare* specifically)",
+              "Wikipedia, *Behind the Gare Saint-Lazare* (secondary): https://en.wikipedia.org/wiki/Behind_the_Gare_Saint-Lazare (supports: 1932 Paris date, Leica 35mm context, and secondary account of the photograph)"
+            ],
+            "note": "Some secondary accounts note a slight left-edge trim on *Behind the Gare Saint-Lazare*, not independently verified from a primary negative print."
+          }
+        },
+        {
+          "id": "48",
+          "slug": "moriyama-stray-dog-misawa-1971",
+          "name": "Moriyama — Stray Dog, Misawa (1971)",
+          "attribution": "Daido Moriyama *(Japanese Provoke pushed high-contrast)*",
+          "mode": "Mono",
+          "lut_png": "luts/moriyama-stray-dog-misawa-1971.png",
+          "cube_file": "luts/Moriyama_StrayDogMisawa_1971_65pt.cube",
+          "monograph_path": "monographs/48-moriyama-stray-dog-misawa-1971.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "48 — Daido Moriyama (*Stray Dog, Misawa*, 1971)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Moriyama — Stray Dog, Misawa (1971)`"
+              },
+              {
+                "label": "Historical Process & Movement Context",
+                "text": "Japanese *Provoke* era (**Are, Bure, Boke** — rough, blurred, out-of-focus); 35mm compact and half-frame cameras loaded with pushed high-speed black-and-white film printed at stark high contrast across Tokyo and regional Japanese streets."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Violated every rule of polite Western Magnum reportage and Zone System perfection—rejecting balanced midtones, level horizons, and careful focus in favor of scorched charcoal blacks, stark chalk whites, and visceral urban confrontation."
+              },
+              {
+                "label": "Reference",
+                "text": "*Stray Dog, Misawa, Aomori* (photographed 1971; published in later books such as *Hunter* [*Karyudo*], 1972; *Inu no kioku* [*Memories of a Dog*] is a separate essay collection from the 1980s)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Harsh urban glare, nocturnal Shinjuku alleys, wet neon asphalt, chain-link shadows, and raw flash/streetlamp contrast; a steep S-curve slope compresses midtones abruptly into graphic obsidian black and glaring chalk-white silver—strictly achromatic (`R == G == B`)."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Pushed film grain and motion blur happen in camera and shutter speed—never fabricated by a LUT. This profile retains neutral panchromatic channel weights (`0.28 R, 0.54 G, 0.18 B`) and applies a steep, smooth S-curve (`contrast = 11.0`, `pivot = 0.50`, `black_floor = 0.0`, `white_ceiling = 1.0`) that drops 20% gray below 6% and pushes 80% gray above 94% while preserving midtone texture—yielding graphic *Provoke*-era contrast with zero synthetic grain, blur, or vignette."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Soft romantic portraits, subtle foggy landscapes requiring delicate Zone IV–VI gradations, or lifting shadows back up in post (which defeats the entire *Provoke* aesthetic)."
+              }
+            ],
+            "sources": [
+              "San Francisco Museum of Modern Art (SFMOMA), *Daido Moriyama: Stray Dog* exhibition (1999): https://www.sfmoma.org/exhibition/daido-moriyama/ (supports: Moriyama's postwar Tokyo street photography, *Stray Dog* retrospective framing, and high-contrast aesthetic)",
+              "San Francisco Museum of Modern Art (SFMOMA), *Daido Moriyama: Stray Dog* publication: https://www.sfmoma.org/publication/daido-moriyama-stray-dog/ (supports: exhibition monograph credits and *Stray Dog* curatorial context)",
+              "Art Institute of Chicago, Daidō Moriyama, *Room* (1969): https://www.artic.edu/artworks/202855/room (supports: related 1969 Moriyama gelatin silver print holding and medium; different photograph, not *Stray Dog*)"
+            ],
+            "note": "Exact magazine serialization start date for *Inu no kioku* (*Memories of a Dog*) was not independently verified from a primary source."
+          }
+        },
+        {
+          "id": "49",
+          "slug": "gruyaert-made-in-belgium-1980",
+          "name": "Gruyaert — Made in Belgium (1980)",
+          "attribution": "Harry Gruyaert *(European Kodachrome-era color slide)*",
+          "mode": "Color",
+          "lut_png": "luts/gruyaert-made-in-belgium-1980.png",
+          "cube_file": "luts/Gruyaert_MadeInBelgium_1980_65pt.cube",
+          "monograph_path": "monographs/49-gruyaert-made-in-belgium-1980.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "49 — Harry Gruyaert (*Made in Belgium*, 1980)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Gruyaert — Made in Belgium (1980)`"
+              },
+              {
+                "label": "Historical Process & Street Discipline",
+                "text": "35mm Leica rangefinder loaded with **Kodachrome-era color slide film**—pioneering European color street photography where light, shadow, and chromatic weight drive the frame rather than narrative anecdote (Gruyaert joined Magnum Photos in 1981–1982)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Challenged European black-and-white reportage orthodoxy—using color transparency film's dense shadowed contrast and deep primary saturation to turn ordinary Belgian rain, twilight glass, shopfronts, and coastal glare into painterly color architecture."
+              },
+              {
+                "label": "Reference",
+                "text": "*Made in Belgium* (photographed primarily in the 1970s and early 1980s, c. 1973–1981; book published in 2000 with text by Hugo Claus; tonal interpretation modeled on Kodachrome-era slide color)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Low directional raking sun, twilight streetlamps, wet asphalt reflections, and deep dark architectural shadows framing isolated pools of crimson, ochre, or cobalt; a disciplined deep shadow floor lets vibrant primary street accents punch cleanly without washing out the frame."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Interprets the dense shadow contrast, clean red/amber/cobalt dye authority, and restrained midtone neutrality associated with Kodachrome-era slides—avoid flat noon illumination where shadow geometry disappears."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Evenly lit flat shade with no shadow structure, washed-out lifted blacks, or pastel desaturation that removes Kodachrome's European chromatic tension."
+              }
+            ],
+            "sources": [
+              "Magnum Photos, *Made in Belgium — Harry Gruyaert*: https://www.magnumphotos.com/arts-culture/art/made-in-belgium/ (supports: *Made in Belgium* project overview, 1970s–1980s Belgian color photography, and collaboration context with Hugo Claus)",
+              "Magnum Photos, *Harry Gruyaert — Photographer Profile*: https://www.magnumphotos.com/photographer/harry-gruyaert/ (supports: biography, Magnum membership, and color-slide photography background)",
+              "Thames & Hudson, *Harry Gruyaert*: https://www.thamesandhudson.com/products/harry-gruyaert (supports: published monograph overview and Gruyaert's European color photography career)"
+            ],
+            "note": null
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part IV — Masters of Cinematography (1919–2023)",
+      "summary": "",
+      "profiles": [
+        {
+          "id": "01",
+          "slug": "figueroa-enamorada-1946",
+          "name": "Figueroa — Enamorada (1946)",
+          "attribution": "Gabriel Figueroa",
+          "mode": "Mono",
+          "lut_png": "luts/figueroa-enamorada-1946.png",
+          "cube_file": "luts/Figueroa_Enamorada_1946_65pt.cube",
+          "monograph_path": "monographs/01-figueroa-enamorada-1946.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "01 — Gabriel Figueroa (*Enamorada*, 1946)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Figueroa — Enamorada (1946)` (color translation study: `Figueroa — Scope Translation`)"
+              },
+              {
+                "label": "Staging Context",
+                "text": "Emilio Fernández (director-DP collaboration; credit camera authorship to Figueroa)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected polite, evenly lit studio key-and-fill setups in favor of dark-filtered skies, extreme low-angle *escorzo*, and muralist stillness."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Motivated directional light with protected highlights; keep shadow/midtone separation intact so sculpted silver midtones hold cleanly under strong sky filtration."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Spherical 35mm monochrome heritage adapted for desktop RAW and Sirui 1.33x / CinemaScope framing—treat as a tonal study, not a historical forgery. Retrospectives (such as LACMA's *Under the Mexican Sky: Gabriel Figueroa—Art and Film*) and Figueroa's recollections document his use of Kodak Wratten orange/red contrast filters (#21, #23A, #25A, #29) and red/green combinations to darken Mexican skies while keeping clouds luminous; this profile conservatively models a **Wratten #23A (light red / red-orange)** class (Kodak Pub. No. B-3: ~50% cut-on near 580 nm, >80% past 600 nm) with sRGB opponent blue compensation (`0.96 R, 0.12 G, -0.08 B`)—deepening blue skies more strongly than a yellow filter while staying less severe than Adams's `#25` deep-red rendering."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat overcast snapshots, frontal flash, or clipped skies."
+              }
+            ],
+            "sources": [
+              "Los Angeles County Museum of Art (LACMA), *Under the Mexican Sky: Gabriel Figueroa—Art and Film* (press release, Aug 29, 2013): https://www.lacma.org/press/under-mexican-sky-gabriel-figueroa-art-and-film (supports: Gabriel Figueroa career overview, *Enamorada* (1946) context, and exhibition framing)",
+              "LACMA *Unframed*, *Under the Mexican Sky: Gabriel Figueroa Opens* (Sept 20, 2013): https://unframed.lacma.org/2013/09/20/this-weekend-at-lacma-under-the-mexican-sky-gabriel-figueroa-opens-the-golden-age-of-mexican-cinema-on-the-silver-screen-the-altadena-art-film-lab-continues-and-more (supports: Golden Age of Mexican cinema context and Figueroa's dramatic skies/lighting legacy)",
+              "Eastman Kodak, *Special Dye Color Filters* (Wratten 2 #21 technical data sheet): https://www.kodak.com/content/products-brochures/Film/Special-Dye-Color-Filters-W2-21.pdf (supports: Kodak Wratten 2 #21 orange filter spectral density curve; does not document *Enamorada* production logs)"
+            ],
+            "note": "A single exact Wratten filter number used across all exterior scenes of *Enamorada* (1946) was not independently verified from a primary production log."
+          }
+        },
+        {
+          "id": "01c",
+          "slug": "figueroa-scope-translation",
+          "name": "Figueroa — Scope Translation",
+          "attribution": "Gabriel Figueroa",
+          "mode": "Color study",
+          "lut_png": "luts/figueroa-scope-translation.png",
+          "cube_file": "luts/Figueroa_Scope_Translation_65pt.cube",
+          "monograph_path": "monographs/01-figueroa-enamorada-1946.md",
+          "companion_note": "Color-translation companion study (01c) to Gabriel Figueroa's monochrome Enamorada (1946) profile. Shares Monograph 01.",
+          "monograph": {
+            "heading": "01 — Gabriel Figueroa (*Enamorada*, 1946)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Figueroa — Enamorada (1946)` (color translation study: `Figueroa — Scope Translation`)"
+              },
+              {
+                "label": "Staging Context",
+                "text": "Emilio Fernández (director-DP collaboration; credit camera authorship to Figueroa)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected polite, evenly lit studio key-and-fill setups in favor of dark-filtered skies, extreme low-angle *escorzo*, and muralist stillness."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Motivated directional light with protected highlights; keep shadow/midtone separation intact so sculpted silver midtones hold cleanly under strong sky filtration."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Spherical 35mm monochrome heritage adapted for desktop RAW and Sirui 1.33x / CinemaScope framing—treat as a tonal study, not a historical forgery. Retrospectives (such as LACMA's *Under the Mexican Sky: Gabriel Figueroa—Art and Film*) and Figueroa's recollections document his use of Kodak Wratten orange/red contrast filters (#21, #23A, #25A, #29) and red/green combinations to darken Mexican skies while keeping clouds luminous; this profile conservatively models a **Wratten #23A (light red / red-orange)** class (Kodak Pub. No. B-3: ~50% cut-on near 580 nm, >80% past 600 nm) with sRGB opponent blue compensation (`0.96 R, 0.12 G, -0.08 B`)—deepening blue skies more strongly than a yellow filter while staying less severe than Adams's `#25` deep-red rendering."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat overcast snapshots, frontal flash, or clipped skies."
+              }
+            ],
+            "sources": [
+              "Los Angeles County Museum of Art (LACMA), *Under the Mexican Sky: Gabriel Figueroa—Art and Film* (press release, Aug 29, 2013): https://www.lacma.org/press/under-mexican-sky-gabriel-figueroa-art-and-film (supports: Gabriel Figueroa career overview, *Enamorada* (1946) context, and exhibition framing)",
+              "LACMA *Unframed*, *Under the Mexican Sky: Gabriel Figueroa Opens* (Sept 20, 2013): https://unframed.lacma.org/2013/09/20/this-weekend-at-lacma-under-the-mexican-sky-gabriel-figueroa-opens-the-golden-age-of-mexican-cinema-on-the-silver-screen-the-altadena-art-film-lab-continues-and-more (supports: Golden Age of Mexican cinema context and Figueroa's dramatic skies/lighting legacy)",
+              "Eastman Kodak, *Special Dye Color Filters* (Wratten 2 #21 technical data sheet): https://www.kodak.com/content/products-brochures/Film/Special-Dye-Color-Filters-W2-21.pdf (supports: Kodak Wratten 2 #21 orange filter spectral density curve; does not document *Enamorada* production logs)"
+            ],
+            "note": "A single exact Wratten filter number used across all exterior scenes of *Enamorada* (1946) was not independently verified from a primary production log."
+          }
+        },
+        {
+          "id": "02",
+          "slug": "kaufman-movie-camera-1929",
+          "name": "Kaufman — Man with a Movie Camera (1929)",
+          "attribution": "Mikhail Kaufman",
+          "mode": "Mono",
+          "lut_png": "luts/kaufman-movie-camera-1929.png",
+          "cube_file": "luts/Kaufman_MovieCamera_1929_65pt.cube",
+          "monograph_path": "monographs/02-kaufman-man-with-a-movie-camera-1929.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "02 — Mikhail Kaufman (*Man with a Movie Camera*, 1929)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Kaufman — Man with a Movie Camera (1929)`"
+              },
+              {
+                "label": "Director / Editorial Context",
+                "text": "Dziga Vertov (director/concept) and Elizaveta Svilova (editor); credit principal camera authorship and on-location optical invention to Kaufman."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Treated the camera as an active, unvarnished observer in real streets and industrial spaces rather than a tripod-bound theatrical witness."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Available-light contrast, gritty silver midtones, zero studio polish."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Early cinema orthochromatic/panchromatic sensibilities translated to modern desktop monochrome/LUT pipelines."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Over-smoothed skin or synthetic \"HDR\" recovery that erases texture."
+              }
+            ],
+            "sources": [
+              "San Francisco Silent Film Festival, *Man With A Movie Camera* program essay: https://silentfilm.org/man-with-a-movie-camera/ (supports: 1929 release, Dziga Vertov direction, Mikhail Kaufman cinematography credit, and constructivist camera experimentation)",
+              "Wikipedia, *Man with a Movie Camera* (secondary): https://en.wikipedia.org/wiki/Man_with_a_Movie_Camera (supports: secondary production history, 35mm silent monochrome format, and Vertov/Kaufman/Svilova credits)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "03",
+          "slug": "toland-citizen-kane-1941",
+          "name": "Toland — Citizen Kane (1941)",
+          "attribution": "Gregg Toland",
+          "mode": "Mono",
+          "lut_png": "luts/toland-citizen-kane-1941.png",
+          "cube_file": "luts/Toland_CitizenKane_1941_65pt.cube",
+          "monograph_path": "monographs/03-toland-citizen-kane-1941.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "03 — Gregg Toland (*Citizen Kane*, 1941)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Toland — Citizen Kane (1941)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Orson Welles (director/staging; credit deep-focus optical architecture, coated wide-angle lensing, and high-contrast carbon-arc lighting to Toland)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected classical Hollywood soft-focus foreground-with-blurred-background staging and open-ceiling studio sets; combined coated 24mm wide-angle lenses, fast Eastman Super-XX stock, and high-intensity carbon-arc key levels to hold deep focus (`f/8`–`f/16`) from extreme foreground to deep background beneath closed ceilings."
+              },
+              {
+                "label": "Reference",
+                "text": "*Citizen Kane* (1941) — specifically the Colorado boarding-house window sequence, Thatcher library shafts of light, and projection-room silhouettes."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Hard, single-direction motivated keys (window shafts, practical overhead/table sources) with steep falloff and anchored deep blacks; requires genuine luminance separation across foreground, midground, and background planes rather than flat studio fill."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Originally 1.37:1 spherical 35mm monochrome shot stopped down on wide coated glass (24mm–28mm). Adapting to Sirui 1.33x / CinemaScope 2.39:1 demands stopping down (`f/5.6`–`f/11`) to counter anamorphic shallow focus and horizontal edge softness; treat as a deep-plane contrast study, not an Academy-ratio recreation."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Wide-open bokeh portraits (`f/1.4`–`f/2.0`), lifted \"HDR fill\" shadows, or evenly lit interiors lacking dark foreground anchor planes."
+              }
+            ],
+            "sources": [
+              "Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Citizen Kane*, inducted 1989): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1941 release year, and 1989 induction year only; does not cover cinematography specs)",
+              "*British Cinematographer*, *Erik Messerschmidt ASC / Mank*: https://britishcinematographer.co.uk/erik-messerschmidt-asc-mank/ (supports: trade-journal discussion of Gregg Toland's deep-focus monochrome style on *Citizen Kane*; retrospective commentary, not a 1941 primary log)",
+              "Theatrecrafts Backstage Heritage Collection, *Mole-Richardson 450 Brute Arc*: https://theatrecrafts.com/bhc/equipment/mole-richardson-450-brute (supports: Mole-Richardson Type 450 Brute carbon-arc equipment entry and 1947 date; brief catalog listing)",
+              "Ask Oscar, *1946 (19th Annual Awards) Winners Only* (secondary): https://www.atogt.com/askoscar/winners-only-by-year.php?yr=19&origin=overview (supports: 19th Academy Awards Class III Scientific or Technical Award citation to Mole-Richardson for the Type 450 carbon arc lamp; secondary mirror, as `oscars.org` returned HTTP 403)",
+              "Wikipedia, *Citizen Kane* (secondary): https://en.wikipedia.org/wiki/Citizen_Kane (supports: secondary summary of Eastman Super-XX stock, coated wide-angle lenses, ceiled sets, and deep-focus lighting)",
+              "Wikipedia, *Gregg Toland* (secondary): https://en.wikipedia.org/wiki/Gregg_Toland (supports: cinematographer biography, dates, and secondary summary of *Citizen Kane* camera techniques)"
+            ],
+            "note": "No open primary 1941 technical source (such as Gregg Toland's February 1941 *American Cinematographer* article *\"Realism for Citizen Kane\"* or the Academy's `oscars.org` Sci-Tech page, which returned HTTP 403) was readable in full in this session; Super-XX stock, lens coating, and carbon-arc details rest on secondary sources."
+          }
+        },
+        {
+          "id": "04",
+          "slug": "nykvist-cries-and-whispers-1972",
+          "name": "Nykvist — Cries and Whispers (1972)",
+          "attribution": "Sven Nykvist",
+          "mode": "Color",
+          "lut_png": "luts/nykvist-cries-and-whispers-1972.png",
+          "cube_file": "luts/Nykvist_CriesAndWhispers_1972_65pt.cube",
+          "monograph_path": "monographs/04-nykvist-cries-and-whispers-1972.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "04 — Sven Nykvist (*Cries and Whispers*, 1972)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Nykvist — Cries and Whispers (1972)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Ingmar Bergman (director/staging; credit single-source natural-light cinematography, bounced window falloff, and restrained color-negative exposure to Nykvist)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Stripped away multi-lamp studio key/fill/rim formulas and artificial eye-light gloss—working from one motivated directional source (northern window light or a lone practical) and letting the shadow side of the face recede naturally without fill."
+              },
+              {
+                "label": "Reference",
+                "text": "*Cries and Whispers* (*Viskningar och rop*, 1972; Eastman 5254 color negative — maturing the single-source window-light discipline first codified in *Winter Light*, 1963)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Soft, directional single-side window light (overcast north light or large unbleached bounce) with zero cross-key fill or hair/rim separation. Expose cleanly for delicate skin highlight roll-off and supple shadow gradation."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot spherical 35mm (1.66:1) on period European spherical primes (such as Zeiss or Cooke) with gentle micro-contrast. On Sirui 1.33x / CinemaScope 2.39:1, flag stray speculars so horizontal anamorphic streak flares do not intrude on quiet interiors, and let lateral negative space carry emotional isolation."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Multi-source cross-lighting, bright hair/rim lights, oversaturated crimson/skin clipping, or aggressive digital clarity/sharpening that turns skin brittle."
+              }
+            ],
+            "sources": [
+              "Ingmar Bergman Foundation, *Cries and Whispers* (*Viskningar och rop*, production archive): https://www.ingmarbergman.se/en/production/cries-and-whispers (supports: production archive, Sven Nykvist cinematography credit, 1972/1973 dates, crimson interior palette, and shooting notes)",
+              "Janus Films, *Cries and Whispers* catalog page: https://www.janusfilms.com/films/1035 (supports: 1972 Swedish release, Ingmar Bergman direction, and distributor synopsis)"
+            ],
+            "note": "Exact prime lens logs for *Cries and Whispers* were not independently verified from a primary production sheet."
+          }
+        },
+        {
+          "id": "05",
+          "slug": "doyle-fallen-angels-1995",
+          "name": "Doyle — Fallen Angels (1995)",
+          "attribution": "Christopher Doyle",
+          "mode": "Color",
+          "lut_png": "luts/doyle-fallen-angels-1995.png",
+          "cube_file": "luts/Doyle_FallenAngels_1995_65pt.cube",
+          "monograph_path": "monographs/05-doyle-fallen-angels-1995.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "05 — Christopher Doyle (*Fallen Angels*, 1995)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Doyle — Fallen Angels (1995)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Wong Kar-wai (director/staging; credit sole camera authorship, kinetic handheld proximity, and uncorrected mixed-practical exposure to Doyle; note that *In the Mood for Love* (2000) shares DP credit with Mark Lee Ping-bing and *Chungking Express* (1994) with Andrew Lau)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Abandoned neutral white-balance \"correction,\" polite wide-lens subject distance, and locked camera composure—embracing uncorrected green/cyan fluorescent casts colliding with warm tungsten/sodium practicals, extreme wide-angle proximity distortion, and step-printed nocturnal motion."
+              },
+              {
+                "label": "Reference",
+                "text": "*Fallen Angels* (*Duo luo tian shi*, 1995; spherical 35mm nocturnal Hong Kong tungsten negative pushed under mixed urban practicals)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Mixed urban night practicals (uncorrected fluorescent overhead green/cyan against sodium-vapor/tungsten storefronts and wet specular reflections). Do not auto-white-balance away the ambient cast; anchor deep ink blacks while letting practical highlights bloom cleanly."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Originally 1.85:1 spherical 35mm shot on ultra-wide lenses (including 6.8mm/9.8mm proximity). On Sirui 1.33x / CinemaScope 2.39:1, anamorphic horizontal stretch and practical streak flares amplify spatial distortion—reserve for tight corridors and nocturnal street frames rather than open daytime exteriors."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Neutrally white-balanced daylight frames, high-CRI flat studio LEDs, or lifted milky blacks that flatten nocturnal tension into generic \"teal-and-orange.\""
+              }
+            ],
+            "sources": [
+              "Janus Films, *Fallen Angels* catalog page: https://www.janusfilms.com/films/1742 (supports: 1995 Hong Kong release, Wong Kar-wai direction, and distributor synopsis; does not list camera or lens specs)",
+              "Wikipedia, *Fallen Angels (1995 film)* (secondary): https://en.wikipedia.org/wiki/Fallen_Angels_(1995_film) (supports: Christopher Doyle cinematography credit, secondary summary of wide-angle lenses, step-printing, and 1.85:1 theatrical framing)"
+            ],
+            "note": "The original 1.85:1 theatrical framing and specific wide-angle adapter focal lengths rest on secondary sources."
+          }
+        },
+        {
+          "id": "06",
+          "slug": "bitzer-broken-blossoms-1919",
+          "name": "Bitzer — Broken Blossoms (1919)",
+          "attribution": "G. W. \"Billy\" Bitzer",
+          "mode": "Mono",
+          "lut_png": "luts/bitzer-broken-blossoms-1919.png",
+          "cube_file": "luts/Bitzer_BrokenBlossoms_1919_65pt.cube",
+          "monograph_path": "monographs/06-bitzer-broken-blossoms-1919.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "06 — Billy Bitzer (*Broken Blossoms*, 1919)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Bitzer — Broken Blossoms (1919)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "D. W. Griffith (director/staging); credit principal camera authorship, atmospheric backlighting, and silent-era optical grammar to G. W. \"Billy\" Bitzer (noting Hendrik Sartov for the specialized soft-focus portrait close-ups of Lillian Gish)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected flat, evenly lit theatrical proscenium staging in silent cinema—introducing atmospheric fog, motivated rim/backlight, and delicate tonal veiling to sculpt mood in monochrome."
+              },
+              {
+                "label": "Reference",
+                "text": "*Broken Blossoms* (1919; 35mm hand-cranked orthochromatic stock, 1.33:1 silent ratio)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Soft diffused daylight or misty single-source backlight with gentle shadow roll-off; expose for luminous porcelain highlights and airy fog midtones rather than modern hard-black crunch."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Early red-blind orthochromatic 35mm stock darkened warm lips, wood, and brick while brightening blue skies and pale skin. Translated to desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 as a gentle, un-vignetted ortho tonal study (no synthetic iris borders or fake scratches)."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "High-clarity digital sharpening, modern deep-black HDR contrast, or bright red-filtered skies that contradict orthochromatic spectral response."
+              }
+            ],
+            "sources": [
+              "Library of Congress, National Film Preservation Board, *Broken Blossoms* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/broken_blossoms.pdf (supports: 1919 release, D. W. Griffith direction, Billy Bitzer cinematography, soft-focus aesthetic, and color tinting/toning context)",
+              "Museum of Modern Art (MoMA), *Modern Women: Lillian Gish / Broken Blossoms* educational essay: https://www.moma.org/momaorg/shared/pdfs/moma_learning/moma_modernwomen_gish_he.pdf (supports: Lillian Gish / D. W. Griffith silent-era context and *Broken Blossoms* historical background)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "07",
+          "slug": "cardiff-black-narcissus-1947",
+          "name": "Cardiff — Black Narcissus (1947)",
+          "attribution": "Jack Cardiff",
+          "mode": "Color",
+          "lut_png": "luts/cardiff-black-narcissus-1947.png",
+          "cube_file": "luts/Cardiff_BlackNarcissus_1947_65pt.cube",
+          "monograph_path": "monographs/07-cardiff-black-narcissus-1947.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "07 — Jack Cardiff (*Black Narcissus*, 1947)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Cardiff — Black Narcissus (1947)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Michael Powell and Emeric Pressburger (directors/staging); credit Three-Strip Technicolor camera authorship, Vermeer-inspired directional lighting, and painterly color contrast to Cardiff."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Defied Technicolor Corporation's rigid mandate for flat, shadowless front-lighting and maximum illumination—proving Three-Strip dye-transfer color could hold brooding shadow, directional window light, and psychological color tension."
+              },
+              {
+                "label": "Reference",
+                "text": "*Black Narcissus* (1947; 35mm Three-Strip Technicolor, 1.37:1 Academy ratio)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Controlled directional window keys and warm/cool color contrast (ivory habits and sunlit flesh against deep Himalayan shadow blues and crimson accents); protect highlight sheen while keeping color dye density rich in midtones."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Three-Strip Technicolor used beam-splitter RGB negatives printed via imbibition dye transfer, giving dense, sculpted primaries without digital neon clipping. Translating to desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 requires restrained highlight saturation and deliberate wardrobe/production-design color separation."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat daylight snapshots with cluttered, competing colors, clipped neon reds, or washed-out \"pastel\" grading that strips away dye-transfer weight."
+              }
+            ],
+            "sources": [
+              "University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Black Narcissus (1947)*: https://filmcolors.org/galleries/black-narcissus-1947/ (supports: 1947 release, three-strip Technicolor process, archival color frames, and scholarly color analysis)",
+              "Academy Museum of Motion Pictures, *Black Narcissus* screening program: https://www.academymuseum.org/programs/detail/black-narcissus-019fc8b6-0074-37d8-71f0-06229547163d (supports: screening program notes, Powell & Pressburger and Jack Cardiff credits, and general film context)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "08",
+          "slug": "miyagawa-rashomon-1950",
+          "name": "Miyagawa — Rashomon (1950)",
+          "attribution": "Kazuo Miyagawa",
+          "mode": "Mono",
+          "lut_png": "luts/miyagawa-rashomon-1950.png",
+          "cube_file": "luts/Miyagawa_Rashomon_1950_65pt.cube",
+          "monograph_path": "monographs/08-miyagawa-rashomon-1950.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "08 — Kazuo Miyagawa (*Rashomon*, 1950)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Miyagawa — Rashomon (1950)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Akira Kurosawa (director/staging); credit camera authorship, direct-sun optical exposure, and fluid forest tracking compositions to Miyagawa."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Broke the cardinal studio taboo against pointing the camera directly into the blazing sun—using mirrors to bounce harsh forest sunlight into deep woodland shade so dappled canopy speculars and humid ink shadows coexist in one frame."
+              },
+              {
+                "label": "Reference",
+                "text": "*Rashomon* (1950; 35mm spherical monochrome, 1.37:1 Academy ratio)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "High-contrast natural dappled sunlight piercing shade, rain-drenched wood, and bright specular foliage highlights; expose to preserve sparkling highlight edges while letting wet forest shadows anchor firmly in deep silver black."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Spherical 35mm panchromatic monochrome tuned for strong green-canopy separation and wide highlight latitude. On Sirui 1.33x / CinemaScope 2.39:1, shooting into backlit canopy light triggers horizontal anamorphic streak flares—use intentionally as directional sun shafts rather than veiling out black density."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat overcast exteriors with zero specular contrast, or heavy highlight recovery that turns sunlit leaves into muddy gray."
+              }
+            ],
+            "sources": [
+              "Janus Films, *Rashomon* catalog page: https://www.janusfilms.com/films/1048 (supports: 1950 Japanese release, Akira Kurosawa direction, and general film overview; does not detail camera or mirror lighting techniques)",
+              "Academy Museum of Motion Pictures, *Rashomon* screening program: https://www.academymuseum.org/programs/detail/rashomon-017f321a-64b5-9ab0-7b44-bdfeb107b979 (supports: screening context and title/director overview via short text and JSON-LD; JS-rendered page, does not cover cinematography specs)"
+            ],
+            "note": "Specific on-set mirror/reflector lighting accounts for Kazuo Miyagawa on *Rashomon* were not verified from an open primary production log in this session."
+          }
+        },
+        {
+          "id": "09",
+          "slug": "howe-sweet-smell-of-success-1957",
+          "name": "Howe — Sweet Smell of Success (1957)",
+          "attribution": "James Wong Howe",
+          "mode": "Mono",
+          "lut_png": "luts/howe-sweet-smell-of-success-1957.png",
+          "cube_file": "luts/Howe_SweetSmellOfSuccess_1957_65pt.cube",
+          "monograph_path": "monographs/09-howe-sweet-smell-of-success-1957.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "09 — James Wong Howe (*Sweet Smell of Success*, 1957)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Howe — Sweet Smell of Success (1957)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Alexander Mackendrick (director/staging); credit nocturnal low-key lighting, wet-asphalt specular architecture, and razor-sharp panchromatic contrast to Howe."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected glamorous, evenly filled 1950s studio portraits in favor of predatory low-key urban realism—drenching Times Square streets in water for specular reflection, cutting hard shafts across sweat-slick skin, and burying backgrounds in obsidian black."
+              },
+              {
+                "label": "Reference",
+                "text": "*Sweet Smell of Success* (1957; 35mm spherical monochrome, 1.66:1 widescreen)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Hard nocturnal practicals, neon signage, and high-angle spot keys against wet reflective surfaces; expose for crisp silver speculars on skin, glass, and asphalt while letting shadows fall decisively to true black."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Spherical 35mm panchromatic monochrome (1.66:1) shot on fast stock with hard Fresnel/practical contrast. On Sirui 1.33x / CinemaScope 2.39:1, wet nocturnal streets and storefront neon translate naturally into wide noir geometry—protect true blacks and avoid lifting shadow noise in post."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Daytime flat shade, soft beauty fill on faces, or lifted milky blacks that neutralize noir tension."
+              }
+            ],
+            "sources": [
+              "Library of Congress, National Film Preservation Board, Andrea Alsberg, *Sweet Smell of Success* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/sweet_smell_success.pdf (supports: 1957 release, Alexander Mackendrick direction, James Wong Howe's chiaroscuro cinematography, dawn/twilight New York location scouting, and lens adjustment for claustrophobic framing)",
+              "Harvard Film Archive, *Sweet Smell of Success* screening program and introduction transcript: https://harvardfilmarchive.org/calendar/sweet-smell-of-success-2013-07 (supports: archival screening context and film noir commentary; does not list film stocks or aspect ratio)",
+              "Wikipedia, *Sweet Smell of Success* (secondary): https://en.wikipedia.org/wiki/Sweet_Smell_of_Success (supports: secondary production summary and technical context)"
+            ],
+            "note": "No open primary camera/stock/aspect-ratio specification sheet for *Sweet Smell of Success* was found in this session; the 1.66:1 aspect ratio reflects the Criterion presentation (Spine #555) rather than a verified 1957 U.S. theatrical projection spec."
+          }
+        },
+        {
+          "id": "10",
+          "slug": "young-lawrence-of-arabia-1962",
+          "name": "Young — Lawrence of Arabia (1962)",
+          "attribution": "Freddie Young",
+          "mode": "Color",
+          "lut_png": "luts/young-lawrence-of-arabia-1962.png",
+          "cube_file": "luts/Young_LawrenceOfArabia_1962_65pt.cube",
+          "monograph_path": "monographs/10-young-lawrence-of-arabia-1962.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "10 — Freddie Young (*Lawrence of Arabia*, 1962)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Young — Lawrence of Arabia (1962)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "David Lean (director/staging); credit 65mm Super Panavision 70 camera authorship and desert atmospheric calibration to Young (noting Nicolas Roeg and Skeets Kelly on second-unit photography)."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected studio-bound historical epics and soft telephoto compression—lugging massive 65mm Panavision cameras into extreme desert heat to capture vast architectural horizons, optical mirage shimmer, and razor-clean atmospheric scale."
+              },
+              {
+                "label": "Reference",
+                "text": "*Lawrence of Arabia* (1962; Super Panavision 70 / 65mm Eastmancolor, 2.20:1 widescreen)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Bright directional desert/open-sky sunlight with expansive atmospheric depth; expose cleanly for radiant sandstone ochre and crisp white wardrobe highlights against immense cobalt-blue skies."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot on 65mm large-format spherical lenses (including custom long-focus telephoto glass for the desert mirage entrance) at 2.20:1. Translating to Sirui 1.33x / CinemaScope 2.39:1 preserves the monumental horizon ratio; stop down for edge-to-edge landscape acutance and avoid cramped close framing."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Cluttered tight interiors, muddy overcast skies, or heavy teal-and-orange push that turns natural sandstone ochre into artificial bronze."
+              }
+            ],
+            "sources": [
+              "Academy Museum of Motion Pictures, *Lawrence of Arabia* screening program: https://www.academymuseum.org/programs/detail/lawrence-of-arabia-018598a0-b602-1a65-00ed-6a3ad06ac455 (supports: title, screening context, and general overview via short text and JSON-LD; JS-rendered page, does not cover 65mm specs)",
+              "*in70mm.com*, *\"Lawrence of Arabia\" Production Information, Cast and Credit*: https://www.in70mm.com/presents/1959_super_panavision/1962_lawrence_arabia/credit/index.htm (supports: 1962 release, Super Panavision 70 65mm format, Freddie Young cinematography credit, and production technical credits)",
+              "*in70mm.com*, *Some Notes on Shooting \"Lawrence of Arabia\"*: https://www.in70mm.com/presents/1959_super_panavision/1962_lawrence_arabia/mike_fox/uk/index.htm (supports: production notes on desert location photography, 65mm camera handling, and Super Panavision 70 workflow)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "11",
+          "slug": "zsigmond-mccabe-and-mrs-miller-1971",
+          "name": "Zsigmond — McCabe & Mrs. Miller (1971)",
+          "attribution": "Vilmos Zsigmond",
+          "mode": "Color",
+          "lut_png": "luts/zsigmond-mccabe-and-mrs-miller-1971.png",
+          "cube_file": "luts/Zsigmond_McCabeAndMrsMiller_1971_65pt.cube",
+          "monograph_path": "monographs/11-zsigmond-mccabe-and-mrs-miller-1971.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "11 — Vilmos Zsigmond (*McCabe & Mrs. Miller*, 1971)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Zsigmond — McCabe & Mrs. Miller (1971)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Robert Altman (director/staging); credit Panavision anamorphic camera authorship and intentional pre-flashed negative technique to Zsigmond."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Defied studio lab orthodoxy demanding pristine, high-contrast blacks—intentionally **pre-flashing** (fogging) the color negative before exposure to veil shadows in smoky antique amber-sepia and strip modern sheen from a 1902 frontier town."
+              },
+              {
+                "label": "Reference",
+                "text": "*McCabe & Mrs. Miller* (1971; 35mm Panavision anamorphic, 2.35:1, pre-flashed Eastman 5254)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Practical kerosene/candle interiors, overcast winter snow, and woodsmoke atmosphere; pre-flashing lifts deep shadows naturally, so keep exposure restrained and rely on muted earth, wool, timber, and weathered skin palettes."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Native 2.35:1 Panavision anamorphic heritage—maps directly to Sirui 1.33x / CinemaScope 2.39:1 framing. Because this LUT physically models linear pre-flash shadow lift, avoid stacking additional black-level fades or hazy clarity sliders in post."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "High-saturation modern sportswear/neon signage, crisp clinical studio lighting, or crushing the black point back down (which undoes the pre-flashed veil)."
+              }
+            ],
+            "sources": [
+              "Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*McCabe & Mrs. Miller*): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1971 release year, and induction year only; does not cover cinematography specs)",
+              "Wikipedia, *McCabe & Mrs. Miller* (secondary): https://en.wikipedia.org/wiki/McCabe_%26_Mrs._Miller (supports: Vilmos Zsigmond cinematography credit, secondary summary of pre-flashing/flashing the negative, Panavision anamorphic format, and fog/diffusion filters)"
+            ],
+            "note": "Specific flashing percentages and lab curves for *McCabe & Mrs. Miller* rest on secondary sources."
+          }
+        },
+        {
+          "id": "12",
+          "slug": "willis-the-godfather-1972",
+          "name": "Willis — The Godfather (1972)",
+          "attribution": "Gordon Willis",
+          "mode": "Color",
+          "lut_png": "luts/willis-the-godfather-1972.png",
+          "cube_file": "luts/Willis_TheGodfather_1972_65pt.cube",
+          "monograph_path": "monographs/12-willis-the-godfather-1972.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "12 — Gordon Willis (*The Godfather*, 1972)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Willis — The Godfather (1972)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Francis Ford Coppola (director/staging); credit top-lit chiaroscuro, deliberate underexposure, and warm brass-and-mahogany tonal architecture to Willis."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Violated Hollywood's sacred rule that a star's eyes must always be brightly lit—using strict overhead soft-box top-lighting and deliberate underexposure (often 1–2 stops below key) so eye sockets sink into ominous, sculptural shadow."
+              },
+              {
+                "label": "Reference",
+                "text": "*The Godfather* (1972; 35mm spherical Eastman 5254, 1.85:1 widescreen)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Overhead directional top-light or curtained single-window side light in dark-wood interiors, paired with deliberate negative density; keep highlights restrained and amber-warm while allowing backgrounds and eye sockets to fall deeply into rich tobacco-black shadow."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot spherical 1.85:1 on classic Bausch & Lomb Baltar/Super Baltar and Cooke lenses with deliberate warm print timing. On Sirui 1.33x / CinemaScope 2.39:1, use restrained, symmetrical architectural framing and keep cameras level—avoid flashy anamorphic flare tricks that break Willis's austere stillness."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Eye-level soft ring/fill lighting, bright cool daylight rooms, or aggressive shadow recovery that exposes details meant to stay buried."
+              }
+            ],
+            "sources": [
+              "Library of Congress, National Film Preservation Board, *The Godfather* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/godfather.pdf (supports: 1972 release, Francis Ford Coppola direction, Gordon Willis cinematography credit, and low-key shadow/amber aesthetic)",
+              "University of Zurich, *Timeline of Historical Colors in Photography and Film*, *The Godfather (1972)*: https://filmcolors.org/galleries/the-godfather-1972/ (supports: Eastman Color print documentation, warm amber/dark shadow palette analysis, and archival color frames)",
+              "Academy Museum of Motion Pictures, *The Godfather in 4K* program: https://www.academymuseum.org/programs/detail/the-godfather-018cf5ec-5587-3e49-f725-68eec2118633 (supports: title and screening context via short text and JSON-LD; JS-rendered page, does not cover cinematography specs)"
+            ],
+            "note": "Scene-by-scene underexposure stop counts and complete lens logs were not verified from a primary production sheet."
+          }
+        },
+        {
+          "id": "13",
+          "slug": "almendros-days-of-heaven-1978",
+          "name": "Almendros — Days of Heaven (1978)",
+          "attribution": "Néstor Almendros *(add'l: Haskell Wexler)*",
+          "mode": "Color",
+          "lut_png": "luts/almendros-days-of-heaven-1978.png",
+          "cube_file": "luts/Almendros_DaysOfHeaven_1978_65pt.cube",
+          "monograph_path": "monographs/13-almendros-days-of-heaven-1978.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "13 — Néstor Almendros (*Days of Heaven*, 1978)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Almendros — Days of Heaven (1978)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Terrence Malick (director/staging); credit principal camera authorship and magic-hour natural-light discipline to Almendros, explicitly noting **Haskell Wexler** for additional photography after Almendros departed for a prior commitment with Truffaut."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected artificial daylight arc fill and multi-unit night lighting—scheduling entire exterior scenes into the narrow 25-minute \"magic hour\" window after sunset, with unlit golden-horizon backlighting and single-source kerosene/firelight after dark."
+              },
+              {
+                "label": "Reference",
+                "text": "*Days of Heaven* (1978; 35mm spherical Panavision, 1.85:1 widescreen, Eastman 5247)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Backlit twilight horizon light (sun just below the horizon, sky glowing warm amber-rose against cooling violet-blue prairie shadows) or genuine single-flame night practicals; meter for the sky/backlight halo and let foreground figures hold poetic silhouette weight."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot spherical 35mm (released in 70mm blow-up for large-screen clarity) with vintage glass and minimal diffusion. On Sirui 1.33x / CinemaScope 2.39:1, magic-hour backlighting produces long luminous horizon lines—guard against blown-out mid-afternoon sun, which ruins the twilight palette."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Harsh midday overhead sun, artificial bounce cards lighting up backlit silhouettes, or heavy sunset-orange saturation sliders that turn twilight into a postcard filter."
+              }
+            ],
+            "sources": [
+              "Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Days of Heaven*, inducted 2007): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1978 release year, and 2007 induction year only; does not cover cinematography specs)",
+              "Wikipedia, *Days of Heaven* (secondary): https://en.wikipedia.org/wiki/Days_of_Heaven (supports: Néstor Almendros and Haskell Wexler cinematography credits, secondary summary of magic-hour natural-light shooting and 35mm production)"
+            ],
+            "note": "Published accounts differ on Haskell Wexler's share of the finished footage (roughly one-third to over half)."
+          }
+        },
+        {
+          "id": "14",
+          "slug": "storaro-apocalypse-now-1979",
+          "name": "Storaro — Apocalypse Now (1979)",
+          "attribution": "Vittorio Storaro",
+          "mode": "Color",
+          "lut_png": "luts/storaro-apocalypse-now-1979.png",
+          "cube_file": "luts/Storaro_ApocalypseNow_1979_65pt.cube",
+          "monograph_path": "monographs/14-storaro-apocalypse-now-1979.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "14 — Vittorio Storaro (*Apocalypse Now*, 1979)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Storaro — Apocalypse Now (1979)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Francis Ford Coppola (director/staging); credit Technovision anamorphic camera authorship, Caravaggio-inspired chiaroscuro, and symbolic color-temperature collisions to Storaro."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected naturalistic documentary neutrality for war cinema—turning jungle combat into operatic color symbolism where violent fiery amber/napalm highlights collide against dense, humid emerald-teal shadows and total black voids."
+              },
+              {
+                "label": "Reference",
+                "text": "*Apocalypse Now* (1979; 35mm Technovision anamorphic, 2.39:1 Scope)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "High-ratio chiaroscuro—searing warm directional light (fire, flares, low tropical sun, practical haze) slicing through deep cool-shadowed foliage or smoky interiors; protect deep shadow density so color contrast carries emotional force."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Native 2.39:1 Technovision anamorphic cinema—maps directly to Sirui 1.33x / CinemaScope 2.39:1 framing, where horizontal practical flares and wide smoke-filled silhouettes reinforce Storaro's compositional rhythm."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat evenly lit overcast exteriors, neutral white-balanced interiors with no warm/cool tension, or pastel shadow lifting."
+              }
+            ],
+            "sources": [
+              "University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Apocalypse Now (1979)*: https://filmcolors.org/galleries/apocalypse-now-1979/ (supports: 1979 release, Vittorio Storaro color design, Eastman Color / Technicolor dye-transfer context, and archival color frames)",
+              "Academy Museum of Motion Pictures, *Apocalypse Now: The Final Cut* program: https://www.academymuseum.org/programs/detail/apocalypse-now-the-final-cut-019fc8ac-74f2-14e8-a9ff-c4e36600841a (supports: restoration screening notes, Francis Ford Coppola and Vittorio Storaro context)",
+              "AFI Silver Theatre and Cultural Center, *Apocalypse Now: The Final Cut*: https://silver.afi.com/movies/detail/0100000656/ (supports: release year, theatrical restoration notes, and general film overview)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "15",
+          "slug": "muller-paris-texas-1984",
+          "name": "Müller — Paris, Texas (1984)",
+          "attribution": "Robby Müller",
+          "mode": "Color",
+          "lut_png": "luts/muller-paris-texas-1984.png",
+          "cube_file": "luts/Muller_ParisTexas_1984_65pt.cube",
+          "monograph_path": "monographs/15-muller-paris-texas-1984.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "15 — Robby Müller (*Paris, Texas*, 1984)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Müller — Paris, Texas (1984)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Wim Wenders (director/staging); credit poetic natural-light color cinematography and unforced Americana optical clarity to Müller."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected studio-corrected color harmony and heavy artificial fill—letting raw American highway sunlight, dusty Mojave skies, and uncorrected emerald-green fluorescent interiors coexist with bold primary wardrobe/motel color accents."
+              },
+              {
+                "label": "Reference",
+                "text": "*Paris, Texas* (1984; 35mm spherical color negative, 1.66:1 European widescreen)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Honest available daylight (sun-baked desert highways, overcast motel lots) and ungelled practical interiors (fluorescent green/cyan booths, warm incandescent signs); keep highlights clean and midtones open so vivid reds, greens, and turquoise sky tones sing naturally."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot spherical 1.66:1 with crisp, unadorned lensing and wide open-road horizons. On Sirui 1.33x / CinemaScope 2.39:1, wide architectural/roadside framing amplifies Müller's lonely desert scale—avoid heavy lens diffusion or over-stylized grading that masks genuine ambient color casts."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Muted desaturated \"indie\" flatness, artificial studio fill, or neutralizing the fluorescent green/cyan interior casts that anchor the film's emotional palette."
+              }
+            ],
+            "sources": [
+              "Janus Films, *Paris, Texas* catalog page: https://www.janusfilms.com/films/1301 (supports: 1984 release, Wim Wenders direction, and general film synopsis; does not list film stock or camera specs)",
+              "Wikipedia, *Paris, Texas (film)* (secondary): https://en.wikipedia.org/wiki/Paris,_Texas_(film) (supports: Robby Müller cinematography credit, secondary summary of 1.66:1 framing, fluorescent/neon night color, and Southwest locations)"
+            ],
+            "note": "Commonly reported as Eastman Kodak color negative; exact stock logs were not independently verified from a primary lab sheet."
+          }
+        },
+        {
+          "id": "16",
+          "slug": "ballhaus-goodfellas-1990",
+          "name": "Ballhaus — Goodfellas (1990)",
+          "attribution": "Michael Ballhaus",
+          "mode": "Color",
+          "lut_png": "luts/ballhaus-goodfellas-1990.png",
+          "cube_file": "luts/Ballhaus_Goodfellas_1990_65pt.cube",
+          "monograph_path": "monographs/16-ballhaus-goodfellas-1990.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "16 — Michael Ballhaus (*Goodfellas*, 1990)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Ballhaus — Goodfellas (1990)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Martin Scorsese (director/staging); credit kinetic 360-degree camera choreography, glossy nocturnal contrast, and vivid New York tungsten/crimson energy to Ballhaus."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Abandoned detached, static wide-shot observation for relentless, fluid camera motion (Steadicam corridors, 360-degree tracking circles) paired with razor-clean, high-energy urban color and glossy shadow depth."
+              },
+              {
+                "label": "Reference",
+                "text": "*Goodfellas* (1990; 35mm spherical Arriflex 35BL cameras, 1.85:1 widescreen)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Punchy nocturnal practicals, tungsten bar/nightclub warmth, rich crimson/ruby practical accents, and crisp urban daylight; expose for clean highlight snap on glass, chrome, and skin while anchoring dark suits and city nights in deep, glossy black."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot spherical 1.85:1 with mobile, agile lensing suited to tight diners, kitchens, and nightclubs. On Sirui 1.33x / CinemaScope 2.39:1, use dynamic foreground-to-background movement and practical tungsten pools—keep focus crisp and color unapologetically vibrant without digital neon clipping."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Washed-out matte black floors, slow pastel desaturation, or flat overcast lighting lacking nocturnal gloss."
+              }
+            ],
+            "sources": [
+              "*British Cinematographer*, *Michael Ballhaus ASC: 1935–2017* (Apr 14, 2017): https://britishcinematographer.co.uk/michael-ballhaus-asc-1935-2017/ (supports: Michael Ballhaus's *Goodfellas* cinematography credit with Martin Scorsese, career overview, and 360-degree tracking-shot legacy; does not list *Goodfellas* camera or lens models)",
+              "Academy Museum of Motion Pictures, *GoodFellas* program: https://www.academymuseum.org/programs/detail/goodfellas (supports: title, Martin Scorsese credit, and screening context via JSON-LD; JS-rendered page, does not cover cinematography specs)",
+              "Wikipedia, *Goodfellas* (secondary): https://en.wikipedia.org/wiki/Goodfellas (supports: 1990 release, secondary summary of the Copacabana Steadicam shot, 1.85:1 format, and Arriflex 35BL production context)"
+            ],
+            "note": "No open primary technical production log for *Goodfellas* (Arriflex 35BL cameras, Kodak negative stock, or specific Zeiss Super Speed / Cooke Varotal lens models) was readable in this session (ARRI's `100.arri.com` timeline page was a JS-only shell with no static text)."
+          }
+        },
+        {
+          "id": "17",
+          "slug": "kaminski-saving-private-ryan-1998",
+          "name": "Kamiński — Saving Private Ryan (1998)",
+          "attribution": "Janusz Kamiński",
+          "mode": "Color (ENR)",
+          "lut_png": "luts/kaminski-saving-private-ryan-1998.png",
+          "cube_file": "luts/Kaminski_SavingPrivateRyan_1998_65pt.cube",
+          "monograph_path": "monographs/17-kaminski-saving-private-ryan-1998.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "17 — Janusz Kamiński (*Saving Private Ryan*, 1998)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Kamiński — Saving Private Ryan (1998)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Steven Spielberg (director/staging); credit stripped-back handheld documentary camerawork, 45°/90° narrow-shutter clarity, and Technicolor ENR / bleach-bypass photochemical architecture to Kamiński."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Stripped the protective lens coatings off vintage Panavision glass, narrowed the shutter angle for staccato combat sharpness, and ran the print through **ENR / bleach-bypass silver retention**—heavily draining color saturation while crushing shadows and blooming chalky highlights."
+              },
+              {
+                "label": "Reference",
+                "text": "*Saving Private Ryan* (1998; 35mm spherical Panavision, 1.85:1 widescreen, ENR bleach-bypass print process)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Overcast diffused daylight, backlit atmospheric smoke/haze, and stark practical shafts; expose to let silver-retained highlights bloom softly while olive, steel, and mud tones compress into heavy, metallic low-chroma density."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot spherical 1.85:1 with uncoated/stripped lenses that lowered micro-contrast and induced atmospheric veiling flare. Translating to Sirui 1.33x / CinemaScope 2.39:1 pairs ENR silver-retention contrast with wide horizontal framing—avoid adding extra contrast or saturation curves downstream, as bleach-bypass math already pushes steep shadow density."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "High-saturation bright blue skies, glossy commercial lighting, or crisp color-checker skin rendering that contradicts silver-retention photochemistry."
+              }
+            ],
+            "sources": [
+              "Industrial Light & Magic (ILM), *Saving Private Ryan*: https://www.ilm.com/vfx/saving-private-ryan/ (supports: Janusz Kamiński's reduced camera shutter angle and handheld camera approach for the 1998 Normandy landing sequence)",
+              "Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Saving Private Ryan*, inducted 2014): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1998 release year, and 2014 induction year only; does not cover cinematography specs)",
+              "Wikipedia, *Saving Private Ryan* (secondary): https://en.wikipedia.org/wiki/Saving_Private_Ryan (supports: secondary summary of 45°/90° shutter angles, stripped Panavision lens coatings, Technicolor ENR silver-retention processing, and ~60% desaturation figure)"
+            ],
+            "note": "ILM confirms Kamiński's reduced shutter angle and handheld Normandy camera work; specific 45°/90° values, stripped lens coatings, ENR lab specs, and the commonly cited ~60% desaturation percentage rest on secondary sources (no open primary ASC or lab report was found in this session)."
+          }
+        },
+        {
+          "id": "18",
+          "slug": "hall-road-to-perdition-2002",
+          "name": "Hall — Road to Perdition (2002)",
+          "attribution": "Conrad L. Hall",
+          "mode": "Color",
+          "lut_png": "luts/hall-road-to-perdition-2002.png",
+          "cube_file": "luts/Hall_RoadToPerdition_2002_65pt.cube",
+          "monograph_path": "monographs/18-hall-road-to-perdition-2002.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "18 — Conrad Hall (*Road to Perdition*, 2002)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Hall — Road to Perdition (2002)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Sam Mendes (director/staging); credit rain-soaked Depression-era chiaroscuro, silhouette storytelling, and restrained cool-slate tonal poetry to Conrad L. Hall."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected brightly lit period nostalgia and exposition-heavy face illumination—using rain-streaked glass, lone streetlamps, and deep slate-blue/green shadow pools to conceal faces until the exact narrative beat demands revelation."
+              },
+              {
+                "label": "Reference",
+                "text": "*Road to Perdition* (2002; Super 35mm spherical, 2.39:1 Scope aspect ratio)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Overcast winter daylight, rain-soaked nocturnal backlights, and single warm interior practicals carved out of deep steel-blue and slate-green shadow fields; meter to preserve wet specular highlights and quiet shadow texture without lifting midtones."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Composed natively for 2.39:1 widescreen (Super 35mm extracted to Scope)—translates directly to Sirui 1.33x / CinemaScope 2.39:1 framing, where rain streaks, corridor frames-within-frames, and horizontal backlight shafts echo Hall's austere visual discipline."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Warm sunny afternoon snapshots, evenly filled portraits, or over-brightened shadow recovery that erases silhouetted drama."
+              }
+            ],
+            "sources": [
+              "Academy Museum of Motion Pictures, *Road to Perdition in 35mm* program: https://www.academymuseum.org/programs/detail/road-to-perdition-019fce2f-801e-c756-e852-6f258f23222f (supports: 2002 release, 35mm theatrical format, Sam Mendes direction, and general screening context; does not cover Conrad Hall's lighting specs)",
+              "Wikipedia, *Road to Perdition* (secondary): https://en.wikipedia.org/wiki/Road_to_Perdition (supports: Conrad L. Hall cinematography credit, Academy Award, and secondary summary of rain/window backlighting and 2.39:1 anamorphic framing)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "19",
+          "slug": "richardson-inglourious-basterds-2009",
+          "name": "Richardson — Inglourious Basterds (2009)",
+          "attribution": "Robert Richardson",
+          "mode": "Color",
+          "lut_png": "luts/richardson-inglourious-basterds-2009.png",
+          "cube_file": "luts/Richardson_InglouriousBasterds_2009_65pt.cube",
+          "monograph_path": "monographs/19-richardson-inglourious-basterds-2009.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "19 — Robert Richardson (*Inglourious Basterds*, 2009)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Richardson — Inglourious Basterds (2009)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Quentin Tarantino (director/staging); credit Panavision anamorphic camera authorship, bold top-key highlight bloom, and high-contrast saturated color architecture to Richardson."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Defied conservative \"protect every highlight at all costs\" digital orthodoxy—driving powerful overhead tungsten/HMI keys and hot edge-lights deliberately into luminous upper-shoulder bloom while holding deep, rich shadow blacks and saturated wardrobe/set primaries."
+              },
+              {
+                "label": "Reference",
+                "text": "*Inglourious Basterds* (2009; 35mm Panavision anamorphic, 2.39:1 Scope)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Strong motivated overhead top-keys, sunlit window shafts, and hot hair/shoulder edge lights paired with deep shadow negative fill; allow bright practicals and sunlit tables to glow richly near white while retaining bold color density in midtones and shadows."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Native 2.39:1 Panavision anamorphic heritage (Panavision anamorphic primes and zooms)—translates directly to Sirui 1.33x / CinemaScope 2.39:1, where bright overhead keys and practicals naturally evoke Richardson's signature edge halation and widescreen tension."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Flat, low-contrast log-style grading with pulled-down highlights, or muddy shadow lifting that removes Richardson's punchy black floor."
+              }
+            ],
+            "sources": [
+              "Eastman Kodak, *Shot on Kodak 35mm, Quentin Tarantino's 'Once Upon a Time in Hollywood'*: https://www.kodak.com/en/motion/blog-post/quentin-tarantino-once-upon-a-time-in-hollywood/ (supports: Kodak's listing of *Inglourious Basterds* (2009) among Quentin Tarantino and Robert Richardson's 35mm film collaborations; the article's specific lens/stock details cover *Once Upon a Time in Hollywood*, not *Inglourious Basterds*)",
+              "Wikipedia, *Inglourious Basterds* (secondary): https://en.wikipedia.org/wiki/Inglourious_Basterds (supports: 2009 release, Robert Richardson cinematography credit, and secondary production overview)",
+              "Wikipedia, *Robert Richardson (cinematographer)* (secondary): https://en.wikipedia.org/wiki/Robert_Richardson_(cinematographer) (supports: cinematographer biography, filmography, and secondary summary of his lighting style)"
+            ],
+            "note": "No open primary technical source specifically detailing *Inglourious Basterds* (2009) Panavision anamorphic lens series or Kodak film stocks was found in this session."
+          }
+        },
+        {
+          "id": "20",
+          "slug": "lubezki-the-revenant-2015",
+          "name": "Lubezki — The Revenant (2015)",
+          "attribution": "Emmanuel Lubezki",
+          "mode": "Color",
+          "lut_png": "luts/lubezki-the-revenant-2015.png",
+          "cube_file": "luts/Lubezki_TheRevenant_2015_65pt.cube",
+          "monograph_path": "monographs/20-lubezki-the-revenant-2015.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "20 — Emmanuel Lubezki (*The Revenant*, 2015)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Lubezki — The Revenant (2015)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Alejandro G. Iñárritu (director/staging); credit ARRI digital-cinema camera authorship (primarily Alexa M and XT, with the Alexa 65 for selected sequences), strict available-light exposure discipline, and wide-angle kinetic immersion to Lubezki."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected studio lighting trucks and artificial night-exterior rigs across an entire winter frontier production—shooting almost exclusively with natural overcast/twilight sky and real campfires on wide-angle digital cameras close to the subject's breath."
+              },
+              {
+                "label": "Reference",
+                "text": "*The Revenant* (2015; ARRI Alexa 65 / Alexa XT, 2.39:1 Scope, wide-angle Prime 65 / Master Primes)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Pure available overcast/twilight daylight (cool pine-slate snow air, clean neutral whites) or unassisted open-flame night firelight; keep white balance honest to cold winter ambient air, preserving ultra-clean shadow clarity and unvarnished skin texture."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot primarily on Alexa M and XT, with the Alexa 65 for selected sequences, in 2.39:1 with very wide lenses (12mm–24mm equivalents) at crisp infinity-to-foreground depth. On Sirui 1.33x / CinemaScope 2.39:1, favor wide focal lengths, natural overcast or twilight locations, and zero artificial warm/cool split gimmicks."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Heavy stylized color tints, warm studio softboxes, or soft telephoto compression that breaks Lubezki's visceral wide-angle immediacy."
+              }
+            ],
+            "sources": [
+              "ARRI, *ALEXA XT and ALEXA 65 on \"The Revenant\"*: https://www.arri.com/news-en/alexa-xt-and-alexa-65-on-the-revenant- (supports: Emmanuel Lubezki's use of ARRI ALEXA XT, ALEXA M, and ALEXA 65 cameras with ARRI/Master Prime lenses and natural-light production approach)",
+              "ARRI, *ALEXA 65 productions ramp up*: https://www.arri.com/news-en/alexa-65-productions-ramp-up/46960-46960 (supports: ARRI ALEXA 65 65mm digital cinema system overview and adoption on *The Revenant*)",
+              "Wikipedia, *The Revenant (2015 film)* (secondary): https://en.wikipedia.org/wiki/The_Revenant_(2015_film) (supports: 2015 release, Alejandro G. Iñárritu direction, and secondary press summary of the campfire bulb exception)"
+            ],
+            "note": "Secondary press interviews report a single artificial-light exception (small bulbs augmenting a wind-blown campfire)."
+          }
+        },
+        {
+          "id": "21",
+          "slug": "deakins-blade-runner-2049-2017",
+          "name": "Deakins — Blade Runner 2049 (2017)",
+          "attribution": "Roger Deakins",
+          "mode": "Color",
+          "lut_png": "luts/deakins-blade-runner-2049-2017.png",
+          "cube_file": "luts/Deakins_BladeRunner2049_2017_65pt.cube",
+          "monograph_path": "monographs/21-deakins-blade-runner-2049-2017.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "21 — Roger Deakins (*Blade Runner 2049*, 2017)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Deakins — Blade Runner 2049 (2017)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Denis Villeneuve (director/staging); credit digital-cinema Alexa XT/Mini camera authorship, monumental silhouette staging, and single-source atmospheric color architecture to Deakins."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected cluttered cyberpunk multi-color neon chaos—distilling futuristic architecture into stark, disciplined monochromatic-leaning environments (sodium-amber dust, cold sea-fog slate, rippling caustic water light) where bold silhouettes carry the frame."
+              },
+              {
+                "label": "Reference",
+                "text": "*Blade Runner 2049* (2017; ARRI Alexa XT/Mini with ARRI/Zeiss Master Primes, 2.39:1 Scope)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Single dominant motivated environmental light source (vast frosted skylight, sodium dust haze, caustic reflection) with surgical negative fill and clean silhouette edges; keep shadows dense, neutral, and noise-free with smooth, controlled highlight roll-off."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Shot spherical digital (2.39:1 extraction on ultra-clean Master Primes—Deakins intentionally avoided vintage anamorphic flare artifacts here). When using Sirui 1.33x / CinemaScope 2.39:1, flag extraneous light to keep optical flare disciplined and let clean architectural geometry dominate."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Busy rainbow RGB lighting, muddy low-contrast shadows, or uncontrolled lens flare washing out Deakins's razor-clean black silhouettes."
+              }
+            ],
+            "sources": [
+              "ARRI, *Lighting \"Blade Runner 2049\"*: https://www.arri.com/news-en/lighting-blade-runner-2049- (supports: gaffer Bill O'Leary's primary account of ARRI camera, grip, and lighting packages on *Blade Runner 2049*)",
+              "*British Cinematographer*, *Roger Deakins CBE BSC ASC / Blade Runner 2049*: https://britishcinematographer.co.uk/roger-deakins-cbe-bsc-asc-blade-runner-2049/ (supports: Roger Deakins's primary interview on ARRI ALEXA XT/Mini, Master Primes, spherical 2.39:1 framing, atmospheric color washes, and practical rigs)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "22",
+          "slug": "van-hoytema-oppenheimer-2023",
+          "name": "van Hoytema — Oppenheimer (2023)",
+          "attribution": "Hoyte van Hoytema",
+          "mode": "Color",
+          "lut_png": "luts/van-hoytema-oppenheimer-2023.png",
+          "cube_file": "luts/VanHoytema_Oppenheimer_2023_65pt.cube",
+          "monograph_path": "monographs/22-van-hoytema-oppenheimer-2023.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "22 — Hoyte van Hoytema (*Oppenheimer*, 2023)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`van Hoytema — Oppenheimer (2023)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Christopher Nolan (director/staging); credit 65mm / IMAX 15/70mm large-format camera authorship and tactile handheld intimacy to van Hoytema. *(Stock note: the film alternates Kodak 65mm color stock for subjective sequences with custom Kodak Double-X 65mm monochrome for objective sequences; this profile studies the primary 65mm color negative.)*"
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Defied the convention that IMAX 15/70mm is strictly a locked-off landscape format—bringing massive 65mm lenses right into handheld psychological close-ups, pairing desert-sun warmth and rich photochemical skin density with heavy shadow weight."
+              },
+              {
+                "label": "Reference",
+                "text": "*Oppenheimer* (2023; 65mm Panavision System 65 & IMAX 15/70mm, Kodak Vision3 5219 / 5207, 2.20:1 / 1.43:1)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Tactile natural desert daylight, incandescent lecture-hall tungsten, and practical window keys with real photochemical contrast; expose for dense, sculpted skin tones (warm copper/ochre daylight, deep shadow falloff) without synthetic digital highlight flattening."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Large-format 65mm/IMAX lenses yield shallow focus planes with remarkably smooth focus falloff and natural edge-to-edge density. On Sirui 1.33x / CinemaScope 2.39:1, embrace intimate close-ups alongside stark desert horizon frames and avoid digital noise-reduction/sharpening that strips photochemical grain tactility."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Clinical flat-lit corporate interiors, overly cool/clinical skin tones, or lifted gray shadows that erode 65mm print density."
+              }
+            ],
+            "sources": [
+              "Eastman Kodak, *Cinematographer Hoyte van Hoytema NSC FSF ASC gets up-close & personal on Oppenheimer*: https://www.kodak.com/en/motion/blog-post/oppenheimer/ (supports: Hoyte van Hoytema's primary account of 65mm IMAX / 5-perf 65mm photography, Panavision System 65 lenses, and custom Kodak Double-X 5222 65mm B&W stock)",
+              "Wikipedia, *Oppenheimer (film)* (secondary): https://en.wikipedia.org/wiki/Oppenheimer_(film) (supports: 2023 release, Christopher Nolan direction, and secondary summary of color vs. B&W narrative structure)"
+            ],
+            "note": null
+          }
+        },
+        {
+          "id": "39",
+          "slug": "cronenweth-blade-runner-1982",
+          "name": "Cronenweth — Blade Runner (1982)",
+          "attribution": "Jordan Cronenweth",
+          "mode": "Color",
+          "lut_png": "luts/cronenweth-blade-runner-1982.png",
+          "cube_file": "luts/Cronenweth_BladeRunner_1982_65pt.cube",
+          "monograph_path": "monographs/39-cronenweth-blade-runner-1982.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "39 — Jordan Cronenweth (*Blade Runner*, 1982)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Cronenweth — Blade Runner (1982)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Ridley Scott (director/staging); credit Panavision anamorphic camera authorship, front-projected Xenon searchlight shaft architecture, and high-speed smoky tungsten chiaroscuro to Jordan Cronenweth."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected clean, brightly lit 1970s sci-fi futurism—drenching Los Angeles 2019 in physical rain, dense oil smoke, high-contrast film noir silhouettes, and sweeping Xenon backlight shafts piercing deep charcoal shadows on fast Panavision anamorphic glass."
+              },
+              {
+                "label": "Reference",
+                "text": "*Blade Runner* (1982; 35mm Panavision C-Series anamorphic, 2.39:1 Scope, Eastman Kodak 35mm tungsten negative)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Strong motivated backlight shafts (headlights, searchlights, streetlamps) cutting through rain, steam, or haze against dark wet foreground silhouettes and localized amber/neon storefront reflections; keep shadow depth smoky and authoritative without lifting haze into flat gray."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Native 2.39:1 Panavision anamorphic cinema—maps directly to Sirui 1.33x / CinemaScope 2.39:1 where horizontal practical flares and backlit rain/mist echo Cronenweth's visual grammar. Pairs historically with `#21 Deakins — Blade Runner 2049 (2017)` across a 35-year optical arc."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Clean midday sunlight, synthetic magenta/purple \"cyberpunk\" neon overlays, or unmotivated flat front fill that kills the silhouette edge."
+              }
+            ],
+            "sources": [
+              "Library of Congress, National Film Preservation Board, *Blade Runner* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/blade_runner.pdf (supports: 1982 release, Ridley Scott direction, Jordan Cronenweth cinematography credit, and neo-noir rain/neon atmosphere)",
+              "University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Blade Runner (1982)*: https://filmcolors.org/galleries/blade-runner-1982/ (supports: Eastman Color Print Film 5384/7384 archival holdings at Academy Film Archive and LoC, and citations to July/Nov 1982 *American Cinematographer* articles)",
+              "Wikipedia, *Blade Runner* (secondary): https://en.wikipedia.org/wiki/Blade_Runner (supports: secondary summary of Panavision anamorphic format, Eastman 5247/5293 negative stocks, and smoke/backlighting technique)"
+            ],
+            "note": "No open full-text primary 1982 *American Cinematographer* or Panavision production log was reachable in this session; Panavision C-Series anamorphic lenses and the reel-by-reel Eastman 5247/5293 negative stock breakdown rest on secondary sources."
+          }
+        },
+        {
+          "id": "40",
+          "slug": "wolski-dark-city-1998",
+          "name": "Wolski — Dark City (1998)",
+          "attribution": "Dariusz Wolski",
+          "mode": "Color",
+          "lut_png": "luts/wolski-dark-city-1998.png",
+          "cube_file": "luts/Wolski_DarkCity_1998_65pt.cube",
+          "monograph_path": "monographs/40-wolski-dark-city-1998.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "40 — Dariusz Wolski (*Dark City*, 1998)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Wolski — Dark City (1998)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Alex Proyas (director/staging); credit gothic 2.39:1 nocturnal neo-noir camera authorship, deep architectural black voids, and tarnished sodium-brass practical contrast to Dariusz Wolski."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Stripped daylight entirely from an urban sci-fi narrative—building a perpetual-night metropolis out of German Expressionist shadow masses, harsh overhead single-lamp pools, and sickly sodium-olive highlights colliding with subterranean emerald-charcoal darkness."
+              },
+              {
+                "label": "Reference",
+                "text": "*Dark City* (1998; Super 35mm extracted to 2.39:1 Scope, Kodak tungsten negative)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Isolated overhead practical lamps, narrow alley shafts, and wet cobblestone/brick nightscapes surrounded by total pitch-black architectural shadows; expose for dramatic bright-pool accents while allowing 70% of the frame to anchor cleanly in obsidian black."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Composed natively for 2.39:1 widescreen architectural symmetry and vertiginous Expressionist angles. On Sirui 1.33x / CinemaScope 2.39:1, favor hard top-down or side practicals in empty nocturnal streets and interiors—avoid bright colorful daytime scenes that clash with its muted gothic palette."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Evenly illuminated rooms, sunny blue-sky exteriors, or aggressive shadow recovery that exposes unlit darkness meant to remain opaque."
+              }
+            ],
+            "sources": [
+              "Wikipedia, *Dark City (1998 film)* (secondary): https://en.wikipedia.org/wiki/Dark_City_(1998_film) (supports: 1998 release, Alex Proyas direction, Dariusz Wolski cinematography credit, and secondary production overview)",
+              "Wikipedia, *Dariusz Wolski* (secondary): https://en.wikipedia.org/wiki/Dariusz_Wolski (supports: cinematographer biography and filmography)"
+            ],
+            "note": "No open primary or institutional technical source (ASC, Kodak, Panavision, or *British Cinematographer*) for *Dark City* (1998) was found in this session; all technical details rely on secondary sources."
+          }
+        },
+        {
+          "id": "41",
+          "slug": "pope-the-matrix-1999",
+          "name": "Pope — The Matrix (1999)",
+          "attribution": "Bill Pope",
+          "mode": "Color",
+          "lut_png": "luts/pope-the-matrix-1999.png",
+          "cube_file": "luts/Pope_TheMatrix_1999_65pt.cube",
+          "monograph_path": "monographs/41-pope-the-matrix-1999.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "41 — Bill Pope (*The Matrix*, 1999)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Pope — The Matrix (1999)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Lana and Lilly Wachowski (directors/staging); credit 2.39:1 Scope camera authorship, kinetic urban framing, and disciplined dichotomous color architecture to Bill Pope."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Codified color temperature as explicit ontological storytelling—separating the simulated Matrix (disciplined CRT phosphor-emerald cast, crisp fluorescent glass, obsidian leather blacks) from the unsimulated real world (cold steel-blue) without turning skin or highlights into muddy distortion."
+              },
+              {
+                "label": "Reference",
+                "text": "*The Matrix* (1999; Super 35mm to 2.39:1 Scope, Kodak Vision 500T/200T — calibrated specifically to Pope's 1999 theatrical print and 2018 4K UHD supervised balance rather than the heavier 2004 DVD green re-grade)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Cool overhead office fluorescents, concrete corridors, rain-slick glass towers, dark leather/wool wardrobe, and sharp specular chrome highlights; keep contrast brisk and shadows deep obsidian so the restrained phosphor-green midtone bias reads as architectural tension rather than a heavy filter."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Native 2.39:1 Scope framing driven by crisp wide-to-normal optics and clean specular edges. Translates directly to Sirui 1.33x / CinemaScope 2.39:1 in modern glass/concrete urban interiors, subway stations, and overcast city streets."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Warm golden-hour nature landscapes, soft pastoral portraits, or stacking additional green tint sliders on top of the LUT (which reproduces the muddy 2004 DVD look Pope himself rejected)."
+              }
+            ],
+            "sources": [
+              "*British Cinematographer*, *Bill Pope ASC / The Matrix*: https://britishcinematographer.co.uk/bill-pope-asc-the-matrix/ (supports: Bill Pope ASC's direct account of using spherical rather than anamorphic lenses for early VFX compatibility, the cursor-green Matrix tint, and the cold-blue real-world palette)",
+              "Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*The Matrix*, inducted 2012): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1999 release year, and 2012 induction year only; does not cover cinematography specs)",
+              "Wikipedia, *The Matrix* (secondary): https://en.wikipedia.org/wiki/The_Matrix (supports: 1999 release, Wachowskis direction, and secondary summary of Super 35 / Kodak Vision stocks and home-video grading history)"
+            ],
+            "note": "*British Cinematographer* confirms spherical lenses and the green-vs.-blue palette directly from Bill Pope; specific Kodak Vision stock mixes and the 2004 DVD vs. 2018 4K UHD grading history rest on secondary sources."
+          }
+        },
+        {
+          "id": "42",
+          "slug": "miranda-tron-legacy-2010",
+          "name": "Miranda — Tron: Legacy (2010)",
+          "attribution": "Claudio Miranda",
+          "mode": "Color",
+          "lut_png": "luts/miranda-tron-legacy-2010.png",
+          "cube_file": "luts/Miranda_TronLegacy_2010_65pt.cube",
+          "monograph_path": "monographs/42-miranda-tron-legacy-2010.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "42 — Claudio Miranda (*Tron: Legacy*, 2010)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Miranda — Tron: Legacy (2010)`"
+              },
+              {
+                "label": "Director / Staging Context",
+                "text": "Joseph Kosinski (director/staging); credit large-scale digital 2.39:1 camera authorship, self-illuminated practical LED costume/set exposure, and grainless specular architectural noir to Claudio Miranda."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected the smoky, gritty, film-grain sci-fi template established in 1982—embracing early digital cinema's ultra-clean noise floor (Sony F35) to stage sleek glass-and-obsidian architecture lit almost entirely by practical self-illuminating ice-cyan and amber-orange light geometry."
+              },
+              {
+                "label": "Reference",
+                "text": "*Tron: Legacy* (2010; Sony CineAlta F35 digital cinema, 2.39:1 Scope / 1.78:1 IMAX)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Clean nocturnal glass architecture, glossy reflective floors, dark minimalist spaces, and localized crisp LED/practical line sources (cool white/ice-cyan vs. sharp amber accents); keep blacks razor-clean and grainless so geometric light reflections slice across dark surfaces."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Native 2.39:1 modern digital cinema with clinical micro-contrast and restrained specular flare. On Sirui 1.33x / CinemaScope 2.39:1, clean architectural reflections and horizontal anamorphic streaks from crisp LED practicals pair naturally—avoid dusty vintage haze or heavy artificial grain overlays."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Cluttered daytime streets, warm organic woodland palettes, or lifted matte blacks that blur Miranda's razor-sharp specular minimalism."
+              }
+            ],
+            "sources": [
+              "*British Cinematographer*, *Claudio Miranda ASC / Tron Legacy*: https://britishcinematographer.co.uk/claudio-miranda-asc-tron-legacy/ (supports: Claudio Miranda ASC's use of Sony F35 cameras, Pace stereoscopic 3D rigs, Codex uncompressed 4:4:4 recording, and Digital Domain VFX)",
+              "Wikipedia, *Tron: Legacy* (secondary): https://en.wikipedia.org/wiki/Tron:_Legacy (supports: 2010 release, Joseph Kosinski direction, and secondary summary of electroluminescent practical suits and aspect-ratio framing)"
+            ],
+            "note": "Practical suit lighting details and 2.39:1 / IMAX framing shifts rest on secondary sources beyond the *British Cinematographer* article."
+          }
+        }
+      ]
+    }
+  ]
+}

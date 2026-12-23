@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photographers &amp; Masters Profiles — Interactive LUT Viewer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <h1>Photographers &amp; Masters Profiles</h1>
+      <span class="badge-version" id="catalog-meta">50 Profiles · v1.4.0</span>
+    </div>
+    <div class="topbar-actions">
+      <label class="btn btn-primary" for="photo-input">Load Your Photo…</label>
+      <input id="photo-input" type="file" accept="image/*" hidden>
+      <button type="button" class="btn" id="btn-reset-sample">Reset to Sample</button>
+      <button type="button" class="btn" id="btn-download" title="Export graded image locally as PNG">Export PNG</button>
+      <a class="btn btn-ghost" href="https://github.com/suarezmarco111/photographers-masters-profiles" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <div class="notice-bar" role="note">
+    <strong>Interpretations, not reproductions:</strong>
+    These profiles are tonal and color interpretations in the spirit of each master's work—not physical reproductions of original film stocks, lenses, or darkroom chemistry.
+    <strong>Local browser processing only:</strong> Your photos are graded on-device via WebGL and are never uploaded anywhere.
+  </div>
+
+  <main class="workspace">
+    <!-- Left Sidebar: Profile Picker grouped by Part -->
+    <aside class="sidebar" aria-label="Profile catalog">
+      <div class="sidebar-controls">
+        <input
+          id="profile-search"
+          type="search"
+          placeholder="Filter 50 profiles (name, film, process)…"
+          aria-label="Filter profiles"
+          autocomplete="off"
+        >
+        <div class="mode-filters" role="group" aria-label="Filter by color mode">
+          <button type="button" class="chip active" data-filter="all">All (50)</button>
+          <button type="button" class="chip" data-filter="mono">Mono</button>
+          <button type="button" class="chip" data-filter="color">Color</button>
+        </div>
+      </div>
+      <nav id="profile-list" class="profile-list" aria-label="Profiles grouped by Part"></nav>
+    </aside>
+
+    <!-- Center Stage: WebGL Canvas + Before / After Split Slider -->
+    <section class="stage-column" aria-label="Interactive photo preview">
+      <div class="canvas-stage" id="drop-zone">
+        <div class="canvas-frame" id="canvas-frame">
+          <canvas id="gl-canvas" aria-label="Before and after profile comparison"></canvas>
+          <div class="split-line" id="split-line" aria-hidden="true">
+            <div class="split-handle" id="split-handle" title="Drag to compare Before / After">
+              <span aria-hidden="true">‹ ›</span>
+            </div>
+          </div>
+          <div class="pill pill-before" id="pill-before">Before · Original</div>
+          <div class="pill pill-after" id="pill-after">After</div>
+        </div>
+        <div class="drop-overlay" id="drop-overlay" hidden>
+          <div class="drop-overlay-inner">Drop image to preview locally (never uploaded)</div>
+        </div>
+        <div class="stage-error" id="stage-error" hidden role="alert"></div>
+      </div>
+
+      <div class="stage-toolbar">
+        <div class="toolbar-group toolbar-split">
+          <label for="split-range">Before / After</label>
+          <input id="split-range" type="range" min="0" max="100" value="50" step="0.5" aria-label="Before and after split position">
+          <span class="split-pct" id="split-pct">50%</span>
+        </div>
+        <div class="toolbar-group toolbar-buttons">
+          <button type="button" class="btn btn-sm" id="btn-split-50">50 / 50</button>
+          <button type="button" class="btn btn-sm" id="btn-split-after">100% After</button>
+          <button type="button" class="btn btn-sm" id="btn-hold-before" title="Hold mouse/touch to view original">Hold: Original</button>
+        </div>
+        <div class="toolbar-meta" id="render-status">Initializing WebGL…</div>
+      </div>
+    </section>
+
+    <!-- Right Panel: Monograph beside the image -->
+    <aside class="monograph-panel" aria-label="Active master monograph">
+      <article id="monograph-content" class="monograph-content">
+        <p class="muted">Loading catalog…</p>
+      </article>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
