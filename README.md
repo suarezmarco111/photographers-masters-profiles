@@ -1,6 +1,8 @@
 # Photographers & Masters Profiles
 
-Desktop-first, camera-literate catalog of **49 foundational photographers and cinematographers** (**50 verified Lightroom `.xmp` Enhanced Profiles** and **65-point `.cube` 3D LUTs**) spanning **1826–2023**:
+Desktop-first, camera-literate catalog of **49 foundational photographers and cinematographers** (**50 Lightroom `.xmp` Enhanced Profiles** and **65-point `.cube` 3D LUTs**, build- and round-trip-verified) spanning **1826–2023**:
+
+> **Scope & accuracy note:** Throughout this repository, **"verified"** means the automated build and round-trip integrity checks pass (LUT lattice, headers, MD5 hashes, UUIDs, and XMP binary tables match within 16-bit quantization tolerance)—it does **not** mean a profile reproduces the exact look of an original historical process. In particular, the **Part I (Origins)** profiles are tonal and color interpretations in the spirit of each process, not reproductions of its spectral response or materials.
 
 - **Part I — Origins of Photography (1826–1907):** Niépce, Daguerre, Cornelius, Bayard, Anna Atkins *(Cyanotype)*, Talbot, Wehnert-Beckmann, Southworth & Hawes, Cameron, George Davison *(Pinhole)*, Alfred Stieglitz *(Platinum/Palladium)*, Auguste & Louis Lumière *(Autochrome)*.
 - **Part II — Darkroom, Landscape & Cibachrome (1866–1995):** Ansel Adams, Edward Weston, Carleton Watkins, Eliot Porter, Lewis Baltz, Stephen Shore, Christopher Burkett, Nan Goldin *(Zone System selenium silver gelatin, Group f/64 contact prints, American West conservation, New Topographics, and silver dye-bleach Cibachrome/Ilfochrome)*.

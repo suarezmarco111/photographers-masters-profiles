@@ -1,6 +1,8 @@
 # Adobe Lightroom (`.xmp`) Enhanced Profiles
 
-Ready-to-import Lightroom Enhanced Profiles (`crs:PresetType="Look"`) compiled directly from `../scripts/build_xmp.py` using Adobe's DNG SDK `dng_rgb_table` binary format (`32×32×32` 16-bit sRGB 3D LUT, zlib-compressed, Adobe Base-85 encoded, MD5-verified, camera-agnostic, zero baked vignettes).
+Ready-to-import Lightroom Enhanced Profiles (`crs:PresetType="Look"`) compiled directly from `../scripts/build_xmp.py` using Adobe's DNG SDK `dng_rgb_table` binary format (`32×32×32` 16-bit sRGB 3D LUT, zlib-compressed, Adobe Base-85 encoded, MD5-checked on round-trip, camera-agnostic, zero baked vignettes).
+
+> **What `--verify` checks:** "Verified" in this repository means the build and binary round-trip integrity checks pass (the encoded XMP table decodes back to the exact LUT values within 16-bit quantization tolerance). It is a technical file-integrity check, not a claim that a profile physically reproduces a historical process.
 
 **No Photoshop or Camera Raw required.**
 

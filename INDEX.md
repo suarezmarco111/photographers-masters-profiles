@@ -1,6 +1,8 @@
 # Masters — Anamorphic & CinemaScope Profiles
 
-Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, and **Masters of Cinematography (1919–2023)** — **49 artists, 50 verified Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs**. No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, and **Masters of Cinematography (1919–2023)** — **49 artists, 50 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+
+> **Accuracy note:** In this catalog, **"verified"** means the build and round-trip checks pass (LUT and XMP table values match within 16-bit quantization tolerance)—it does **not** mean a profile matches the original historical process. The **Part I (Origins)** profiles are tonal and color interpretations in the spirit of each process, not reproductions of its spectral response or materials.
 
 ## Naming Standard
 - `[Surname] — [Work / Year]`
@@ -8,7 +10,7 @@ Desktop-first, camera-literate catalog spanning the **Origins of Photography (18
 
 ## Part I — Origins of Photography (1826–1907)
 
-Historical pre-orthochromatic, cyanotype, pinhole reciprocity, platinum/palladium, and additive Autochrome processes modeled strictly by spectral sensitivity, characteristic curve, and physical substrate/chemistry tonality—zero fake scratches, grain, blur, or vignettes.
+Tonal and color interpretations in the spirit of early pre-orthochromatic, cyanotype, pinhole, platinum/palladium, and additive Autochrome processes—zero fake scratches, grain, blur, or vignettes.
 
 | # | Profile Name | Attribution & Process | Mode | Monograph | 65pt `.cube` LUT |
 | --- | --- | --- | --- | --- | --- |
