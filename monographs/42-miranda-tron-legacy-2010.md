@@ -7,3 +7,10 @@
 - **Lighting & Exposure:** Clean nocturnal glass architecture, glossy reflective floors, dark minimalist spaces, and localized crisp LED/practical line sources (cool white/ice-cyan vs. sharp amber accents); keep blacks razor-clean and grainless so geometric light reflections slice across dark surfaces.
 - **Optical Translation Caveat:** Native 2.39:1 modern digital cinema with clinical micro-contrast and restrained specular flare. On Sirui 1.33x / CinemaScope 2.39:1, clean architectural reflections and horizontal anamorphic streaks from crisp LED practicals pair naturally—avoid dusty vintage haze or heavy artificial grain overlays.
 - **Failure Mode:** Cluttered daytime streets, warm organic woodland palettes, or lifted matte blacks that blur Miranda's razor-sharp specular minimalism.
+
+## Sources
+
+- *British Cinematographer*, *Claudio Miranda ASC / Tron Legacy*: https://britishcinematographer.co.uk/claudio-miranda-asc-tron-legacy/ (supports: Claudio Miranda ASC's use of Sony F35 cameras, Pace stereoscopic 3D rigs, Codex uncompressed 4:4:4 recording, and Digital Domain VFX)
+- Wikipedia, *Tron: Legacy* (secondary): https://en.wikipedia.org/wiki/Tron:_Legacy (supports: 2010 release, Joseph Kosinski direction, and secondary summary of electroluminescent practical suits and aspect-ratio framing)
+
+*Note:* Practical suit lighting details and 2.39:1 / IMAX framing shifts rest on secondary sources beyond the *British Cinematographer* article.

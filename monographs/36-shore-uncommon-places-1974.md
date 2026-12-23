@@ -7,3 +7,9 @@
 - **Lighting & Exposure:** Honest, unmanipulated afternoon daylight with open shadow detail, crisp sunlit facades, clear cyan-leaning skies, and unforced color balance; expose cleanly for open midtones and lucid color differentiation rather than moody shadow crushing.
 - **Optical Translation Caveat:** Large-format C-print color negative delivers wide exposure latitude, open shadows, and remarkably honest neutral whites and asphalt grays. On desktop RAW and wide CinemaScope framing, resist adding dark contrast or cinematic split-toning—let ordinary daylight geometry and genuine color relationships carry the frame.
 - **Failure Mode:** Heavy crushed blacks, moody "cinematic" teal-and-orange shifts, or underexposed dreary shadows that contradict Shore's crystalline daylight lucidity.
+
+## Sources
+
+- Art Institute of Chicago, Stephen Shore, *Bay Theater, Ashland, Wisconsin* (1973): https://www.artic.edu/artworks/104198/bay-theater-ashland-wisconsin (supports: related 1973 *Uncommon Places* chromogenic print holding and medium; different plate from *Merced River*)
+- Art Institute of Chicago, Stephen Shore, *U. S. 10, Post Falls, Idaho* (1974): https://www.artic.edu/artworks/104211/u-s-10-post-falls-idaho (supports: related 1974 *Uncommon Places* chromogenic print holding and medium; different plate from *Merced River*)
+- San Francisco Museum of Modern Art (SFMOMA), Stephen Shore, *Fifth Street and Broadway, Eureka, California, September 2, 1974*: https://www.sfmoma.org/artwork/2014.135/ (supports: related 1974 chromogenic print holding and medium; different plate from *Merced River*)
