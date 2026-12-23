@@ -1,7 +1,7 @@
 # 34 — Eliot Porter (*Glen Canyon*, 1962)
 
 - **Profile Name:** `Porter — Glen Canyon (1962)`
-- **Historical Process & Conservation Context:** 4×5 Kodachrome and Ektachrome color transparencies printed personally in his darkroom via the painstaking three-matrix **Kodak Dye Transfer** process; published by the Sierra Club in *In Wildness Is the Preservation of the World* (1962) and *The Place No One Knew: Glen Canyon on the Colorado* (1963), elevating intimate color wilderness photography into both fine art and conservation advocacy.
+- **Historical Process & Conservation Context:** 4×5 **Ektachrome** color transparencies (following his 1940s 4×5 Kodachrome work prior to Kodak's 1951 discontinuation of sheet Kodachrome) printed personally in his darkroom via the painstaking three-matrix **Kodak Dye Transfer** process; published by the Sierra Club in *In Wildness Is the Preservation of the World* (1962) and *The Place No One Knew: Glen Canyon on the Colorado* (1963), elevating intimate color wilderness photography into both fine art and conservation advocacy.
 - **Rule Broken:** Challenged both the fine-art dogma that "serious landscape photography must be black-and-white" and the postcard cliché of loud, oversaturated color—focusing downward on wet canyon walls, shaded lichen, reflected water, and quiet seasonal intimacy.
 - **Reference:** *The Place No One Knew: Glen Canyon on the Colorado* (1962–1963; Kodak Dye Transfer prints).
 - **Lighting & Exposure:** Shaded canyon bounce light, overcast forest interiors, wet stone, and reflected sky water (avoiding harsh noon glare); Dye Transfer rewards rich, velvety shadow color purity—deep wet terracotta sandstone, honest moss greens, and cool reflected canyon blues.
