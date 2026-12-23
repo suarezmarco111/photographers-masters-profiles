@@ -7,3 +7,9 @@
 - **Lighting & Exposure:** Clear morning or late-afternoon mountain sun carving massive granite cliffs and valley mist; wet-plate collodion's blue/UV sensitivity naturally lifts distant valley haze into luminous silver-cream aerial perspective while foreground pines anchor deeply in warm umber albumen shadow.
 - **Optical Translation Caveat:** Blue/UV-dominant spectral response (`B >> R`) renders clear blue mountain skies bright and misty rather than dark-filtered (the exact inverse of Ansel Adams's 20th-century red-filtered skies!). Modeled strictly via spectral sensitivity, aerial-haze latitude, and warm gold-toned landscape albumen chemistry—zero fake plate borders or scratches.
 - **Failure Mode:** Applying heavy dehaze/clarity sliders that erase atmospheric perspective, or expecting dark dramatic red-filtered skies from a pre-orthochromatic wet-plate emulsion.
+
+## Sources
+
+- J. Paul Getty Museum, Carleton Watkins, *[Yosemite Valley from the Best General View]*: https://www.getty.edu/art/collection/object/104EEP
+- San Francisco Museum of Modern Art (SFMOMA), *Carleton Watkins: The Art of Perception*: https://www.sfmoma.org/exhibition/carleton-watkins/
+- San Francisco Museum of Modern Art (SFMOMA), *Carleton E. Watkins* artist profile: https://www.sfmoma.org/artist/Carleton_E._Watkins/

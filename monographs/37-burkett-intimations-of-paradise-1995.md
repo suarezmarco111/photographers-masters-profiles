@@ -7,3 +7,8 @@
 - **Lighting & Exposure:** Backlit autumn leaves, sunlit mist piercing dark evergreen forest, wet dark rock, and jewel-pure natural color under clean directional light; Cibachrome's silver dye-bleach chemistry thrives on high-purity primaries anchored against deep glossy `D-max` shadow structure.
 - **Optical Translation Caveat:** Unlike chromogenic C-prints (where dyes form during development with inevitable cross-channel muddiness), Cibachrome embeds pure cyan, magenta, and yellow azo dyes from the start and bleaches selectively—producing razor-clean primary separation and unmatched glossy black density. Keep RAW highlights unclipped so the masked slide-print shoulder rolls off with luminous depth.
 - **Failure Mode:** Flat dusty overcast light with no shadow anchor, muted pastel palettes, or clipped digital channels that turn Cibachrome's jewel-like azo purity into garish oversaturation.
+
+## Sources
+
+- Christopher Burkett / West Wind Arts, *Intimations of Paradise* (1999): https://christopherburkett.com/publications/intimations-of-paradise/
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Cibachrome 1963, after 1991 renamed Ilfochrome*: https://filmcolors.org/timeline-entry/39324/

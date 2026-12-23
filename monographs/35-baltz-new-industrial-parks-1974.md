@@ -7,3 +7,10 @@
 - **Lighting & Exposure:** Direct, flat, unromantic California daylight casting razor-sharp geometric shadows across bright white concrete, stucco, and glass; high-key neutral silver calibration lifts bright architectural facades cleanly toward luminous white while slicing hard shadow planes with graphic restraint.
 - **Optical Translation Caveat:** Strictly achromatic (`R == G == B`) high-acutance daylight monochrome—keep camera planes parallel, horizons level, and compositions stripped of sentimental drama. Works naturally on wide/anamorphic architectural framing without any vignette or darkroom burn-in.
 - **Failure Mode:** Soft romantic twilight, warm sepia toning, or heavy shadow-lifting that softens the stark geometric abstraction of sunlit walls and dark doorways.
+
+## Sources
+
+- San Francisco Museum of Modern Art (SFMOMA), Lewis Baltz, *Industrial Structure, During Painting, Irvine* (from *The New Industrial Parks near Irvine, California*): https://www.sfmoma.org/artwork/80.472.3/
+- San Francisco Museum of Modern Art (SFMOMA), *New Topographics: Photographs of a Man-Altered Landscape*: https://www.sfmoma.org/exhibition/new-topographics/
+- Victoria and Albert Museum, Lewis Baltz, *The new industrial parks near Irvine, California* (1974): https://collections.vam.ac.uk/item/O1791473
+- Getty Research Institute, *Lewis Baltz notebooks and ephemera, 1987–2011*: https://www.getty.edu/research/collections/collection/113Y5S
