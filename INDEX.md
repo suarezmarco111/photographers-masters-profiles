@@ -1,6 +1,6 @@
 # Masters — Anamorphic & CinemaScope Profiles
 
-Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1867)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, and **Masters of Cinematography (1919–2023)** — **38 artists, 39 verified Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs**. No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1867)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, and **Masters of Cinematography (1919–2023)** — **42 artists, 43 verified Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs**. No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
 
 ## Naming Standard
 - `[Surname] — [Work / Year]`
@@ -63,6 +63,10 @@ Classic darkroom silver gelatin & selenium toning, American West conservation la
 | **20** | `Lubezki — The Revenant (2015)` | Emmanuel Lubezki | Color | [`monographs/20-lubezki-the-revenant-2015.md`](monographs/20-lubezki-the-revenant-2015.md) | `luts/Lubezki_TheRevenant_2015_65pt.cube` |
 | **21** | `Deakins — Blade Runner 2049 (2017)` | Roger Deakins | Color | [`monographs/21-deakins-blade-runner-2049-2017.md`](monographs/21-deakins-blade-runner-2049-2017.md) | `luts/Deakins_BladeRunner2049_2017_65pt.cube` |
 | **22** | `van Hoytema — Oppenheimer (2023)` | Hoyte van Hoytema | Color | [`monographs/22-van-hoytema-oppenheimer-2023.md`](monographs/22-van-hoytema-oppenheimer-2023.md) | `luts/VanHoytema_Oppenheimer_2023_65pt.cube` |
+| **39** | `Cronenweth — Blade Runner (1982)` | Jordan Cronenweth | Color | [`monographs/39-cronenweth-blade-runner-1982.md`](monographs/39-cronenweth-blade-runner-1982.md) | `luts/Cronenweth_BladeRunner_1982_65pt.cube` |
+| **40** | `Wolski — Dark City (1998)` | Dariusz Wolski | Color | [`monographs/40-wolski-dark-city-1998.md`](monographs/40-wolski-dark-city-1998.md) | `luts/Wolski_DarkCity_1998_65pt.cube` |
+| **41** | `Pope — The Matrix (1999)` | Bill Pope | Color | [`monographs/41-pope-the-matrix-1999.md`](monographs/41-pope-the-matrix-1999.md) | `luts/Pope_TheMatrix_1999_65pt.cube` |
+| **42** | `Miranda — Tron: Legacy (2010)` | Claudio Miranda | Color | [`monographs/42-miranda-tron-legacy-2010.md`](monographs/42-miranda-tron-legacy-2010.md) | `luts/Miranda_TronLegacy_2010_65pt.cube` |
 
 ## Authoring & Verification
 - Generate & validate all 65pt `.cube` LUTs: `.venv/bin/python scripts/build_lut.py --build --verify`

@@ -16,7 +16,7 @@ Ready-to-import Lightroom Enhanced Profiles (`crs:PresetType="Look"`) compiled d
 5. Your profiles appear organized under three groups:
    - **Masters — Origins of Photography** (`1826`–`1867`: Niépce through Cameron)
    - **Masters — Darkroom, Landscape & Cibachrome** (`1866`–`1995`: Adams, Weston, Watkins, Porter, Baltz, Shore, Burkett, Goldin)
-   - **Masters — Anamorphic & CinemaScope** (`1919`–`2023`: Figueroa through van Hoytema)
+   - **Masters — Anamorphic & CinemaScope** (`1919`–`2023`: Figueroa through van Hoytema, plus Cronenweth, Wolski, Pope, and Miranda)
 
 ### Lightroom (Cloud / Desktop)
 1. Open **Adobe Lightroom**.

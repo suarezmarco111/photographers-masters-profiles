@@ -89,6 +89,10 @@ CURATORIAL_META: dict[str, tuple[str, str]] = {
     "lubezki-the-revenant-2015": (GROUP_CINEMA, "20 Lubezki The Revenant 2015"),
     "deakins-blade-runner-2049-2017": (GROUP_CINEMA, "21 Deakins Blade Runner 2049 2017"),
     "van-hoytema-oppenheimer-2023": (GROUP_CINEMA, "22 van Hoytema Oppenheimer 2023"),
+    "cronenweth-blade-runner-1982": (GROUP_CINEMA, "23 Cronenweth Blade Runner 1982"),
+    "wolski-dark-city-1998": (GROUP_CINEMA, "24 Wolski Dark City 1998"),
+    "pope-the-matrix-1999": (GROUP_CINEMA, "25 Pope The Matrix 1999"),
+    "miranda-tron-legacy-2010": (GROUP_CINEMA, "26 Miranda Tron Legacy 2010"),
     # Part III — Fine-Art Darkroom, Landscape & Cibachrome (1866–1995)
     "adams-moonrise-hernandez-1941": (GROUP_DARKROOM, "01 Adams Moonrise Hernandez 1941"),
     "weston-pepper-no-30-1930": (GROUP_DARKROOM, "02 Weston Pepper No 30 1930"),
