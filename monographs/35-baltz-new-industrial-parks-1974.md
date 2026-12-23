@@ -10,7 +10,7 @@
 
 ## Sources
 
-- San Francisco Museum of Modern Art (SFMOMA), Lewis Baltz, *Industrial Structure, During Painting, Irvine* (from *The New Industrial Parks near Irvine, California*): https://www.sfmoma.org/artwork/80.472.3/
-- San Francisco Museum of Modern Art (SFMOMA), *New Topographics: Photographs of a Man-Altered Landscape*: https://www.sfmoma.org/exhibition/new-topographics/
-- Victoria and Albert Museum, Lewis Baltz, *The new industrial parks near Irvine, California* (1974): https://collections.vam.ac.uk/item/O1791473
-- Getty Research Institute, *Lewis Baltz notebooks and ephemera, 1987–2011*: https://www.getty.edu/research/collections/collection/113Y5S
+- San Francisco Museum of Modern Art (SFMOMA), Lewis Baltz, *Industrial Structure, During Painting, Irvine* (from *The New Industrial Parks near Irvine, California*): https://www.sfmoma.org/artwork/80.472.3/ (supports: 1974 portfolio plate holding, gelatin silver print medium, and title)
+- San Francisco Museum of Modern Art (SFMOMA), *New Topographics: Photographs of a Man-Altered Landscape*: https://www.sfmoma.org/exhibition/new-topographics/ (supports: 1975 *New Topographics* exhibition context and deadpan anti-romantic landscape framing)
+- Victoria and Albert Museum, Lewis Baltz, *The new industrial parks near Irvine, California* (1974): https://collections.vam.ac.uk/item/O1791473 (supports: 1974 portfolio publication record and title)
+- Getty Research Institute, *Lewis Baltz notebooks and ephemera, 1987–2011*: https://www.getty.edu/research/collections/collection/113Y5S (supports: archival existence of Baltz papers via JSON-LD; JS-rendered page, later 1987–2011 date range)

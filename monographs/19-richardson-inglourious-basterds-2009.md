@@ -10,7 +10,8 @@
 
 ## Sources
 
-- Wikipedia, *Inglourious Basterds* (secondary): https://en.wikipedia.org/wiki/Inglourious_Basterds
-- Wikipedia, *Robert Richardson (cinematographer)* (secondary): https://en.wikipedia.org/wiki/Robert_Richardson_(cinematographer)
+- Eastman Kodak, *Shot on Kodak 35mm, Quentin Tarantino's 'Once Upon a Time in Hollywood'*: https://www.kodak.com/en/motion/blog-post/quentin-tarantino-once-upon-a-time-in-hollywood/ (supports: Kodak's listing of *Inglourious Basterds* (2009) among Quentin Tarantino and Robert Richardson's 35mm film collaborations; the article's specific lens/stock details cover *Once Upon a Time in Hollywood*, not *Inglourious Basterds*)
+- Wikipedia, *Inglourious Basterds* (secondary): https://en.wikipedia.org/wiki/Inglourious_Basterds (supports: 2009 release, Robert Richardson cinematography credit, and secondary production overview)
+- Wikipedia, *Robert Richardson (cinematographer)* (secondary): https://en.wikipedia.org/wiki/Robert_Richardson_(cinematographer) (supports: cinematographer biography, filmography, and secondary summary of his lighting style)
 
-*Note:* Specific Panavision anamorphic lens series were not independently verified from a primary production log.
+*Note:* No open primary technical source specifically detailing *Inglourious Basterds* (2009) Panavision anamorphic lens series or Kodak film stocks was found in this session.

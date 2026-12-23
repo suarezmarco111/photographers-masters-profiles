@@ -11,8 +11,8 @@
 
 ## Sources
 
-- Swiss National Museum, *Franziska Möllinger – Switzerland's first female photographer* (Sept 2025; contextualizes early European female daguerreotypists alongside Wehnert-Beckmann): https://blog.nationalmuseum.ch/en/2025/09/switzerlands-first-female-photographer/
-- Hundred Heroines, *Bertha Wehnert-Beckmann*: https://hundredheroines.org/featured/bertha-wehnert-beckmann-2/
-- Wikipedia, *Bertha Beckmann* (secondary): https://en.wikipedia.org/wiki/Bertha_Wehnert-Beckmann
+- Swiss National Museum, *Franziska Möllinger – Switzerland's first female photographer* (Sept 2025): https://blog.nationalmuseum.ch/en/2025/09/switzerlands-first-female-photographer/ (supports: historical context for early European female daguerreotypists in the 1840s alongside Wehnert-Beckmann; primary subject is Franziska Möllinger)
+- Hundred Heroines, *Bertha Wehnert-Beckmann*: https://hundredheroines.org/featured/bertha-wehnert-beckmann-2/ (supports: Leipzig studio history, 1840s daguerreotype and later paper-print practice, and biography)
+- Wikipedia, *Bertha Beckmann* (secondary): https://en.wikipedia.org/wiki/Bertha_Wehnert-Beckmann (supports: biographical dates, Leipzig and New York studios, and secondary sitter references)
 
 *Note:* Sitter credits for Clara Schumann and Johannes Brahms are drawn from secondary institutional profiles rather than a primary Leipzig studio ledger.

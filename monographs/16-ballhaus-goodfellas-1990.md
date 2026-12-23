@@ -10,7 +10,8 @@
 
 ## Sources
 
-- Academy Museum of Motion Pictures, *GoodFellas* program: https://www.academymuseum.org/programs/detail/goodfellas
-- Wikipedia, *Goodfellas* (secondary): https://en.wikipedia.org/wiki/Goodfellas
+- *British Cinematographer*, *Michael Ballhaus ASC: 1935–2017* (Apr 14, 2017): https://britishcinematographer.co.uk/michael-ballhaus-asc-1935-2017/ (supports: Michael Ballhaus's *Goodfellas* cinematography credit with Martin Scorsese, career overview, and 360-degree tracking-shot legacy; does not list *Goodfellas* camera or lens models)
+- Academy Museum of Motion Pictures, *GoodFellas* program: https://www.academymuseum.org/programs/detail/goodfellas (supports: title, Martin Scorsese credit, and screening context via JSON-LD; JS-rendered page, does not cover cinematography specs)
+- Wikipedia, *Goodfellas* (secondary): https://en.wikipedia.org/wiki/Goodfellas (supports: 1990 release, secondary summary of the Copacabana Steadicam shot, 1.85:1 format, and Arriflex 35BL production context)
 
-*Note:* Specific prime and zoom lens models (commonly reported in secondary sources as Zeiss Super Speeds and Cooke Varotal zooms) were not verified from a primary production log.
+*Note:* No open primary technical production log for *Goodfellas* (Arriflex 35BL cameras, Kodak negative stock, or specific Zeiss Super Speed / Cooke Varotal lens models) was readable in this session (ARRI's `100.arri.com` timeline page was a JS-only shell with no static text).

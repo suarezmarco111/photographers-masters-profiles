@@ -10,7 +10,7 @@
 
 ## Sources
 
-- J. Paul Getty Museum, Ansel Adams, *Moonrise, Hernandez, New Mexico*: https://www.getty.edu/art/collection/object/104EHH
-- San Francisco Museum of Modern Art (SFMOMA), Ansel Adams, *Moonrise, Hernandez, New Mexico*: https://www.sfmoma.org/artwork/83.257/
-- Victoria and Albert Museum, Ansel Adams, *Moonrise, Hernandez, New Mexico, 1941*: https://collections.vam.ac.uk/item/O1103652
-- Eastman Kodak, *Special Dye Color Filters* (Wratten filters technical brochure W2-21): https://www.kodak.com/content/products-brochures/Film/Special-Dye-Color-Filters-W2-21.pdf
+- J. Paul Getty Museum, Ansel Adams, *Moonrise, Hernandez, New Mexico*: https://www.getty.edu/art/collection/object/104EHH (supports: holding, title, and curatorial context via JSON-LD; JS-rendered page)
+- San Francisco Museum of Modern Art (SFMOMA), Ansel Adams, *Moonrise, Hernandez, New Mexico*: https://www.sfmoma.org/artwork/83.257/ (supports: 1941 negative date, gelatin silver print medium, dimensions, and holding)
+- Victoria and Albert Museum, Ansel Adams, *Moonrise, Hernandez, New Mexico, 1941*: https://collections.vam.ac.uk/item/O1103652 (supports: 1941 date, gelatin silver print medium, and collection record)
+- Eastman Kodak, *Special Dye Color Filters* (Wratten 2 #21 technical data sheet): https://www.kodak.com/content/products-brochures/Film/Special-Dye-Color-Filters-W2-21.pdf (supports: Kodak Wratten optical filter spectral density reference; does not document Adams's specific 1941 exposure log)

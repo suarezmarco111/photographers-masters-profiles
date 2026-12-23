@@ -10,5 +10,5 @@
 
 ## Sources
 
-- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Black Narcissus (1947)*: https://filmcolors.org/galleries/black-narcissus-1947/
-- Academy Museum of Motion Pictures, *Black Narcissus* screening program: https://www.academymuseum.org/programs/detail/black-narcissus-019fc8b6-0074-37d8-71f0-06229547163d
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Black Narcissus (1947)*: https://filmcolors.org/galleries/black-narcissus-1947/ (supports: 1947 release, three-strip Technicolor process, archival color frames, and scholarly color analysis)
+- Academy Museum of Motion Pictures, *Black Narcissus* screening program: https://www.academymuseum.org/programs/detail/black-narcissus-019fc8b6-0074-37d8-71f0-06229547163d (supports: screening program notes, Powell & Pressburger and Jack Cardiff credits, and general film context)

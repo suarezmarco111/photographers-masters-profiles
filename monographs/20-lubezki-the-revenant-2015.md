@@ -10,8 +10,8 @@
 
 ## Sources
 
-- ARRI, *ALEXA XT and ALEXA 65 on "The Revenant"*: https://www.arri.com/news-en/alexa-xt-and-alexa-65-on-the-revenant-
-- ARRI, *ALEXA 65 productions ramp up*: https://www.arri.com/news-en/alexa-65-productions-ramp-up/46960-46960
-- Wikipedia, *The Revenant (2015 film)* (secondary): https://en.wikipedia.org/wiki/The_Revenant_(2015_film)
+- ARRI, *ALEXA XT and ALEXA 65 on "The Revenant"*: https://www.arri.com/news-en/alexa-xt-and-alexa-65-on-the-revenant- (supports: Emmanuel Lubezki's use of ARRI ALEXA XT, ALEXA M, and ALEXA 65 cameras with ARRI/Master Prime lenses and natural-light production approach)
+- ARRI, *ALEXA 65 productions ramp up*: https://www.arri.com/news-en/alexa-65-productions-ramp-up/46960-46960 (supports: ARRI ALEXA 65 65mm digital cinema system overview and adoption on *The Revenant*)
+- Wikipedia, *The Revenant (2015 film)* (secondary): https://en.wikipedia.org/wiki/The_Revenant_(2015_film) (supports: 2015 release, Alejandro G. Iñárritu direction, and secondary press summary of the campfire bulb exception)
 
 *Note:* Secondary press interviews report a single artificial-light exception (small bulbs augmenting a wind-blown campfire).

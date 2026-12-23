@@ -10,9 +10,9 @@
 
 ## Sources
 
-- Victoria and Albert Museum, Louis Daguerre, *Historique et description des procédés du daguerréotype et du diorama* (Paris, 1839): https://collections.vam.ac.uk/item/O1761138
-- J. Paul Getty Museum, *The Silver Canvas: Daguerreotype Masterpieces from the J. Paul Getty Museum*: https://www.getty.edu/publications-reports/item/248QCZ
-- *Smithsonian Magazine*, *Where Exactly Were the First Humans to Be Captured in a Photograph Standing?*: https://www.smithsonianmag.com/smart-news/where-exactly-were-the-first-humans-to-be-captured-in-a-photograph-standing-three-obsessed-filmmakers-solved-the-nearly-200-year-old-mystery-180989727/
-- Wikipedia, *Boulevard du Temple (photograph)* (secondary): https://en.wikipedia.org/wiki/Boulevard_du_Temple_(photograph)
+- Victoria and Albert Museum, Louis Daguerre, *Historique et description des procédés du daguerréotype et du diorama* (Paris, 1839): https://collections.vam.ac.uk/item/O1761138 (supports: 1839 publication of Daguerre's silvered-copper mercury-developed daguerreotype process)
+- J. Paul Getty Museum, *The Silver Canvas: Daguerreotype Masterpieces from the J. Paul Getty Museum*: https://www.getty.edu/publications-reports/item/248QCZ (supports: Getty publication record on daguerreotype history via JSON-LD; JS-rendered page, does not cover *Boulevard du Temple* specifically)
+- *Smithsonian Magazine*, *Where Exactly Were the First Humans to Be Captured in a Photograph Standing?*: https://www.smithsonianmag.com/smart-news/where-exactly-were-the-first-humans-to-be-captured-in-a-photograph-standing-three-obsessed-filmmakers-solved-the-nearly-200-year-old-mystery-180989727/ (supports: 1838 *Boulevard du Temple* Parisian street context and shoe-shiner figures)
+- Wikipedia, *Boulevard du Temple (photograph)* (secondary): https://en.wikipedia.org/wiki/Boulevard_du_Temple_(photograph) (supports: secondary summary of 1838/1839 dating debate, estimated 7–10 minute exposure, and loss of the original plate in WWII)
 
 *Note:* Exact exposure duration (~7–10 minutes) is an historical estimate; scholars also note 1838 vs. early 1839 dating discussions.

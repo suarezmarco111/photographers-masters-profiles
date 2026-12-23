@@ -9,8 +9,8 @@
 
 ## Sources
 
-- Los Angeles County Museum of Art (LACMA), *Under the Mexican Sky: Gabriel Figueroa—Art and Film* (press release, Aug 29, 2013): https://www.lacma.org/press/under-mexican-sky-gabriel-figueroa-art-and-film
-- LACMA *Unframed*, *Under the Mexican Sky: Gabriel Figueroa Opens* (Sept 20, 2013): https://unframed.lacma.org/2013/09/20/this-weekend-at-lacma-under-the-mexican-sky-gabriel-figueroa-opens-the-golden-age-of-mexican-cinema-on-the-silver-screen-the-altadena-art-film-lab-continues-and-more
-- Eastman Kodak, *Special Dye Color Filters* (Wratten filters technical brochure W2-21): https://www.kodak.com/content/products-brochures/Film/Special-Dye-Color-Filters-W2-21.pdf
+- Los Angeles County Museum of Art (LACMA), *Under the Mexican Sky: Gabriel Figueroa—Art and Film* (press release, Aug 29, 2013): https://www.lacma.org/press/under-mexican-sky-gabriel-figueroa-art-and-film (supports: Gabriel Figueroa career overview, *Enamorada* (1946) context, and exhibition framing)
+- LACMA *Unframed*, *Under the Mexican Sky: Gabriel Figueroa Opens* (Sept 20, 2013): https://unframed.lacma.org/2013/09/20/this-weekend-at-lacma-under-the-mexican-sky-gabriel-figueroa-opens-the-golden-age-of-mexican-cinema-on-the-silver-screen-the-altadena-art-film-lab-continues-and-more (supports: Golden Age of Mexican cinema context and Figueroa's dramatic skies/lighting legacy)
+- Eastman Kodak, *Special Dye Color Filters* (Wratten 2 #21 technical data sheet): https://www.kodak.com/content/products-brochures/Film/Special-Dye-Color-Filters-W2-21.pdf (supports: Kodak Wratten 2 #21 orange filter spectral density curve; does not document *Enamorada* production logs)
 
 *Note:* A single exact Wratten filter number used across all exterior scenes of *Enamorada* (1946) was not independently verified from a primary production log.

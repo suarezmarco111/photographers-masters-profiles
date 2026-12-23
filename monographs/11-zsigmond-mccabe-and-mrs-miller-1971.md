@@ -10,5 +10,7 @@
 
 ## Sources
 
-- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*McCabe & Mrs. Miller*): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf
-- Wikipedia, *McCabe & Mrs. Miller* (secondary): https://en.wikipedia.org/wiki/McCabe_%26_Mrs._Miller
+- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*McCabe & Mrs. Miller*): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1971 release year, and induction year only; does not cover cinematography specs)
+- Wikipedia, *McCabe & Mrs. Miller* (secondary): https://en.wikipedia.org/wiki/McCabe_%26_Mrs._Miller (supports: Vilmos Zsigmond cinematography credit, secondary summary of pre-flashing/flashing the negative, Panavision anamorphic format, and fog/diffusion filters)
+
+*Note:* Specific flashing percentages and lab curves for *McCabe & Mrs. Miller* rest on secondary sources.

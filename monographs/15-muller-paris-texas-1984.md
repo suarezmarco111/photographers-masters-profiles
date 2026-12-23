@@ -10,7 +10,7 @@
 
 ## Sources
 
-- Janus Films, *Paris, Texas* catalog page: https://www.janusfilms.com/films/1301
-- Wikipedia, *Paris, Texas (film)* (secondary): https://en.wikipedia.org/wiki/Paris,_Texas_(film)
+- Janus Films, *Paris, Texas* catalog page: https://www.janusfilms.com/films/1301 (supports: 1984 release, Wim Wenders direction, and general film synopsis; does not list film stock or camera specs)
+- Wikipedia, *Paris, Texas (film)* (secondary): https://en.wikipedia.org/wiki/Paris,_Texas_(film) (supports: Robby Müller cinematography credit, secondary summary of 1.66:1 framing, fluorescent/neon night color, and Southwest locations)
 
 *Note:* Commonly reported as Eastman Kodak color negative; exact stock logs were not independently verified from a primary lab sheet.

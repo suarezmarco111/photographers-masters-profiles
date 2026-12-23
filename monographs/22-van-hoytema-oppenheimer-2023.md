@@ -10,5 +10,5 @@
 
 ## Sources
 
-- Eastman Kodak, *Cinematographer Hoyte van Hoytema NSC FSF ASC gets up-close & personal on Oppenheimer*: https://www.kodak.com/en/motion/blog-post/oppenheimer/
-- Wikipedia, *Oppenheimer (film)* (secondary): https://en.wikipedia.org/wiki/Oppenheimer_(film)
+- Eastman Kodak, *Cinematographer Hoyte van Hoytema NSC FSF ASC gets up-close & personal on Oppenheimer*: https://www.kodak.com/en/motion/blog-post/oppenheimer/ (supports: Hoyte van Hoytema's primary account of 65mm IMAX / 5-perf 65mm photography, Panavision System 65 lenses, and custom Kodak Double-X 5222 65mm B&W stock)
+- Wikipedia, *Oppenheimer (film)* (secondary): https://en.wikipedia.org/wiki/Oppenheimer_(film) (supports: 2023 release, Christopher Nolan direction, and secondary summary of color vs. B&W narrative structure)

@@ -10,7 +10,7 @@
 
 ## Sources
 
-- J. Paul Getty Museum, William Henry Fox Talbot, *The Open Door*: https://www.getty.edu/art/collection/object/104KW3
-- Victoria and Albert Museum, William Henry Fox Talbot, *The Open Door*: https://collections.vam.ac.uk/item/O1387993
-- Victoria and Albert Museum, *William Henry Fox Talbot — Explore the Collections*: https://www.vam.ac.uk/collections/william-henry-fox-talbot
-- Smith College Museum of Art, *The Open Door*: https://scma.smith.edu/blog/open-door
+- J. Paul Getty Museum, William Henry Fox Talbot, *The Open Door*: https://www.getty.edu/art/collection/object/104KW3 (supports: *The Open Door* holding and *The Pencil of Nature* (1844–46) context via JSON-LD; JS-rendered page)
+- Victoria and Albert Museum, William Henry Fox Talbot, *The Open Door*: https://collections.vam.ac.uk/item/O1387993 (supports: *The Open Door* collection record, salted paper print from calotype negative, and date)
+- Victoria and Albert Museum, *William Henry Fox Talbot — Explore the Collections*: https://www.vam.ac.uk/collections/william-henry-fox-talbot (supports: calotype negative-positive paper process overview and historical biography)
+- Smith College Museum of Art, *The Open Door*: https://scma.smith.edu/blog/open-door (supports: Plate VI of *The Pencil of Nature*, April 1844 / 1843 dating, salted paper print medium, and Lacock Abbey subject)

@@ -10,9 +10,9 @@
 
 ## Sources
 
-- Art Institute of Chicago, Eliot Porter, *Dungeon Canyon, Glen Canyon* (Aug 29, 1961): https://www.artic.edu/artworks/150777/dungeon-canyon-glen-canyon
-- Victoria and Albert Museum, Eliot Porter, *Dungeon Canyon, Glen Canyon, Utah 1961–62*: https://collections.vam.ac.uk/item/O1101954
-- Middlebury College Museum of Art, *Eliot Furness Porter: Selected Photographs from the Glen Canyon Portfolio* (2014): https://www.middlebury.edu/museum/exhibitions/2014/eliot-furness-porter-selected-photographs-glen-canyon-portfolio
-- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Kodak Dye Transfer*: https://filmcolors.org/timeline-entry/39503/
+- Art Institute of Chicago, Eliot Porter, *Dungeon Canyon, Glen Canyon* (Aug 29, 1961): https://www.artic.edu/artworks/150777/dungeon-canyon-glen-canyon (supports: August 29, 1961 date, dye imbibition / dye-transfer print medium, and holding)
+- Victoria and Albert Museum, Eliot Porter, *Dungeon Canyon, Glen Canyon, Utah 1961–62*: https://collections.vam.ac.uk/item/O1101954 (supports: 1961–62 date, dye-transfer print medium, and collection record)
+- Middlebury College Museum of Art, *Eliot Furness Porter: Selected Photographs from the Glen Canyon Portfolio* (2014): https://www.middlebury.edu/museum/exhibitions/2014/eliot-furness-porter-selected-photographs-glen-canyon-portfolio (supports: *Glen Canyon* portfolio context, *Dungeon Canyon* August 29, 1961 dye-transfer print, and conservation background)
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Kodak Dye Transfer*: https://filmcolors.org/timeline-entry/39503/ (supports: technical history of the Kodak Dye Transfer three-matrix imbibition printing process)
 
 *Note:* Exact film stock per *Glen Canyon* plate and the 1951 Kodachrome sheet-film discontinuation date were not verified from a primary Kodak publication.

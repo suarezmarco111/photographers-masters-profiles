@@ -10,7 +10,7 @@
 
 ## Sources
 
-- Ingmar Bergman Foundation, *Cries and Whispers* (*Viskningar och rop*, production archive): https://www.ingmarbergman.se/en/production/cries-and-whispers
-- Janus Films, *Cries and Whispers* catalog page: https://www.janusfilms.com/films/1035
+- Ingmar Bergman Foundation, *Cries and Whispers* (*Viskningar och rop*, production archive): https://www.ingmarbergman.se/en/production/cries-and-whispers (supports: production archive, Sven Nykvist cinematography credit, 1972/1973 dates, crimson interior palette, and shooting notes)
+- Janus Films, *Cries and Whispers* catalog page: https://www.janusfilms.com/films/1035 (supports: 1972 Swedish release, Ingmar Bergman direction, and distributor synopsis)
 
 *Note:* Exact prime lens logs for *Cries and Whispers* were not independently verified from a primary production sheet.

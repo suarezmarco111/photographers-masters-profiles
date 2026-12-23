@@ -10,7 +10,7 @@
 
 ## Sources
 
-- Janus Films, *Fallen Angels* catalog page: https://www.janusfilms.com/films/1742
-- Wikipedia, *Fallen Angels (1995 film)* (secondary): https://en.wikipedia.org/wiki/Fallen_Angels_(1995_film)
+- Janus Films, *Fallen Angels* catalog page: https://www.janusfilms.com/films/1742 (supports: 1995 Hong Kong release, Wong Kar-wai direction, and distributor synopsis; does not list camera or lens specs)
+- Wikipedia, *Fallen Angels (1995 film)* (secondary): https://en.wikipedia.org/wiki/Fallen_Angels_(1995_film) (supports: Christopher Doyle cinematography credit, secondary summary of wide-angle lenses, step-printing, and 1.85:1 theatrical framing)
 
 *Note:* The original 1.85:1 theatrical framing and specific wide-angle adapter focal lengths rest on secondary sources.

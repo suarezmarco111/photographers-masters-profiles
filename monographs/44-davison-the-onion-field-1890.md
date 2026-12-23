@@ -10,7 +10,7 @@
 
 ## Sources
 
-- J. Paul Getty Museum, George Davison, *The Onion Field* (1890, printed 1907): https://www.getty.edu/art/collection/object/109PP9
-- Philadelphia Museum of Art, George Davison, *The Onion Field* (1890, 1907 photogravure): https://www.philamuseum.org/objects/137346
-- Victoria and Albert Museum, George Davison, *The Onion Field*: https://collections.vam.ac.uk/item/O1772603
-- National Science and Media Museum, *O is for... The Onion Field and the great 'fuzzy' photography debate*: https://blog.scienceandmediamuseum.org.uk/a-z-of-photography-george-davison-pictorialism-vs-straight-photography/
+- National Science and Media Museum, Colin Harding, *O is for... The Onion Field and the great 'fuzzy' photography debate* (Mar 5, 2014): https://blog.scienceandmediamuseum.org.uk/a-z-of-photography-george-davison-pictorialism-vs-straight-photography/ (supports: 1890 pinhole exposure, *The Onion Field* / *An Old Farmstead* history, and the Pictorialism vs. straight-photography debate)
+- Philadelphia Museum of Art, George Davison, *The Onion Field* (1890, 1907 photogravure): https://www.philamuseum.org/objects/137346 (supports: 1890 negative date, 1907 photogravure print medium, and holding)
+- Victoria and Albert Museum, George Davison, *The Onion Field*: https://collections.vam.ac.uk/item/O1772603 (supports: collection record, title, and process holding)
+- J. Paul Getty Museum, George Davison, *The Onion Field* (1890, printed 1907): https://www.getty.edu/art/collection/object/109PP9 (supports: holding and title/date via JSON-LD; JS-rendered page)

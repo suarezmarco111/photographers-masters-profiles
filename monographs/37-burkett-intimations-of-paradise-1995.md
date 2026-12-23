@@ -10,5 +10,5 @@
 
 ## Sources
 
-- Christopher Burkett / West Wind Arts, *Intimations of Paradise* (1999): https://christopherburkett.com/publications/intimations-of-paradise/
-- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Cibachrome 1963, after 1991 renamed Ilfochrome*: https://filmcolors.org/timeline-entry/39324/
+- Christopher Burkett / West Wind Arts, *Intimations of Paradise* (1999): https://christopherburkett.com/publications/intimations-of-paradise/ (supports: 1999 publication title and Burkett's handmade Cibachrome / Ilfochrome darkroom printing practice)
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Cibachrome 1963, after 1991 renamed Ilfochrome*: https://filmcolors.org/timeline-entry/39324/ (supports: silver dye-bleach direct-positive Cibachrome/Ilfochrome process history, 1963 introduction, and 1991 renaming)

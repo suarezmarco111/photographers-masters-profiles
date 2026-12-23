@@ -10,7 +10,7 @@
 
 ## Sources
 
-- San Francisco Museum of Modern Art (SFMOMA), *Alfred Stieglitz* artist collection: https://www.sfmoma.org/artist/Alfred_Stieglitz/
-- Wikipedia, *Alfred Stieglitz* (secondary): https://en.wikipedia.org/wiki/Alfred_Stieglitz
+- San Francisco Museum of Modern Art (SFMOMA), *Alfred Stieglitz* artist collection: https://www.sfmoma.org/artist/Alfred_Stieglitz/ (supports: artist biography, 1864–1946 dates, and SFMOMA collection overview; does not cover *Winter, Fifth Avenue* specifically)
+- Wikipedia, *Alfred Stieglitz* (secondary): https://en.wikipedia.org/wiki/Alfred_Stieglitz (supports: secondary summary of *Winter, Fifth Avenue* (1893), hand-held snowstorm shooting, *Camera Notes* / *Camera Work* photogravures, and Pictorialist context)
 
-*Note:* Exact *Camera Work* issue year for *Winter, Fifth Avenue* was not independently verified from a primary issue.
+*Note:* Exact *Camera Work* issue year for *Winter, Fifth Avenue* was not independently verified from a primary issue; no open museum object page specifically for *Winter, Fifth Avenue* was reachable in this session (Met and MoMA HTML pages returned HTTP 403).

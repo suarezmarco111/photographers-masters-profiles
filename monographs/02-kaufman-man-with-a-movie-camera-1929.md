@@ -9,5 +9,5 @@
 
 ## Sources
 
-- San Francisco Silent Film Festival, *Man With A Movie Camera* program essay: https://silentfilm.org/man-with-a-movie-camera/
-- Wikipedia, *Man with a Movie Camera* (secondary): https://en.wikipedia.org/wiki/Man_with_a_Movie_Camera
+- San Francisco Silent Film Festival, *Man With A Movie Camera* program essay: https://silentfilm.org/man-with-a-movie-camera/ (supports: 1929 release, Dziga Vertov direction, Mikhail Kaufman cinematography credit, and constructivist camera experimentation)
+- Wikipedia, *Man with a Movie Camera* (secondary): https://en.wikipedia.org/wiki/Man_with_a_Movie_Camera (supports: secondary production history, 35mm silent monochrome format, and Vertov/Kaufman/Svilova credits)

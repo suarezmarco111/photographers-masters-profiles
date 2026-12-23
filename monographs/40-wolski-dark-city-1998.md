@@ -10,7 +10,7 @@
 
 ## Sources
 
-- Wikipedia, *Dark City (1998 film)* (secondary): https://en.wikipedia.org/wiki/Dark_City_(1998_film)
-- Wikipedia, *Dariusz Wolski* (secondary): https://en.wikipedia.org/wiki/Dariusz_Wolski
+- Wikipedia, *Dark City (1998 film)* (secondary): https://en.wikipedia.org/wiki/Dark_City_(1998_film) (supports: 1998 release, Alex Proyas direction, Dariusz Wolski cinematography credit, and secondary production overview)
+- Wikipedia, *Dariusz Wolski* (secondary): https://en.wikipedia.org/wiki/Dariusz_Wolski (supports: cinematographer biography and filmography)
 
-*Note:* No open primary or institutional production archive page for *Dark City* (1998) was reachable in this session; technical details rely on secondary sources.
+*Note:* No open primary or institutional technical source (ASC, Kodak, Panavision, or *British Cinematographer*) for *Dark City* (1998) was found in this session; all technical details rely on secondary sources.

@@ -10,7 +10,7 @@
 
 ## Sources
 
-- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Days of Heaven*, inducted 2007): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf
-- Wikipedia, *Days of Heaven* (secondary): https://en.wikipedia.org/wiki/Days_of_Heaven
+- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Days of Heaven*, inducted 2007): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1978 release year, and 2007 induction year only; does not cover cinematography specs)
+- Wikipedia, *Days of Heaven* (secondary): https://en.wikipedia.org/wiki/Days_of_Heaven (supports: Néstor Almendros and Haskell Wexler cinematography credits, secondary summary of magic-hour natural-light shooting and 35mm production)
 
 *Note:* Published accounts differ on Haskell Wexler's share of the finished footage (roughly one-third to over half).

@@ -10,7 +10,8 @@
 
 ## Sources
 
-- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Sweet Smell of Success*): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf
-- Wikipedia, *Sweet Smell of Success* (secondary): https://en.wikipedia.org/wiki/Sweet_Smell_of_Success
+- Library of Congress, National Film Preservation Board, Andrea Alsberg, *Sweet Smell of Success* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/sweet_smell_success.pdf (supports: 1957 release, Alexander Mackendrick direction, James Wong Howe's chiaroscuro cinematography, dawn/twilight New York location scouting, and lens adjustment for claustrophobic framing)
+- Harvard Film Archive, *Sweet Smell of Success* screening program and introduction transcript: https://harvardfilmarchive.org/calendar/sweet-smell-of-success-2013-07 (supports: archival screening context and film noir commentary; does not list film stocks or aspect ratio)
+- Wikipedia, *Sweet Smell of Success* (secondary): https://en.wikipedia.org/wiki/Sweet_Smell_of_Success (supports: secondary production summary and technical context)
 
-*Note:* The 1.66:1 aspect ratio reflects the Criterion presentation (Spine #555); the original 1957 U.S. theatrical projection ratio was not independently verified from a primary studio specification.
+*Note:* No open primary camera/stock/aspect-ratio specification sheet for *Sweet Smell of Success* was found in this session; the 1.66:1 aspect ratio reflects the Criterion presentation (Spine #555) rather than a verified 1957 U.S. theatrical projection spec.

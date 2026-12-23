@@ -10,6 +10,6 @@
 
 ## Sources
 
-- Library of Congress, *Timeless* blog, *Robert Cornelius and the First Selfie* (July 2022): https://blogs.loc.gov/loc/2022/07/robert-cornelius-and-the-first-selfie/
-- Art Institute of Chicago, Robert Cornelius, *Untitled (Portrait of a Girl)* (1841/42): https://www.artic.edu/artworks/249994/untitled-portrait-of-a-girl
-- Wikipedia, *Robert Cornelius* (secondary): https://en.wikipedia.org/wiki/Robert_Cornelius
+- Library of Congress, *Timeless* blog, *Robert Cornelius and the First Selfie* (July 2022): https://blogs.loc.gov/loc/2022/07/robert-cornelius-and-the-first-selfie/ (supports: 1839 Philadelphia self-portrait daguerreotype holding at LoC, outdoor yard setting, and early portraiture context)
+- Art Institute of Chicago, Robert Cornelius, *Untitled (Portrait of a Girl)* (1841/42): https://www.artic.edu/artworks/249994/untitled-portrait-of-a-girl (supports: related 1841/42 Cornelius daguerreotype holding and medium; different portrait, not the 1839 self-portrait)
+- Wikipedia, *Robert Cornelius* (secondary): https://en.wikipedia.org/wiki/Robert_Cornelius (supports: biography, dates, lamp-making silvering background, and secondary exposure estimate)

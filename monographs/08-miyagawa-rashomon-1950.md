@@ -10,5 +10,7 @@
 
 ## Sources
 
-- Janus Films, *Rashomon* catalog page: https://www.janusfilms.com/films/1048
-- Academy Museum of Motion Pictures, *Rashomon* screening program: https://www.academymuseum.org/programs/detail/rashomon-017f321a-64b5-9ab0-7b44-bdfeb107b979
+- Janus Films, *Rashomon* catalog page: https://www.janusfilms.com/films/1048 (supports: 1950 Japanese release, Akira Kurosawa direction, and general film overview; does not detail camera or mirror lighting techniques)
+- Academy Museum of Motion Pictures, *Rashomon* screening program: https://www.academymuseum.org/programs/detail/rashomon-017f321a-64b5-9ab0-7b44-bdfeb107b979 (supports: screening context and title/director overview via short text and JSON-LD; JS-rendered page, does not cover cinematography specs)
+
+*Note:* Specific on-set mirror/reflector lighting accounts for Kazuo Miyagawa on *Rashomon* were not verified from an open primary production log in this session.

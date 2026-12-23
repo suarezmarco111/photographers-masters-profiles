@@ -10,6 +10,6 @@
 
 ## Sources
 
-- Academy Museum of Motion Pictures, *Lawrence of Arabia* screening program: https://www.academymuseum.org/programs/detail/lawrence-of-arabia-018598a0-b602-1a65-00ed-6a3ad06ac455
-- *in70mm.com*, *"Lawrence of Arabia" Production Information, Cast and Credit*: https://www.in70mm.com/presents/1959_super_panavision/1962_lawrence_arabia/credit/index.htm
-- *in70mm.com*, *Some Notes on Shooting "Lawrence of Arabia"*: https://www.in70mm.com/presents/1959_super_panavision/1962_lawrence_arabia/mike_fox/uk/index.htm
+- Academy Museum of Motion Pictures, *Lawrence of Arabia* screening program: https://www.academymuseum.org/programs/detail/lawrence-of-arabia-018598a0-b602-1a65-00ed-6a3ad06ac455 (supports: title, screening context, and general overview via short text and JSON-LD; JS-rendered page, does not cover 65mm specs)
+- *in70mm.com*, *"Lawrence of Arabia" Production Information, Cast and Credit*: https://www.in70mm.com/presents/1959_super_panavision/1962_lawrence_arabia/credit/index.htm (supports: 1962 release, Super Panavision 70 65mm format, Freddie Young cinematography credit, and production technical credits)
+- *in70mm.com*, *Some Notes on Shooting "Lawrence of Arabia"*: https://www.in70mm.com/presents/1959_super_panavision/1962_lawrence_arabia/mike_fox/uk/index.htm (supports: production notes on desert location photography, 65mm camera handling, and Super Panavision 70 workflow)

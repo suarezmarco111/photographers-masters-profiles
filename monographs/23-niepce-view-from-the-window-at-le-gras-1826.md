@@ -10,7 +10,7 @@
 
 ## Sources
 
-- Harry Ransom Center, University of Texas at Austin, *Ransom Center and Getty Conservation Institute Host Symposium on the First Photograph and Beginnings of Photography* (2003): https://www.hrc.utexas.edu/press/releases/2003/at-first-light-symposium.html
-- Harry Ransom Center, University of Texas at Austin, *First Photograph To Travel To Europe For First Time in 50 Years* (2012): https://www.hrc.utexas.edu/press/releases/2012/first-photograph-to-travel.html
+- Harry Ransom Center, University of Texas at Austin, *Ransom Center and Getty Conservation Institute Host Symposium on the First Photograph and Beginnings of Photography* (2003): https://www.hrc.utexas.edu/press/releases/2003/at-first-light-symposium.html (supports: holding of Niépce's *View from the Window at Le Gras*, 1826/1827 dating, bitumen of Judea on pewter plate heliography, and conservation science)
+- Harry Ransom Center, University of Texas at Austin, *First Photograph To Travel To Europe For First Time in 50 Years* (2012): https://www.hrc.utexas.edu/press/releases/2012/first-photograph-to-travel.html (supports: provenance, pewter heliograph description, and historical significance as the earliest surviving camera photograph)
 
 *Note:* The traditional ~8-hour exposure figure is an historical estimate; modern conservation research suggests the exposure may have been longer.

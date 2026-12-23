@@ -10,5 +10,5 @@
 
 ## Sources
 
-- ARRI, *Lighting "Blade Runner 2049"*: https://www.arri.com/news-en/lighting-blade-runner-2049-
-- *British Cinematographer*, *Roger Deakins CBE BSC ASC / Blade Runner 2049*: https://britishcinematographer.co.uk/roger-deakins-cbe-bsc-asc-blade-runner-2049/
+- ARRI, *Lighting "Blade Runner 2049"*: https://www.arri.com/news-en/lighting-blade-runner-2049- (supports: gaffer Bill O'Leary's primary account of ARRI camera, grip, and lighting packages on *Blade Runner 2049*)
+- *British Cinematographer*, *Roger Deakins CBE BSC ASC / Blade Runner 2049*: https://britishcinematographer.co.uk/roger-deakins-cbe-bsc-asc-blade-runner-2049/ (supports: Roger Deakins's primary interview on ARRI ALEXA XT/Mini, Master Primes, spherical 2.39:1 framing, atmospheric color washes, and practical rigs)

@@ -10,9 +10,11 @@
 
 ## Sources
 
-- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Citizen Kane*, inducted 1989): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf
-- Wikipedia, *Citizen Kane* (secondary): https://en.wikipedia.org/wiki/Citizen_Kane
-- Wikipedia, *Gregg Toland* (secondary): https://en.wikipedia.org/wiki/Gregg_Toland
-- Wikipedia, *Mole-Richardson* (secondary; documents 1946 introduction of the Type 450 Brute arc lamp): https://en.wikipedia.org/wiki/Mole-Richardson
+- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Citizen Kane*, inducted 1989): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1941 release year, and 1989 induction year only; does not cover cinematography specs)
+- *British Cinematographer*, *Erik Messerschmidt ASC / Mank*: https://britishcinematographer.co.uk/erik-messerschmidt-asc-mank/ (supports: trade-journal discussion of Gregg Toland's deep-focus monochrome style on *Citizen Kane*; retrospective commentary, not a 1941 primary log)
+- Theatrecrafts Backstage Heritage Collection, *Mole-Richardson 450 Brute Arc*: https://theatrecrafts.com/bhc/equipment/mole-richardson-450-brute (supports: Mole-Richardson Type 450 Brute carbon-arc equipment entry and 1947 date; brief catalog listing)
+- Ask Oscar, *1946 (19th Annual Awards) Winners Only* (secondary): https://www.atogt.com/askoscar/winners-only-by-year.php?yr=19&origin=overview (supports: 19th Academy Awards Class III Scientific or Technical Award citation to Mole-Richardson for the Type 450 carbon arc lamp; secondary mirror, as `oscars.org` returned HTTP 403)
+- Wikipedia, *Citizen Kane* (secondary): https://en.wikipedia.org/wiki/Citizen_Kane (supports: secondary summary of Eastman Super-XX stock, coated wide-angle lenses, ceiled sets, and deep-focus lighting)
+- Wikipedia, *Gregg Toland* (secondary): https://en.wikipedia.org/wiki/Gregg_Toland (supports: cinematographer biography, dates, and secondary summary of *Citizen Kane* camera techniques)
 
-*Note:* Gregg Toland's February 1941 *American Cinematographer* article (*"Realism for Citizen Kane"*) was cited via secondary summaries and not read directly in full.
+*Note:* No open primary 1941 technical source (such as Gregg Toland's February 1941 *American Cinematographer* article *"Realism for Citizen Kane"* or the Academy's `oscars.org` Sci-Tech page, which returned HTTP 403) was readable in full in this session; Super-XX stock, lens coating, and carbon-arc details rest on secondary sources.

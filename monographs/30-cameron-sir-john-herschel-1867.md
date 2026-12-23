@@ -10,7 +10,7 @@
 
 ## Sources
 
-- Science Museum Group Collection, Julia Margaret Cameron, *Sir John Herschel* (April 1867): https://collection.sciencemuseumgroup.org.uk/objects/co8537729/sir-john-herschel
-- Science Museum Group Collection, *The Herschel Album*: https://collection.sciencemuseumgroup.org.uk/objects/co204075/the-herschel-album
-- J. Paul Getty Museum, Julia Margaret Cameron, *J.F.W. Herschel*: https://www.getty.edu/art/collection/object/104G0S
-- Victoria and Albert Museum, Julia Margaret Cameron, *John Frederick William Herschel*: https://collections.vam.ac.uk/item/O1433643
+- Science Museum Group Collection, Julia Margaret Cameron, *Sir John Herschel* (April 1867): https://collection.sciencemuseumgroup.org.uk/objects/co8537729/sir-john-herschel (supports: April 1867 date, albumen print from wet collodion negative, and *Herschel Album* provenance)
+- Science Museum Group Collection, *The Herschel Album*: https://collection.sciencemuseumgroup.org.uk/objects/co204075/the-herschel-album (supports: 1864–1867 album of 94 portraits dedicated by Cameron to Sir John Herschel)
+- J. Paul Getty Museum, Julia Margaret Cameron, *J.F.W. Herschel*: https://www.getty.edu/art/collection/object/104G0S (supports: holding and Cameron/Herschel biographical context via JSON-LD; JS-rendered page)
+- Victoria and Albert Museum, Julia Margaret Cameron, *John Frederick William Herschel*: https://collections.vam.ac.uk/item/O1433643 (supports: 1867 portrait holding, wet collodion / albumen print medium, and soft-focus artistic context)

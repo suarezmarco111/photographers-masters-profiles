@@ -10,5 +10,5 @@
 
 ## Sources
 
-- Library of Congress, National Film Preservation Board, *Broken Blossoms* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/broken_blossoms.pdf
-- Museum of Modern Art (MoMA), *Modern Women: Lillian Gish / Broken Blossoms* educational essay: https://www.moma.org/momaorg/shared/pdfs/moma_learning/moma_modernwomen_gish_he.pdf
+- Library of Congress, National Film Preservation Board, *Broken Blossoms* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/broken_blossoms.pdf (supports: 1919 release, D. W. Griffith direction, Billy Bitzer cinematography, soft-focus aesthetic, and color tinting/toning context)
+- Museum of Modern Art (MoMA), *Modern Women: Lillian Gish / Broken Blossoms* educational essay: https://www.moma.org/momaorg/shared/pdfs/moma_learning/moma_modernwomen_gish_he.pdf (supports: Lillian Gish / D. W. Griffith silent-era context and *Broken Blossoms* historical background)

@@ -10,8 +10,8 @@
 
 ## Sources
 
-- Library of Congress, National Film Preservation Board, *Blade Runner* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/blade_runner.pdf
-- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Blade Runner (1982)*: https://filmcolors.org/galleries/blade-runner-1982/
-- Wikipedia, *Blade Runner* (secondary): https://en.wikipedia.org/wiki/Blade_Runner
+- Library of Congress, National Film Preservation Board, *Blade Runner* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/blade_runner.pdf (supports: 1982 release, Ridley Scott direction, Jordan Cronenweth cinematography credit, and neo-noir rain/neon atmosphere)
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Blade Runner (1982)*: https://filmcolors.org/galleries/blade-runner-1982/ (supports: Eastman Color Print Film 5384/7384 archival holdings at Academy Film Archive and LoC, and citations to July/Nov 1982 *American Cinematographer* articles)
+- Wikipedia, *Blade Runner* (secondary): https://en.wikipedia.org/wiki/Blade_Runner (supports: secondary summary of Panavision anamorphic format, Eastman 5247/5293 negative stocks, and smoke/backlighting technique)
 
-*Note:* Commonly reported as Eastman 5247 and early high-speed 5293; the exact reel-by-reel negative stock breakdown was not independently verified.
+*Note:* No open full-text primary 1982 *American Cinematographer* or Panavision production log was reachable in this session; Panavision C-Series anamorphic lenses and the reel-by-reel Eastman 5247/5293 negative stock breakdown rest on secondary sources.

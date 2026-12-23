@@ -11,7 +11,7 @@
 
 ## Sources
 
-- J. Paul Getty Museum, Southworth & Hawes, *Early Operation Using Ether for Anesthesia* (1847): https://www.getty.edu/art/collection/object/1040HZ
-- Harvard Medical Library / Countway Center for the History of Medicine, *Photographs of Early Anesthesia Operations*: https://collections.countway.harvard.edu/onview/exhibits/show/introduction/mgh-anesthesia-statistics/ether-anesthesia-photographs
-- Art Institute of Chicago, Southworth & Hawes, *Untitled (A Woman in Bonnet and Shawl, with her Seated Son)* (c. 1850): https://www.artic.edu/artworks/241942/untitled-a-woman-in-bonnet-and-shawl-with-her-seated-son
-- Paul S. Russell, MD Museum of Medical History and Innovation (MGH), *The Ether Dome*: https://www.russellmuseum.org/ether-dome/
+- J. Paul Getty Museum, Southworth & Hawes, *Early Operation Using Ether for Anesthesia* (1847): https://www.getty.edu/art/collection/object/1040HZ (supports: 1847 Massachusetts General Hospital ether-operation daguerreotype holding and context via JSON-LD; JS-rendered page)
+- Harvard Medical Library / Countway Center for the History of Medicine, *Photographs of Early Anesthesia Operations*: https://collections.countway.harvard.edu/onview/exhibits/show/introduction/mgh-anesthesia-statistics/ether-anesthesia-photographs (supports: Southworth & Hawes's early MGH ether-anesthesia daguerreotypes and medical documentation history)
+- Art Institute of Chicago, Southworth & Hawes, *Untitled (A Woman in Bonnet and Shawl, with her Seated Son)* (c. 1850): https://www.artic.edu/artworks/241942/untitled-a-woman-in-bonnet-and-shawl-with-her-seated-son (supports: related c. 1850 Boston studio daguerreotype holding and medium)
+- Paul S. Russell, MD Museum of Medical History and Innovation (MGH), *The Ether Dome*: https://www.russellmuseum.org/ether-dome/ (supports: MGH Ether Dome amphitheater skylight architecture and 1846–1847 medical history)

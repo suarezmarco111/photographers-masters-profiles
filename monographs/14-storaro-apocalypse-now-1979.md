@@ -10,6 +10,6 @@
 
 ## Sources
 
-- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Apocalypse Now (1979)*: https://filmcolors.org/galleries/apocalypse-now-1979/
-- Academy Museum of Motion Pictures, *Apocalypse Now: The Final Cut* program: https://www.academymuseum.org/programs/detail/apocalypse-now-the-final-cut-019fc8ac-74f2-14e8-a9ff-c4e36600841a
-- AFI Silver Theatre and Cultural Center, *Apocalypse Now: The Final Cut*: https://silver.afi.com/movies/detail/0100000656/
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Apocalypse Now (1979)*: https://filmcolors.org/galleries/apocalypse-now-1979/ (supports: 1979 release, Vittorio Storaro color design, Eastman Color / Technicolor dye-transfer context, and archival color frames)
+- Academy Museum of Motion Pictures, *Apocalypse Now: The Final Cut* program: https://www.academymuseum.org/programs/detail/apocalypse-now-the-final-cut-019fc8ac-74f2-14e8-a9ff-c4e36600841a (supports: restoration screening notes, Francis Ford Coppola and Vittorio Storaro context)
+- AFI Silver Theatre and Cultural Center, *Apocalypse Now: The Final Cut*: https://silver.afi.com/movies/detail/0100000656/ (supports: release year, theatrical restoration notes, and general film overview)

@@ -10,6 +10,6 @@
 
 ## Sources
 
-- Magnum Photos, *Made in Belgium — Harry Gruyaert*: https://www.magnumphotos.com/arts-culture/art/made-in-belgium/
-- Magnum Photos, *Harry Gruyaert — Photographer Profile*: https://www.magnumphotos.com/photographer/harry-gruyaert/
-- Thames & Hudson, *Harry Gruyaert*: https://www.thamesandhudson.com/products/harry-gruyaert
+- Magnum Photos, *Made in Belgium — Harry Gruyaert*: https://www.magnumphotos.com/arts-culture/art/made-in-belgium/ (supports: *Made in Belgium* project overview, 1970s–1980s Belgian color photography, and collaboration context with Hugo Claus)
+- Magnum Photos, *Harry Gruyaert — Photographer Profile*: https://www.magnumphotos.com/photographer/harry-gruyaert/ (supports: biography, Magnum membership, and color-slide photography background)
+- Thames & Hudson, *Harry Gruyaert*: https://www.thamesandhudson.com/products/harry-gruyaert (supports: published monograph overview and Gruyaert's European color photography career)

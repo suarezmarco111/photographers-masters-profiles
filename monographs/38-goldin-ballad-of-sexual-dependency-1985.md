@@ -10,8 +10,8 @@
 
 ## Sources
 
-- Tate, Nan Goldin, *The Ballad of Sexual Dependency* (1979–2019): https://www.tate.org.uk/art/artworks/goldin-the-ballad-of-sexual-dependency-t15556
-- Tate Research Publications, Jonah Westerman, *Nan Goldin — Greer and Robert on the Bed, NYC 1982*: https://www.tate.org.uk/research/publications/performance-at-tate/perspectives/nan-goldin
-- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Cibachrome 1963, after 1991 renamed Ilfochrome*: https://filmcolors.org/timeline-entry/39324/
+- Tate, Nan Goldin, *The Ballad of Sexual Dependency* (1979–2019): https://www.tate.org.uk/art/artworks/goldin-the-ballad-of-sexual-dependency-t15556 (supports: series title, 1979–2019 date span, and Tate collection holding)
+- Tate Research Publications, Jonah Westerman, *Nan Goldin — Greer and Robert on the Bed, NYC 1982*: https://www.tate.org.uk/research/publications/performance-at-tate/perspectives/nan-goldin (supports: *Ballad* slide-show origin, Cibachrome printing context, flash/intimate snapshot aesthetic, and 1982 plate analysis)
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Cibachrome 1963, after 1991 renamed Ilfochrome*: https://filmcolors.org/timeline-entry/39324/ (supports: Cibachrome/Ilfochrome silver dye-bleach process history)
 
 *Note:* Exact 35mm slide stock per frame (such as Kodachrome or Ektachrome) varies and was not uniformly documented across the series.

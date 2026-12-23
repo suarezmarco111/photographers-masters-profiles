@@ -10,6 +10,7 @@
 
 ## Sources
 
-- Victoria and Albert Museum, *A blueprint for the future: Cyanotypes by Anna Atkins*: https://www.vam.ac.uk/blog/caring-for-our-collections/a-blueprint-for-the-future-cyanotypes-by-anna-atkins
-- J. Paul Getty Museum, *Anna Atkins* collection record: https://www.getty.edu/art/collection/person/103KDM
-- Victoria and Albert Museum, Anna Atkins, *Dandelion (Taraxacum Officinale)* (ca. 1854): https://collections.vam.ac.uk/item/O82810
+- Science Museum Group Collection, Anna Atkins, *Booklet of 'Photographs of British Algae: Cyanotype Impressions'* (1843–1853): https://collection.sciencemuseumgroup.org.uk/objects/co17028/booklet-of-photographs-of- (supports: *Photographs of British Algae: Cyanotype Impressions* holding, 1843–1853 date range, and cyanotype photogram process)
+- Science Museum Group Collection, *Anna Atkins* biography: https://collection.sciencemuseumgroup.org.uk/people/cp113991/anna-atkins (supports: biographical dates 1799–1871, botanical illustration background, and connection to Sir John Herschel's cyanotype process)
+- Victoria and Albert Museum, Anna Atkins, *Dandelion (Taraxacum Officinale)* (ca. 1854): https://collections.vam.ac.uk/item/O82810 (supports: related ca. 1854 Atkins cyanotype print holding and medium; different botanical plate from *British Algae*)
+- J. Paul Getty Museum, *Anna Atkins* collection record: https://www.getty.edu/art/collection/person/103KDM (supports: artist biography and botanical cyanotype summary via JSON-LD; JS-rendered page)

@@ -10,8 +10,8 @@
 
 ## Sources
 
-- Magnum Photos, *The World of Henri Cartier-Bresson*: https://www.magnumphotos.com/newsroom/society/henri-cartier-bresson-the-world-of-henri-cartier-bresson/
-- San Francisco Museum of Modern Art (SFMOMA), *Henri Cartier-Bresson* artist collection: https://www.sfmoma.org/artist/Henri_Cartier-Bresson/
-- Wikipedia, *Behind the Gare Saint-Lazare* (secondary): https://en.wikipedia.org/wiki/Behind_the_Gare_Saint-Lazare
+- Magnum Photos, *The World of Henri Cartier-Bresson*: https://www.magnumphotos.com/newsroom/society/henri-cartier-bresson-the-world-of-henri-cartier-bresson/ (supports: Henri Cartier-Bresson's Leica 35mm reportage practice, Magnum Photos co-founding (1947), and career overview)
+- San Francisco Museum of Modern Art (SFMOMA), *Henri Cartier-Bresson* artist collection: https://www.sfmoma.org/artist/Henri_Cartier-Bresson/ (supports: artist biography, 1908–2004 dates, and SFMOMA collection overview; does not cover *Behind the Gare Saint-Lazare* specifically)
+- Wikipedia, *Behind the Gare Saint-Lazare* (secondary): https://en.wikipedia.org/wiki/Behind_the_Gare_Saint-Lazare (supports: 1932 Paris date, Leica 35mm context, and secondary account of the photograph)
 
 *Note:* Some secondary accounts note a slight left-edge trim on *Behind the Gare Saint-Lazare*, not independently verified from a primary negative print.

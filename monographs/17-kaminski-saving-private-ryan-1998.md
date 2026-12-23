@@ -10,7 +10,8 @@
 
 ## Sources
 
-- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Saving Private Ryan*, inducted 2014): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf
-- Wikipedia, *Saving Private Ryan* (secondary): https://en.wikipedia.org/wiki/Saving_Private_Ryan
+- Industrial Light & Magic (ILM), *Saving Private Ryan*: https://www.ilm.com/vfx/saving-private-ryan/ (supports: Janusz Kamiński's reduced camera shutter angle and handheld camera approach for the 1998 Normandy landing sequence)
+- Library of Congress, National Film Preservation Board, *Complete National Film Registry Listing* (*Saving Private Ryan*, inducted 2014): https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-alphabetically.pdf (supports: National Film Registry listing, 1998 release year, and 2014 induction year only; does not cover cinematography specs)
+- Wikipedia, *Saving Private Ryan* (secondary): https://en.wikipedia.org/wiki/Saving_Private_Ryan (supports: secondary summary of 45°/90° shutter angles, stripped Panavision lens coatings, Technicolor ENR silver-retention processing, and ~60% desaturation figure)
 
-*Note:* Specific desaturation percentage (commonly cited in interviews at roughly 60%) was not verified from a lab densitometry report.
+*Note:* ILM confirms Kamiński's reduced shutter angle and handheld Normandy camera work; specific 45°/90° values, stripped lens coatings, ENR lab specs, and the commonly cited ~60% desaturation percentage rest on secondary sources (no open primary ASC or lab report was found in this session).

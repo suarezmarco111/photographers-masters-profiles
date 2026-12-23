@@ -10,5 +10,5 @@
 
 ## Sources
 
-- Academy Museum of Motion Pictures, *Road to Perdition in 35mm* program: https://www.academymuseum.org/programs/detail/road-to-perdition-019fce2f-801e-c756-e852-6f258f23222f
-- Wikipedia, *Road to Perdition* (secondary): https://en.wikipedia.org/wiki/Road_to_Perdition
+- Academy Museum of Motion Pictures, *Road to Perdition in 35mm* program: https://www.academymuseum.org/programs/detail/road-to-perdition-019fce2f-801e-c756-e852-6f258f23222f (supports: 2002 release, 35mm theatrical format, Sam Mendes direction, and general screening context; does not cover Conrad Hall's lighting specs)
+- Wikipedia, *Road to Perdition* (secondary): https://en.wikipedia.org/wiki/Road_to_Perdition (supports: Conrad L. Hall cinematography credit, Academy Award, and secondary summary of rain/window backlighting and 2.39:1 anamorphic framing)

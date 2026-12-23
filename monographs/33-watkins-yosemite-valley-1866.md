@@ -10,6 +10,6 @@
 
 ## Sources
 
-- J. Paul Getty Museum, Carleton Watkins, *[Yosemite Valley from the Best General View]*: https://www.getty.edu/art/collection/object/104EEP
-- San Francisco Museum of Modern Art (SFMOMA), *Carleton Watkins: The Art of Perception*: https://www.sfmoma.org/exhibition/carleton-watkins/
-- San Francisco Museum of Modern Art (SFMOMA), *Carleton E. Watkins* artist profile: https://www.sfmoma.org/artist/Carleton_E._Watkins/
+- J. Paul Getty Museum, Carleton Watkins, *[Yosemite Valley from the Best General View]*: https://www.getty.edu/art/collection/object/104EEP (supports: holding, Yosemite subject, and mammoth-plate context via JSON-LD; JS-rendered page)
+- San Francisco Museum of Modern Art (SFMOMA), *Carleton Watkins: The Art of Perception*: https://www.sfmoma.org/exhibition/carleton-watkins/ (supports: retrospective exhibition framing and Watkins's 19th-century Western landscape significance)
+- San Francisco Museum of Modern Art (SFMOMA), *Carleton E. Watkins* artist profile: https://www.sfmoma.org/artist/Carleton_E._Watkins/ (supports: biography, 1829–1916 dates, Yosemite mammoth-plate wet-collodion work, and conservation legacy)

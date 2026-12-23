@@ -10,8 +10,8 @@
 
 ## Sources
 
-- Library of Congress, National Film Preservation Board, *The Godfather* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/godfather.pdf
-- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *The Godfather (1972)*: https://filmcolors.org/galleries/the-godfather-1972/
-- Academy Museum of Motion Pictures, *The Godfather in 4K* program: https://www.academymuseum.org/programs/detail/the-godfather-018cf5ec-5587-3e49-f725-68eec2118633
+- Library of Congress, National Film Preservation Board, *The Godfather* National Film Registry essay: https://www.loc.gov/static/programs/national-film-preservation-board/documents/godfather.pdf (supports: 1972 release, Francis Ford Coppola direction, Gordon Willis cinematography credit, and low-key shadow/amber aesthetic)
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *The Godfather (1972)*: https://filmcolors.org/galleries/the-godfather-1972/ (supports: Eastman Color print documentation, warm amber/dark shadow palette analysis, and archival color frames)
+- Academy Museum of Motion Pictures, *The Godfather in 4K* program: https://www.academymuseum.org/programs/detail/the-godfather-018cf5ec-5587-3e49-f725-68eec2118633 (supports: title and screening context via short text and JSON-LD; JS-rendered page, does not cover cinematography specs)
 
 *Note:* Scene-by-scene underexposure stop counts and complete lens logs were not verified from a primary production sheet.

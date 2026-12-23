@@ -10,8 +10,8 @@
 
 ## Sources
 
-- San Francisco Museum of Modern Art (SFMOMA), *Daido Moriyama: Stray Dog* exhibition (1999): https://www.sfmoma.org/exhibition/daido-moriyama/
-- San Francisco Museum of Modern Art (SFMOMA), *Daido Moriyama: Stray Dog* publication: https://www.sfmoma.org/publication/daido-moriyama-stray-dog/
-- Art Institute of Chicago, Daidō Moriyama, *Room* (1969): https://www.artic.edu/artworks/202855/room
+- San Francisco Museum of Modern Art (SFMOMA), *Daido Moriyama: Stray Dog* exhibition (1999): https://www.sfmoma.org/exhibition/daido-moriyama/ (supports: Moriyama's postwar Tokyo street photography, *Stray Dog* retrospective framing, and high-contrast aesthetic)
+- San Francisco Museum of Modern Art (SFMOMA), *Daido Moriyama: Stray Dog* publication: https://www.sfmoma.org/publication/daido-moriyama-stray-dog/ (supports: exhibition monograph credits and *Stray Dog* curatorial context)
+- Art Institute of Chicago, Daidō Moriyama, *Room* (1969): https://www.artic.edu/artworks/202855/room (supports: related 1969 Moriyama gelatin silver print holding and medium; different photograph, not *Stray Dog*)
 
 *Note:* Exact magazine serialization start date for *Inu no kioku* (*Memories of a Dog*) was not independently verified from a primary source.

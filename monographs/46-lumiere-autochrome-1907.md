@@ -10,7 +10,7 @@
 
 ## Sources
 
-- National Science and Media Museum, *History of the autochrome*: https://blog.scienceandmediamuseum.org.uk/autochromes-the-dawn-of-colour-photography/
-- Art Institute of Chicago, *The Alfred Stieglitz Collection — Autochrome*: https://archive.artic.edu/stieglitz/autochrome/
-- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Autochrome*: https://filmcolors.org/timeline-entry/1336/
-- Victoria and Albert Museum, *Lumiere Autochrome Starch Grain Magnified*: https://collections.vam.ac.uk/item/O1679430
+- National Science and Media Museum, *History of the autochrome* (June 5, 2009): https://blog.scienceandmediamuseum.org.uk/autochromes-the-dawn-of-colour-photography/ (supports: Lumière brothers' 1903 patent, 1907 commercial release, and dyed potato-starch mosaic screen process)
+- Art Institute of Chicago, *The Alfred Stieglitz Collection — Autochrome*: https://archive.artic.edu/stieglitz/autochrome/ (supports: 1907–1934 era, orange-red/green/violet-blue starch-grain additive color screen, and glass-plate transparency format)
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Autochrome*: https://filmcolors.org/timeline-entry/1336/ (supports: detailed technical history of the Autochrome additive color screen process)
+- Victoria and Albert Museum, *Lumiere Autochrome Starch Grain Magnified*: https://collections.vam.ac.uk/item/O1679430 (supports: physical starch-grain mosaic microstructure holding)
