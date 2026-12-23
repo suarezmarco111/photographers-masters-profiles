@@ -11,7 +11,15 @@ Desktop-first, camera-literate catalog of **49 foundational photographers and ci
 
 No mobile shortcuts, no "pixie dust" presets, no baked vignettes or synthetic grain/scratches. Every profile is paired with a monograph stating the **rule broken**, **lighting requirement**, **optical translation caveat**, and **failure mode**.
 
-See [`INDEX.md`](INDEX.md) for the full 49-artist / 50-profile catalog and links to all monographs.
+See [`INDEX.md`](INDEX.md) for the full 49-artist / 50-profile catalog and links to all monographs, and [`samples/README.md`](samples/README.md) for before/after comparisons across all four Parts.
+
+## Before / After Preview
+
+| Ungraded Reference | `Atkins — Cyanotype (1843)` | `Adams — Moonrise (1941)` | `Burkett — Cibachrome (1995)` |
+| :---: | :---: | :---: | :---: |
+| ![Original](samples/00_original.jpg) | ![Atkins](samples/01_atkins_cyanotype_1843.jpg) | ![Adams](samples/03_adams_moonrise_1941.jpg) | ![Burkett](samples/04_burkett_cibachrome_1995.jpg) |
+
+See all 8 comparisons (two per Part) and provenance notes in [`samples/README.md`](samples/README.md).
 
 ## Quick Import into Adobe Lightroom
 
