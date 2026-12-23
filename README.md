@@ -1,19 +1,31 @@
 # Photographers & Masters Profiles
 
-Desktop-first, camera-literate catalog of **49 foundational photographers and cinematographers** (**50 verified Lightroom `.xmp` Enhanced Profiles** and **65-point `.cube` 3D LUTs**) spanning **1826–2023**:
+**Version:** `v1.4.0` ([`CHANGELOG.md`](CHANGELOG.md))
+
+Desktop-first, camera-literate catalog of **49 foundational photographers and cinematographers** (**50 Lightroom `.xmp` Enhanced Profiles** and **65-point `.cube` 3D LUTs**, build- and round-trip-verified) spanning **1826–2023**. The 50th profile is `Figueroa — Scope Translation` (listed as `01c` in [`INDEX.md`](INDEX.md)), a color-translation companion study to Gabriel Figueroa's monochrome `01`.
+
+> **Scope & accuracy note:** Throughout this repository, **"verified"** means the automated build and round-trip integrity checks pass (LUT lattice, headers, MD5 hashes, UUIDs, and XMP binary tables match within 16-bit quantization tolerance)—it does **not** mean a profile reproduces the exact look of an original historical process. In particular, the **Part I (Origins)** profiles are tonal and color interpretations in the spirit of each process, not reproductions of its spectral response or materials.
 
 - **Part I — Origins of Photography (1826–1907):** Niépce, Daguerre, Cornelius, Bayard, Anna Atkins *(Cyanotype)*, Talbot, Wehnert-Beckmann, Southworth & Hawes, Cameron, George Davison *(Pinhole)*, Alfred Stieglitz *(Platinum/Palladium)*, Auguste & Louis Lumière *(Autochrome)*.
 - **Part II — Darkroom, Landscape & Cibachrome (1866–1995):** Ansel Adams, Edward Weston, Carleton Watkins, Eliot Porter, Lewis Baltz, Stephen Shore, Christopher Burkett, Nan Goldin *(Zone System selenium silver gelatin, Group f/64 contact prints, American West conservation, New Topographics, and silver dye-bleach Cibachrome/Ilfochrome)*.
-- **Part III — Street & Reportage (1932–1980):** Henri Cartier-Bresson *(European 35mm reportage)*, Daido Moriyama *(Japanese Provoke pushed monochrome)*, Harry Gruyaert *(European Magnum Kodachrome)*.
+- **Part III — Street & Reportage (1932–1980):** Henri Cartier-Bresson *(European 35mm reportage)*, Daido Moriyama *(Japanese Provoke pushed monochrome)*, Harry Gruyaert *(European Kodachrome-era color street)*.
 - **Part IV — Masters of Cinematography (1919–2023):** Figueroa, Kaufman, Toland, Nykvist, Doyle, Bitzer, Cardiff, Miyagawa, Howe, Young, Zsigmond, Willis, Almendros, Storaro, Müller, Ballhaus, Kamiński, Hall, Richardson, Lubezki, Deakins, van Hoytema, Cronenweth, Wolski, Pope, Miranda.
 
 No mobile shortcuts, no "pixie dust" presets, no baked vignettes or synthetic grain/scratches. Every profile is paired with a monograph stating the **rule broken**, **lighting requirement**, **optical translation caveat**, and **failure mode**.
 
-See [`INDEX.md`](INDEX.md) for the full 49-artist / 50-profile catalog and links to all monographs.
+See [`INDEX.md`](INDEX.md) for the full 49-artist / 50-profile catalog and links to all monographs, and [`samples/README.md`](samples/README.md) for before/after comparisons across all four Parts.
+
+## Before / After Preview
+
+| Ungraded Reference | `Atkins — Cyanotype (1843)` | `Adams — Moonrise (1941)` | `Burkett — Cibachrome (1995)` |
+| :---: | :---: | :---: | :---: |
+| ![Original](samples/00_original.jpg) | ![Atkins](samples/01_atkins_cyanotype_1843.jpg) | ![Adams](samples/03_adams_moonrise_1941.jpg) | ![Burkett](samples/04_burkett_cibachrome_1995.jpg) |
+
+See all 8 photo comparisons (two per Part), the programmatic color/gray-ramp test chart ([`filter_test_chart.png`](samples/filter_test_chart.png) & [`filter_test_strip.png`](samples/filter_test_strip.png)), and provenance notes in [`samples/README.md`](samples/README.md). *(Note: `00_original.jpg` is an **AI-generated** reference image dedicated under CC0 1.0, processed directly through each profile's 65-point `.cube` LUT.)*
 
 ## Quick Import into Adobe Lightroom
 
-1. Download `Masters_Lightroom_Profiles.zip` from the latest GitHub Release (or generate it locally with `scripts/build_xmp.py --build --verify --zip`), or import the `.xmp` files directly from [`lightroom-xmp/`](lightroom-xmp/).
+1. Download `Masters_Lightroom_Profiles.zip` from the latest [GitHub Release](https://github.com/suarezmarco111/photographers-masters-profiles/releases) (or generate it locally with `scripts/build_xmp.py --build --verify --zip`), or import the `.xmp` files directly from [`lightroom-xmp/`](lightroom-xmp/).
 2. In **Lightroom Classic** (**Develop** module): **File → Import Develop Profiles and Presets…**
    In **Lightroom (Cloud / Desktop)**: **File → Import Profiles & Presets…**
 3. Open the **Profile Browser** (**Edit (`E`) → Profile → Browse**) to find all four groups:
@@ -26,7 +38,7 @@ Full import and technical notes live in [`lightroom-xmp/README.md`](lightroom-xm
 
 ## Reproducible Build & Verification
 
-The 225 MB `luts/*.cube` files are omitted from Git history and can be regenerated deterministically at any time:
+The ~355 MB of generated `luts/*.cube` files are omitted from Git history and can be regenerated deterministically at any time:
 
 ```bash
 python3 -m venv .venv

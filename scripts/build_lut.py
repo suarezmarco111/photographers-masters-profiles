@@ -77,8 +77,11 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         dp_credit="Gabriel Figueroa (camera/lighting; staging context: Emilio Fernández)",
         reference_work="Enamorada (1946)",
         mode="mono",
-        # Red-orange (#21/#25) panchromatic filter study: deepens blue skies, sculpts luminous skin.
-        mono_weights=(0.62, 0.33, 0.05),
+        # Wratten #23A (light red / red-orange) panchromatic filter class (Kodak Pub. B-3: ~50% cut-on
+        # at ~580 nm, >80% past 600 nm) with -0.08 B opponent compensation for sRGB primary crosstalk:
+        # deepens blue sky to ~28% (darker than yellow/orange, lighter than Adams #25) while keeping
+        # sculpted silver midtones and neutral grays invariant (sum = 1.00).
+        mono_weights=(0.96, 0.12, -0.08),
         contrast=3.5,
         pivot=0.46,
         midtone_gamma=1.04,
@@ -745,8 +748,10 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         dp_credit="Ansel Adams (8x10 Zone System; Kodak Rapid Selenium-toned glossy fiber silver gelatin)",
         reference_work="Moonrise, Hernandez, New Mexico (1941)",
         mode="toned_mono",
-        # Wratten yellow-orange/red sky darkening + full 10-zone dynamic sweep + cool-plum selenium D-max sheen.
-        mono_weights=(0.56, 0.38, 0.06),
+        # Kodak Wratten No. 25 (A) deep red filter class (Kodak Pub. B-3: ~0% <=580nm, 50% @600nm, >82% >=620nm)
+        # with -0.12 B / +0.12 R opponent compensation for sRGB primary crosstalk so clear blue sky drops <25%
+        # while neutral clouds/grays stay exact (sum = 1.00) and warm stone/skin brighten.
+        mono_weights=(1.08, 0.04, -0.12),
         contrast=4.2,
         pivot=0.45,
         midtone_gamma=1.05,
@@ -755,7 +760,7 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         tone_shadow_rgb=(1.01, 0.97, 1.00),
         tone_mid_rgb=(1.00, 0.99, 1.00),
         tone_highlight_rgb=(0.99, 0.99, 1.00),
-        optical_note="8x10 Zone System selenium-toned silver gelatin study; deep Zone I sky black and luminous Zone VIII clouds.",
+        optical_note="8x10 Zone System selenium-toned silver gelatin study; Wratten #25-class deep red sky separation.",
     ),
     DPProfileSpec(
         slug="weston-pepper-no-30-1930",
@@ -1112,13 +1117,15 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         dp_credit="Daido Moriyama (Japanese Provoke / Are-Bure-Boke; pushed high-contrast 35mm silver print)",
         reference_work="Stray Dog, Misawa (1971)",
         mode="mono",
-        # Scorched Provoke-era pushed Tri-X print slope: abrupt charcoal obsidian blacks and stark chalk highlights.
+        # Scorched Provoke-era pushed film print slope: neutral panchromatic weights with steep normalized
+        # logistic S-curve (20%->3.2%, 50%->50.0%, 80%->96.8%) crushing deep shadows and pushing bright
+        # highlights while preserving smooth midtone texture (no grain/blur/vignette).
         mono_weights=(0.28, 0.54, 0.18),
-        contrast=6.2,
-        pivot=0.47,
-        midtone_gamma=1.04,
-        black_floor=0.002,
-        white_ceiling=0.998,
+        contrast=11.0,
+        pivot=0.50,
+        midtone_gamma=1.00,
+        black_floor=0.000,
+        white_ceiling=1.000,
         optical_note="Japanese Provoke high-contrast street print curve; grain and motion belong in camera, not LUT overlays.",
     ),
     DPProfileSpec(

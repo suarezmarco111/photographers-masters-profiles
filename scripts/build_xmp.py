@@ -130,7 +130,7 @@ XMP_TEMPLATE = """<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.
    crs:RequiresRGBTables="False"
    crs:CameraModelRestriction=""
    crs:Copyright="Copyright (c) 2026 Marco Suarez (@suarezmarco111) — All Rights Reserved. Personal use only; no resale or redistribution."
-   crs:ContactInfo="suarezm@gwu.edu"
+   crs:ContactInfo="https://github.com/suarezmarco111/photographers-masters-profiles"
    crs:Version="14.3"
    crs:ProcessVersion="11.0"
    crs:ConvertToGrayscale="False"
