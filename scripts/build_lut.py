@@ -77,8 +77,11 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         dp_credit="Gabriel Figueroa (camera/lighting; staging context: Emilio Fernández)",
         reference_work="Enamorada (1946)",
         mode="mono",
-        # Red-orange (#21/#25) panchromatic filter study: deepens blue skies, sculpts luminous skin.
-        mono_weights=(0.62, 0.33, 0.05),
+        # Wratten #23A (light red / red-orange) panchromatic filter class (Kodak Pub. B-3: ~50% cut-on
+        # at ~580 nm, >80% past 600 nm) with -0.08 B opponent compensation for sRGB primary crosstalk:
+        # deepens blue sky to ~28% (darker than yellow/orange, lighter than Adams #25) while keeping
+        # sculpted silver midtones and neutral grays invariant (sum = 1.00).
+        mono_weights=(0.96, 0.12, -0.08),
         contrast=3.5,
         pivot=0.46,
         midtone_gamma=1.04,
