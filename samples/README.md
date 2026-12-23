@@ -22,7 +22,7 @@ Eight representative profiles (two from each of the four catalog Parts) applied 
 | `Adams — Moonrise, Hernandez (1941)` | `Burkett — Intimations of Paradise (1995)` |
 | :---: | :---: |
 | ![Adams Moonrise](03_adams_moonrise_1941.jpg) | ![Burkett Cibachrome](04_burkett_cibachrome_1995.jpg) |
-| Red-orange filtered dark sky & selenium silver ([monograph](../monographs/31-adams-moonrise-hernandez-1941.md)) | Cibachrome azo-dye purity & deep polyester blacks ([monograph](../monographs/37-burkett-intimations-of-paradise-1995.md)) |
+| Wratten #25-class red-filtered B&W: dark charcoal blue sky, bright white clouds & sunlit warm stone, subtle cool-selenium shadow tint ([monograph](../monographs/31-adams-moonrise-hernandez-1941.md)) | Cibachrome azo-dye purity & deep polyester blacks ([monograph](../monographs/37-burkett-intimations-of-paradise-1995.md)) |
 
 ## Part III — Street & Reportage
 
