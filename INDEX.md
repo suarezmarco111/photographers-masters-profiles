@@ -1,12 +1,13 @@
-# Masters — Anamorphic & CinemaScope Profiles
+# Photographers & Masters Profiles: Full Catalog
 
-Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, and **Masters of Cinematography (1919–2023)** — **49 artists, 50 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, and **Masters of Cinematography (1919–2023)** — **49 artists, 50 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified; the 50th profile is `01c` `Figueroa — Scope Translation`, a color-translation companion study to `01`). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
 
 > **Accuracy note:** In this catalog, **"verified"** means the build and round-trip checks pass (LUT and XMP table values match within 16-bit quantization tolerance)—it does **not** mean a profile matches the original historical process. The **Part I (Origins)** profiles are tonal and color interpretations in the spirit of each process, not reproductions of its spectral response or materials.
 
-## Naming Standard
+## Naming & Numbering Standard
 - `[Surname] — [Work / Year]`
 - Optical/format tags (e.g., `Sirui 1.33x`, `Scope 2.39`, `Whole-Plate Daguerreotype`) live in monographs and sidecar metadata.
+- **Catalog IDs (`01`–`49`, plus `01c`):** IDs are permanent accession numbers assigned as entries were added so filenames and links never break. Within Part I, rows are ordered chronologically by reference year (so `43` sits between `26` and `27`); in Part IV, `01c` sits directly beneath `01` as its color-study companion.
 
 ## Part I — Origins of Photography (1826–1907)
 
@@ -23,8 +24,8 @@ Tonal and color interpretations in the spirit of early pre-orthochromatic, cyano
 | **28** | `Beckmann — Leipzig Studio Portraits (1848)` | Bertha Wehnert-Beckmann *(gold-toned daguerreotype)* | Toned Mono | [`monographs/28-beckmann-leipzig-studio-portraits-1848.md`](monographs/28-beckmann-leipzig-studio-portraits-1848.md) | `luts/Beckmann_LeipzigStudio_1848_65pt.cube` |
 | **29** | `Southworth & Hawes — Boston Skylight Portraits (1850)` | Albert Sands Southworth & Josiah Johnson Hawes *(whole-plate daguerreotype)* | Toned Mono | [`monographs/29-southworth-hawes-boston-skylight-portraits-1850.md`](monographs/29-southworth-hawes-boston-skylight-portraits-1850.md) | `luts/SouthworthHawes_BostonSkylight_1850_65pt.cube` |
 | **30** | `Cameron — Sir John Herschel (1867)` | Julia Margaret Cameron *(wet-plate collodion albumen)* | Toned Mono | [`monographs/30-cameron-sir-john-herschel-1867.md`](monographs/30-cameron-sir-john-herschel-1867.md) | `luts/Cameron_SirJohnHerschel_1867_65pt.cube` |
-| **44** | `Davison — The Onion Field (1890)` | George Davison *(lensless pinhole / Schwarzschild reciprocity)* | Toned Mono | [`monographs/44-davison-the-onion-field-1890.md`](monographs/44-davison-the-onion-field-1890.md) | `luts/Davison_TheOnionField_1890_65pt.cube` |
-| **45** | `Stieglitz — Winter, Fifth Avenue (1893)` | Alfred Stieglitz *(platinum / palladium platinotype)* | Toned Mono | [`monographs/45-stieglitz-winter-fifth-avenue-1893.md`](monographs/45-stieglitz-winter-fifth-avenue-1893.md) | `luts/Stieglitz_WinterFifthAvenue_1893_65pt.cube` |
+| **44** | `Davison — The Onion Field (1890)` | George Davison *(lensless pinhole / matte tonal approximation)* | Toned Mono | [`monographs/44-davison-the-onion-field-1890.md`](monographs/44-davison-the-onion-field-1890.md) | `luts/Davison_TheOnionField_1890_65pt.cube` |
+| **45** | `Stieglitz — Winter, Fifth Avenue (1893)` | Alfred Stieglitz *(platinum/palladium tonal interpretation)* | Toned Mono | [`monographs/45-stieglitz-winter-fifth-avenue-1893.md`](monographs/45-stieglitz-winter-fifth-avenue-1893.md) | `luts/Stieglitz_WinterFifthAvenue_1893_65pt.cube` |
 | **46** | `Lumière — Autochrome (1907)` | Auguste & Louis Lumière *(additive dyed potato-starch color)* | Color (Autochrome) | [`monographs/46-lumiere-autochrome-1907.md`](monographs/46-lumiere-autochrome-1907.md) | `luts/Lumiere_Autochrome_1907_65pt.cube` |
 
 ## Part II — Darkroom, Landscape & Cibachrome (1866–1995)
@@ -44,13 +45,13 @@ Classic darkroom silver gelatin & selenium toning, American West conservation la
 
 ## Part III — Street & Reportage (1932–1980)
 
-European 35mm Leica reportage, Japanese *Provoke* (*Are-Bure-Boke*) pushed high-contrast monochrome, and European Magnum Kodachrome street color.
+European 35mm Leica reportage, Japanese *Provoke* (*Are-Bure-Boke*) pushed high-contrast monochrome, and European Kodachrome-era color street photography.
 
 | # | Profile Name | Attribution & Process | Mode | Monograph | 65pt `.cube` LUT |
 | --- | --- | --- | --- | --- | --- |
 | **47** | `Cartier-Bresson — Gare Saint-Lazare (1932)` | Henri Cartier-Bresson *(35mm Leica European reportage)* | Mono | [`monographs/47-cartier-bresson-gare-saint-lazare-1932.md`](monographs/47-cartier-bresson-gare-saint-lazare-1932.md) | `luts/CartierBresson_GareSaintLazare_1932_65pt.cube` |
 | **48** | `Moriyama — Stray Dog, Misawa (1971)` | Daido Moriyama *(Japanese Provoke pushed high-contrast)* | Mono | [`monographs/48-moriyama-stray-dog-misawa-1971.md`](monographs/48-moriyama-stray-dog-misawa-1971.md) | `luts/Moriyama_StrayDogMisawa_1971_65pt.cube` |
-| **49** | `Gruyaert — Made in Belgium (1980)` | Harry Gruyaert *(European Magnum Kodachrome 64)* | Color | [`monographs/49-gruyaert-made-in-belgium-1980.md`](monographs/49-gruyaert-made-in-belgium-1980.md) | `luts/Gruyaert_MadeInBelgium_1980_65pt.cube` |
+| **49** | `Gruyaert — Made in Belgium (1980)` | Harry Gruyaert *(European Kodachrome-era color slide)* | Color | [`monographs/49-gruyaert-made-in-belgium-1980.md`](monographs/49-gruyaert-made-in-belgium-1980.md) | `luts/Gruyaert_MadeInBelgium_1980_65pt.cube` |
 
 ## Part IV — Masters of Cinematography (1919–2023)
 
@@ -87,4 +88,4 @@ European 35mm Leica reportage, Japanese *Provoke* (*Are-Bure-Boke*) pushed high-
 ## Authoring & Verification
 - Generate & validate all 65pt `.cube` LUTs: `.venv/bin/python scripts/build_lut.py --build --verify`
 - Generate, round-trip verify & bundle all Lightroom `.xmp` Enhanced Profiles: `.venv/bin/python scripts/build_xmp.py --build --verify --zip`
-- Direct Lightroom import instructions & `.zip` bundle: [`lightroom-xmp/README.md`](lightroom-xmp/README.md) · [`lightroom-xmp/Masters_Lightroom_Profiles.zip`](lightroom-xmp/Masters_Lightroom_Profiles.zip)
+- Direct Lightroom import instructions & tracked `.xmp` profiles: [`lightroom-xmp/README.md`](lightroom-xmp/README.md) · [`lightroom-xmp/`](lightroom-xmp/) (pre-built `.zip` bundles are attached to [GitHub Releases](https://github.com/suarezmarco111/photographers-masters-profiles/releases))
