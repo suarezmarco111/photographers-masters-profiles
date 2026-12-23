@@ -1117,13 +1117,15 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         dp_credit="Daido Moriyama (Japanese Provoke / Are-Bure-Boke; pushed high-contrast 35mm silver print)",
         reference_work="Stray Dog, Misawa (1971)",
         mode="mono",
-        # Scorched Provoke-era pushed Tri-X print slope: abrupt charcoal obsidian blacks and stark chalk highlights.
+        # Scorched Provoke-era pushed film print slope: neutral panchromatic weights with steep normalized
+        # logistic S-curve (20%->3.2%, 50%->50.0%, 80%->96.8%) crushing deep shadows and pushing bright
+        # highlights while preserving smooth midtone texture (no grain/blur/vignette).
         mono_weights=(0.28, 0.54, 0.18),
-        contrast=6.2,
-        pivot=0.47,
-        midtone_gamma=1.04,
-        black_floor=0.002,
-        white_ceiling=0.998,
+        contrast=11.0,
+        pivot=0.50,
+        midtone_gamma=1.00,
+        black_floor=0.000,
+        white_ceiling=1.000,
         optical_note="Japanese Provoke high-contrast street print curve; grain and motion belong in camera, not LUT overlays.",
     ),
     DPProfileSpec(
