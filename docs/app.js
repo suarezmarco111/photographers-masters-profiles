@@ -104,6 +104,11 @@
     renderStatus: document.getElementById("render-status"),
     stageError: document.getElementById("stage-error"),
     monographContent: document.getElementById("monograph-content"),
+    sidebarPanel: document.getElementById("sidebar-panel"),
+    monographPanel: document.getElementById("monograph-panel"),
+    btnMobileProfiles: document.getElementById("btn-mobile-profiles"),
+    btnMobileMonograph: document.getElementById("btn-mobile-monograph"),
+    mobileActiveLabel: document.getElementById("mobile-active-label"),
   };
 
   function showError(msg) {
@@ -221,7 +226,24 @@
 
     state.imageWidth = w;
     state.imageHeight = h;
+    fitCanvasToStage();
     render();
+  }
+
+  function fitCanvasToStage() {
+    const w = state.imageWidth;
+    const h = state.imageHeight;
+    if (!w || !h) return;
+    const stage = el.dropZone;
+    const cs = window.getComputedStyle(stage);
+    const padX = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0) + 4;
+    const padY = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0) + 4;
+    const availW = Math.max(120, stage.clientWidth - padX);
+    const availH = Math.max(120, stage.clientHeight - padY);
+    // Keep exact aspect ratio, fit within available canvas stage, never upscale past 2x, never crop.
+    const scale = Math.min(availW / w, availH / h, 2.0);
+    el.canvas.style.width = `${Math.max(1, Math.round(w * scale))}px`;
+    el.canvas.style.height = `${Math.max(1, Math.round(h * scale))}px`;
   }
 
   function uploadLutToGL(lutImg) {
@@ -370,8 +392,15 @@
   async function selectProfile(profile) {
     state.activeProfile = profile;
     el.pillAfter.textContent = `After · ${profile.name}`;
+    if (el.mobileActiveLabel) {
+      el.mobileActiveLabel.textContent = `#${profile.id} · ${profile.name}`;
+    }
     highlightActiveButton(profile.slug);
     renderMonograph(profile);
+    // On narrow screens, collapse the profile picker after selection so the graded image is visible.
+    if (window.matchMedia("(max-width: 900px)").matches && el.sidebarPanel.classList.contains("mobile-open")) {
+      setMobilePanel(null);
+    }
 
     try {
       showError("");
@@ -611,7 +640,31 @@
   // Interactions (split drag, keyboard, drag-and-drop, local PNG export)
   // -------------------------------------------------------------------------
 
+  function setMobilePanel(panel) {
+    const showProfiles = panel === "profiles";
+    const showMonograph = panel === "monograph";
+    el.sidebarPanel.classList.toggle("mobile-open", showProfiles);
+    el.monographPanel.classList.toggle("mobile-open", showMonograph);
+    el.btnMobileProfiles.setAttribute("aria-expanded", String(showProfiles));
+    el.btnMobileMonograph.setAttribute("aria-expanded", String(showMonograph));
+  }
+
   function bindInteractions() {
+    el.btnMobileProfiles.addEventListener("click", () => {
+      const next = el.sidebarPanel.classList.contains("mobile-open") ? null : "profiles";
+      setMobilePanel(next);
+    });
+    el.btnMobileMonograph.addEventListener("click", () => {
+      const next = el.monographPanel.classList.contains("mobile-open") ? null : "monograph";
+      setMobilePanel(next);
+    });
+
+    if (typeof ResizeObserver === "function") {
+      const ro = new ResizeObserver(() => fitCanvasToStage());
+      ro.observe(el.dropZone);
+    }
+    window.addEventListener("resize", fitCanvasToStage);
+
     el.photoInput.addEventListener("change", (e) => {
       if (e.target.files && e.target.files[0]) {
         loadLocalFile(e.target.files[0]);

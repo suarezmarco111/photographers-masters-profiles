@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Photographers &amp; Masters Profiles — Interactive LUT Viewer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141416'/%3E%3Crect x='4' y='7' width='24' height='18' rx='2' fill='none' stroke='%23c9a76c' stroke-width='2'/%3E%3Cline x1='16' y1='7' x2='16' y2='25' stroke='%23eae8e3' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23c9a76c'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -27,9 +28,15 @@
     <strong>Local browser processing only:</strong> Your photos are graded on-device via WebGL and are never uploaded anywhere.
   </div>
 
+  <div class="mobile-tabs" aria-label="Mobile panel toggles">
+    <button type="button" class="btn btn-sm mobile-tab-btn" id="btn-mobile-profiles" aria-expanded="false" aria-controls="sidebar-panel">Profiles (50)</button>
+    <button type="button" class="btn btn-sm mobile-tab-btn" id="btn-mobile-monograph" aria-expanded="false" aria-controls="monograph-panel">Monograph</button>
+    <span class="mobile-active-label" id="mobile-active-label"></span>
+  </div>
+
   <main class="workspace">
     <!-- Left Sidebar: Profile Picker grouped by Part -->
-    <aside class="sidebar" aria-label="Profile catalog">
+    <aside class="sidebar" id="sidebar-panel" aria-label="Profile catalog">
       <div class="sidebar-controls">
         <input
           id="profile-search"
@@ -82,12 +89,16 @@
     </section>
 
     <!-- Right Panel: Monograph beside the image -->
-    <aside class="monograph-panel" aria-label="Active master monograph">
+    <aside class="monograph-panel" id="monograph-panel" aria-label="Active master monograph">
       <article id="monograph-content" class="monograph-content">
         <p class="muted">Loading catalog…</p>
       </article>
     </aside>
   </main>
+
+  <footer class="credits-bar" role="contentinfo">
+    Created by suarezmarco111 (concept, direction, review and all decisions), built as a human and AI collaboration with Claude (Anthropic), which wrote the briefs and audited the work, and Gemini (Google), which implemented it. The sample photo in samples/ is AI-generated (CC0).
+  </footer>
 
   <script src="app.js"></script>
 </body>
