@@ -1,7 +1,7 @@
 # 13 — Néstor Almendros (*Days of Heaven*, 1978)
 
 - **Profile Name:** `Almendros — Days of Heaven (1978)`
-- **Director / Staging Context:** Terrence Malick (director/staging); credit principal camera authorship and magic-hour natural-light discipline to Almendros, explicitly noting **Haskell Wexler** for additional photography (~1/3 of principal shooting after Almendros departed for a prior commitment with Truffaut).
+- **Director / Staging Context:** Terrence Malick (director/staging); credit principal camera authorship and magic-hour natural-light discipline to Almendros, explicitly noting **Haskell Wexler** for additional photography (a substantial portion of principal photography after Almendros departed for a prior commitment with Truffaut; published accounts differ between roughly one-third and over half).
 - **Rule Broken:** Rejected artificial daylight arc fill and multi-unit night lighting—scheduling entire exterior scenes into the narrow 25-minute "magic hour" window after sunset, with unlit golden-horizon backlighting and single-source kerosene/firelight after dark.
 - **Reference:** *Days of Heaven* (1978; 35mm spherical Panavision, 1.85:1 widescreen, Eastman 5247).
 - **Lighting & Exposure:** Backlit twilight horizon light (sun just below the horizon, sky glowing warm amber-rose against cooling violet-blue prairie shadows) or genuine single-flame night practicals; meter for the sky/backlight halo and let foreground figures hold poetic silhouette weight.

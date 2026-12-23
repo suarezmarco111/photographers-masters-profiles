@@ -2,7 +2,7 @@
 
 - **Profile Name:** `Bayard — Self-Portrait as a Drowned Man (1840)`
 - **Historical Process:** Direct-positive salted paper — silver-chloride paper darkened by light, bathed in potassium iodide, and bleached directly into a unique positive print inside the camera (developed independently in 1839–1840).
-- **Rule Broken:** Invented both a direct-positive paper chemistry and the first staged conceptual/narrative photographic self-portrait—protesting the French government's dismissal of his process in favor of Daguerre by staging his own fictional suicide.
+- **Rule Broken:** Invented a direct-positive paper chemistry and created what is widely regarded as the first staged conceptual/narrative photographic self-portrait—protesting the French government's dismissal of his process in favor of Daguerre by staging his own fictional suicide.
 - **Reference:** *Self-Portrait as a Drowned Man* (*Autoportrait en noyé*, October 1840; direct-positive salted paper print).
 - **Lighting & Exposure:** Still, sculptural open-air or studio daylight against matte plaster, stone, and fabric; direct-positive paper renders pale skin luminously while holding soft, lifted matte rag-paper shadows in cool taupe and lavender-ash grays.
 - **Optical Translation Caveat:** Matte cotton-rag direct-positive prints never reach the deep specular blacks of daguerreotypes or glossy gelatin silver. Translating to desktop RAW and Sirui 1.33x / CinemaScope 2.39:1 models the soft matte toe, blue-sensitive halide weights, and restrained bone-gray/lavender-ash paper chemistry without faking paper grain overlays.
