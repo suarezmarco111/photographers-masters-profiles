@@ -1,6 +1,6 @@
 # Masters — Anamorphic & CinemaScope Profiles
 
-Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1867)** and **Masters of Cinematography (1919–2023)** — **30 artists, 31 verified 65-point `.cube` LUTs**. No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1867)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, and **Masters of Cinematography (1919–2023)** — **38 artists, 39 verified Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs**. No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
 
 ## Naming Standard
 - `[Surname] — [Work / Year]`
@@ -21,7 +21,22 @@ Pre-orthochromatic (UV/blue-sensitive) historical processes modeled strictly by 
 | **29** | `Southworth & Hawes — Boston Skylight Portraits (1850)` | Albert Sands Southworth & Josiah Johnson Hawes *(whole-plate daguerreotype)* | Toned Mono | [`monographs/29-southworth-hawes-boston-skylight-portraits-1850.md`](monographs/29-southworth-hawes-boston-skylight-portraits-1850.md) | `luts/SouthworthHawes_BostonSkylight_1850_65pt.cube` |
 | **30** | `Cameron — Sir John Herschel (1867)` | Julia Margaret Cameron *(wet-plate collodion albumen)* | Toned Mono | [`monographs/30-cameron-sir-john-herschel-1867.md`](monographs/30-cameron-sir-john-herschel-1867.md) | `luts/Cameron_SirJohnHerschel_1867_65pt.cube` |
 
-## Part II — Masters of Cinematography (1919–2023)
+## Part II — Darkroom, Landscape & Cibachrome (1866–1995)
+
+Classic darkroom silver gelatin & selenium toning, American West conservation landscapes, *New Topographics* / New Color clarity, and silver dye-bleach **Cibachrome (Ilfochrome)** fine-art color.
+
+| # | Profile Name | Attribution & Process | Mode | Monograph | 65pt `.cube` LUT |
+| --- | --- | --- | --- | --- | --- |
+| **31** | `Adams — Moonrise, Hernandez (1941)` | Ansel Adams *(Zone System; selenium-toned silver gelatin)* | Toned Mono | [`monographs/31-adams-moonrise-hernandez-1941.md`](monographs/31-adams-moonrise-hernandez-1941.md) | `luts/Adams_MoonriseHernandez_1941_65pt.cube` |
+| **32** | `Weston — Pepper No. 30 (1930)` | Edward Weston *(Group f/64; 8×10 contact silver gelatin)* | Mono | [`monographs/32-weston-pepper-no-30-1930.md`](monographs/32-weston-pepper-no-30-1930.md) | `luts/Weston_PepperNo30_1930_65pt.cube` |
+| **33** | `Watkins — Yosemite Valley (1866)` | Carleton Watkins *(mammoth-plate wet collodion albumen)* | Toned Mono | [`monographs/33-watkins-yosemite-valley-1866.md`](monographs/33-watkins-yosemite-valley-1866.md) | `luts/Watkins_YosemiteValley_1866_65pt.cube` |
+| **34** | `Porter — Glen Canyon (1962)` | Eliot Porter *(Kodak Dye Transfer conservation color)* | Color | [`monographs/34-porter-glen-canyon-1962.md`](monographs/34-porter-glen-canyon-1962.md) | `luts/Porter_GlenCanyon_1962_65pt.cube` |
+| **35** | `Baltz — New Industrial Parks (1974)` | Lewis Baltz *(New Topographics; Panatomic-X monochrome)* | Mono | [`monographs/35-baltz-new-industrial-parks-1974.md`](monographs/35-baltz-new-industrial-parks-1974.md) | `luts/Baltz_NewIndustrialParks_1974_65pt.cube` |
+| **36** | `Shore — Uncommon Places (1974)` | Stephen Shore *(8×10 Vericolor II New Color landscape)* | Color | [`monographs/36-shore-uncommon-places-1974.md`](monographs/36-shore-uncommon-places-1974.md) | `luts/Shore_UncommonPlaces_1974_65pt.cube` |
+| **37** | `Burkett — Intimations of Paradise (1995)` | Christopher Burkett *(8×10 hand-masked Cibachrome / Ilfochrome)* | Color (Cibachrome) | [`monographs/37-burkett-intimations-of-paradise-1995.md`](monographs/37-burkett-intimations-of-paradise-1995.md) | `luts/Burkett_IntimationsOfParadise_1995_65pt.cube` |
+| **38** | `Goldin — Ballad of Sexual Dependency (1985)` | Nan Goldin *(nocturnal tungsten/flash Cibachrome)* | Color (Cibachrome) | [`monographs/38-goldin-ballad-of-sexual-dependency-1985.md`](monographs/38-goldin-ballad-of-sexual-dependency-1985.md) | `luts/Goldin_BalladOfSexualDependency_1985_65pt.cube` |
+
+## Part III — Masters of Cinematography (1919–2023)
 
 | # | Profile Name | DP Credit | Mode | Monograph | 65pt `.cube` LUT |
 | --- | --- | --- | --- | --- | --- |

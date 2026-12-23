@@ -6,3 +6,4 @@ __pycache__/
 # Generated large artifacts (deterministically rebuilt by scripts/build_lut.py and scripts/build_xmp.py)
 luts/*.cube
 lightroom-xmp/*.zip
+lightroom-xmp/Masters_Lightroom_Profiles/

@@ -1,0 +1,9 @@
+# 38 — Nan Goldin (*The Ballad of Sexual Dependency*, 1985)
+
+- **Profile Name:** `Goldin — Ballad of Sexual Dependency (1985)`
+- **Historical Process & Cibachrome Craft:** 35mm Kodachrome and Ektachrome transparencies originally sequenced as a live slide projection and printed as iconic exhibition **Cibachrome (Ilfochrome)** silver dye-bleach prints on ultra-glossy polyester base.
+- **Rule Broken:** Shattered the sterile boundary between snapshot intimacy and museum fine-art color—turning direct on-camera flash, bare tungsten bulbs, and nocturnal interior shadows into raw, luminous Cibachrome exhibition prints with deep glossy polyester blacks and incandescent emotional heat.
+- **Reference:** *The Ballad of Sexual Dependency* (1979–1986; 35mm slide transparencies printed as Cibachrome prints).
+- **Lighting & Exposure:** Bare nocturnal tungsten lamps, direct candid flash against dark rooms, warm hotel/bar interiors, and deep shadow voids; Cibachrome's polyester `D-max` locks dark interiors into rich velvety black while pure azo dyes ignite amber skin, crimson lipstick/fabric, and cool midnight window blues.
+- **Optical Translation Caveat:** Models the intimate, high-contrast nocturnal pole of Cibachrome slide-to-print chemistry—deep glossy blacks, warm tungsten slide timing, and jewel-pure azo reds/ambers—without faking slide-mount borders, grain, or flash falloff vignettes.
+- **Failure Mode:** Bright evenly lit daytime exteriors, sterile neutral studio LEDs, or lifted matte-gray shadows that rob nocturnal Cibachrome prints of their visceral incandescent glow.

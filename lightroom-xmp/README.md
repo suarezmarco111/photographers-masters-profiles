@@ -13,15 +13,16 @@ Ready-to-import Lightroom Enhanced Profiles (`crs:PresetType="Look"`) compiled d
 2. In the top menu bar, click **File → Import Develop Profiles and Presets…**.
 3. Select [`Masters_Lightroom_Profiles.zip`](Masters_Lightroom_Profiles.zip) (or select individual `.xmp` files in this folder) and click **Import**.
 4. Open the **Basic** panel → click the **Profile Browser** (four-squares icon next to *Profile*).
-5. Your profiles appear organized under two groups:
+5. Your profiles appear organized under three groups:
    - **Masters — Origins of Photography** (`1826`–`1867`: Niépce through Cameron)
+   - **Masters — Darkroom, Landscape & Cibachrome** (`1866`–`1995`: Adams, Weston, Watkins, Porter, Baltz, Shore, Burkett, Goldin)
    - **Masters — Anamorphic & CinemaScope** (`1919`–`2023`: Figueroa through van Hoytema)
 
 ### Lightroom (Cloud / Desktop)
 1. Open **Adobe Lightroom**.
 2. In the top menu bar, click **File → Import Profiles & Presets…**.
 3. Select [`Masters_Lightroom_Profiles.zip`](Masters_Lightroom_Profiles.zip) and click **Import**.
-4. Open any photo → **Edit** panel → **Profile** → **Browse** to view both groups.
+4. Open any photo → press **`E`** (**Edit** panel) → **Profile** → **Browse** (4-square icon) to view all three groups *(profiles do not appear in the Presets panel)*.
 
 ---
 

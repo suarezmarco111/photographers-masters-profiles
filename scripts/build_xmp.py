@@ -51,6 +51,7 @@ AMOUNT_MIN = 0.0
 AMOUNT_MAX = 2.0
 
 GROUP_ORIGINS = "Masters — Origins of Photography"
+GROUP_DARKROOM = "Masters — Darkroom, Landscape & Cibachrome"
 GROUP_CINEMA = "Masters — Anamorphic & CinemaScope"
 
 # Curatorial ordering & group metadata keyed by DPProfileSpec.slug
@@ -88,6 +89,15 @@ CURATORIAL_META: dict[str, tuple[str, str]] = {
     "lubezki-the-revenant-2015": (GROUP_CINEMA, "20 Lubezki The Revenant 2015"),
     "deakins-blade-runner-2049-2017": (GROUP_CINEMA, "21 Deakins Blade Runner 2049 2017"),
     "van-hoytema-oppenheimer-2023": (GROUP_CINEMA, "22 van Hoytema Oppenheimer 2023"),
+    # Part III — Fine-Art Darkroom, Landscape & Cibachrome (1866–1995)
+    "adams-moonrise-hernandez-1941": (GROUP_DARKROOM, "01 Adams Moonrise Hernandez 1941"),
+    "weston-pepper-no-30-1930": (GROUP_DARKROOM, "02 Weston Pepper No 30 1930"),
+    "watkins-yosemite-valley-1866": (GROUP_DARKROOM, "03 Watkins Yosemite Valley 1866"),
+    "porter-glen-canyon-1962": (GROUP_DARKROOM, "04 Porter Glen Canyon 1962"),
+    "baltz-new-industrial-parks-1974": (GROUP_DARKROOM, "05 Baltz New Industrial Parks 1974"),
+    "shore-uncommon-places-1974": (GROUP_DARKROOM, "06 Shore Uncommon Places 1974"),
+    "burkett-intimations-of-paradise-1995": (GROUP_DARKROOM, "07 Burkett Intimations of Paradise 1995"),
+    "goldin-ballad-of-sexual-dependency-1985": (GROUP_DARKROOM, "08 Goldin Ballad of Sexual Dependency 1985"),
 }
 
 XMP_TEMPLATE = """<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
