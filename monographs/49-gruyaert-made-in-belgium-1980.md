@@ -7,3 +7,9 @@
 - **Lighting & Exposure:** Low directional raking sun, twilight streetlamps, wet asphalt reflections, and deep dark architectural shadows framing isolated pools of crimson, ochre, or cobalt; a disciplined deep shadow floor lets vibrant primary street accents punch cleanly without washing out the frame.
 - **Optical Translation Caveat:** Interprets the dense shadow contrast, clean red/amber/cobalt dye authority, and restrained midtone neutrality associated with Kodachrome-era slides—avoid flat noon illumination where shadow geometry disappears.
 - **Failure Mode:** Evenly lit flat shade with no shadow structure, washed-out lifted blacks, or pastel desaturation that removes Kodachrome's European chromatic tension.
+
+## Sources
+
+- Magnum Photos, *Made in Belgium — Harry Gruyaert*: https://www.magnumphotos.com/arts-culture/art/made-in-belgium/
+- Magnum Photos, *Harry Gruyaert — Photographer Profile*: https://www.magnumphotos.com/photographer/harry-gruyaert/
+- Thames & Hudson, *Harry Gruyaert*: https://www.thamesandhudson.com/products/harry-gruyaert

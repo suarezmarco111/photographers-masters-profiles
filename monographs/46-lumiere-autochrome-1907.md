@@ -7,3 +7,10 @@
 - **Lighting & Exposure:** Sunlit gardens, portraits in open daylight shade, floral/botanical color, and warm stone architecture; the profile softens bright primaries into muted dusty rose-reds, sage greens, softened slate-blues, and warm antique ivory highlights.
 - **Optical Translation Caveat:** Real Autochrome plates display visible dyed starch-grain pointillism under magnification; honoring this catalog's zero-fake-overlay rule, this profile offers a tonal and color interpretation in the spirit of Autochrome's muted palette and compressed glass-plate latitude—not a physical reproduction of dyed starch-filter transmittance, and with no synthetic grain or vignette.
 - **Failure Mode:** High-saturation modern neon signage, harsh digital contrast/clarity boosts, or cool sterile clinical white balance.
+
+## Sources
+
+- National Science and Media Museum, *History of the autochrome*: https://blog.scienceandmediamuseum.org.uk/autochromes-the-dawn-of-colour-photography/
+- Art Institute of Chicago, *The Alfred Stieglitz Collection — Autochrome*: https://archive.artic.edu/stieglitz/autochrome/
+- University of Zurich, *Timeline of Historical Colors in Photography and Film*, *Autochrome*: https://filmcolors.org/timeline-entry/1336/
+- Victoria and Albert Museum, *Lumiere Autochrome Starch Grain Magnified*: https://collections.vam.ac.uk/item/O1679430
