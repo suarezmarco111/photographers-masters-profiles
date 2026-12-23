@@ -15,6 +15,13 @@ No mobile shortcuts, no "pixie dust" presets, no baked vignettes or synthetic gr
 
 See [`INDEX.md`](INDEX.md) for the full 49-artist / 50-profile catalog and links to all monographs, and [`samples/README.md`](samples/README.md) for before/after comparisons across all four Parts.
 
+## How to Read the Monographs
+
+- The profiles are tonal and color **interpretations**, not physical reproductions of the original photographic processes, lenses, or film stocks.
+- Each monograph lists its checked sources in a `## Sources` section at the bottom, prioritizing museum/archive records, manufacturer publications, and primary accounts (with secondary references labeled explicitly).
+- Any detail noted as *"not independently verified"* is exactly that—retained transparently rather than presented as established fact.
+- Corrections, primary citations, and archival references are welcome via [GitHub Issues](https://github.com/suarezmarco111/photographers-masters-profiles/issues).
+
 ## Before / After Preview
 
 | Ungraded Reference | `Atkins — Cyanotype (1843)` | `Adams — Moonrise (1941)` | `Burkett — Cibachrome (1995)` |
