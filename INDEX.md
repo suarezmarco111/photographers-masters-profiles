@@ -1,14 +1,14 @@
 # Masters — Anamorphic & CinemaScope Profiles
 
-Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1867)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, and **Masters of Cinematography (1919–2023)** — **42 artists, 43 verified Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs**. No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, and **Masters of Cinematography (1919–2023)** — **49 artists, 50 verified Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs**. No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
 
 ## Naming Standard
 - `[Surname] — [Work / Year]`
 - Optical/format tags (e.g., `Sirui 1.33x`, `Scope 2.39`, `Whole-Plate Daguerreotype`) live in monographs and sidecar metadata.
 
-## Part I — Origins of Photography (1826–1867)
+## Part I — Origins of Photography (1826–1907)
 
-Pre-orthochromatic (UV/blue-sensitive) historical processes modeled strictly by spectral sensitivity, characteristic curve, and physical substrate/chemistry tonality—zero fake scratches, grain, blur, or vignettes.
+Historical pre-orthochromatic, cyanotype, pinhole reciprocity, platinum/palladium, and additive Autochrome processes modeled strictly by spectral sensitivity, characteristic curve, and physical substrate/chemistry tonality—zero fake scratches, grain, blur, or vignettes.
 
 | # | Profile Name | Attribution & Process | Mode | Monograph | 65pt `.cube` LUT |
 | --- | --- | --- | --- | --- | --- |
@@ -16,10 +16,14 @@ Pre-orthochromatic (UV/blue-sensitive) historical processes modeled strictly by 
 | **24** | `Daguerre — Boulevard du Temple (1838)` | Louis Daguerre *(un-gilded daguerreotype)* | Toned Mono | [`monographs/24-daguerre-boulevard-du-temple-1838.md`](monographs/24-daguerre-boulevard-du-temple-1838.md) | `luts/Daguerre_BoulevardDuTemple_1838_65pt.cube` |
 | **25** | `Cornelius — Self-Portrait (1839)` | Robert Cornelius *(early American daguerreotype)* | Toned Mono | [`monographs/25-cornelius-self-portrait-1839.md`](monographs/25-cornelius-self-portrait-1839.md) | `luts/Cornelius_SelfPortrait_1839_65pt.cube` |
 | **26** | `Bayard — Self-Portrait as a Drowned Man (1840)` | Hippolyte Bayard *(direct-positive salted paper)* | Toned Mono | [`monographs/26-bayard-self-portrait-as-a-drowned-man-1840.md`](monographs/26-bayard-self-portrait-as-a-drowned-man-1840.md) | `luts/Bayard_DrownedMan_1840_65pt.cube` |
+| **43** | `Atkins — British Algae Cyanotype (1843)` | Anna Atkins *(cyanotype / Prussian blue ferricyanide)* | Toned Mono | [`monographs/43-atkins-british-algae-cyanotype-1843.md`](monographs/43-atkins-british-algae-cyanotype-1843.md) | `luts/Atkins_BritishAlgaeCyanotype_1843_65pt.cube` |
 | **27** | `Talbot — The Open Door (1844)` | William Henry Fox Talbot *(calotype / salted paper)* | Toned Mono | [`monographs/27-talbot-the-open-door-1844.md`](monographs/27-talbot-the-open-door-1844.md) | `luts/Talbot_TheOpenDoor_1844_65pt.cube` |
 | **28** | `Beckmann — Leipzig Studio Portraits (1848)` | Bertha Wehnert-Beckmann *(gold-toned daguerreotype)* | Toned Mono | [`monographs/28-beckmann-leipzig-studio-portraits-1848.md`](monographs/28-beckmann-leipzig-studio-portraits-1848.md) | `luts/Beckmann_LeipzigStudio_1848_65pt.cube` |
 | **29** | `Southworth & Hawes — Boston Skylight Portraits (1850)` | Albert Sands Southworth & Josiah Johnson Hawes *(whole-plate daguerreotype)* | Toned Mono | [`monographs/29-southworth-hawes-boston-skylight-portraits-1850.md`](monographs/29-southworth-hawes-boston-skylight-portraits-1850.md) | `luts/SouthworthHawes_BostonSkylight_1850_65pt.cube` |
 | **30** | `Cameron — Sir John Herschel (1867)` | Julia Margaret Cameron *(wet-plate collodion albumen)* | Toned Mono | [`monographs/30-cameron-sir-john-herschel-1867.md`](monographs/30-cameron-sir-john-herschel-1867.md) | `luts/Cameron_SirJohnHerschel_1867_65pt.cube` |
+| **44** | `Davison — The Onion Field (1890)` | George Davison *(lensless pinhole / Schwarzschild reciprocity)* | Toned Mono | [`monographs/44-davison-the-onion-field-1890.md`](monographs/44-davison-the-onion-field-1890.md) | `luts/Davison_TheOnionField_1890_65pt.cube` |
+| **45** | `Stieglitz — Winter, Fifth Avenue (1893)` | Alfred Stieglitz *(platinum / palladium platinotype)* | Toned Mono | [`monographs/45-stieglitz-winter-fifth-avenue-1893.md`](monographs/45-stieglitz-winter-fifth-avenue-1893.md) | `luts/Stieglitz_WinterFifthAvenue_1893_65pt.cube` |
+| **46** | `Lumière — Autochrome (1907)` | Auguste & Louis Lumière *(additive dyed potato-starch color)* | Color (Autochrome) | [`monographs/46-lumiere-autochrome-1907.md`](monographs/46-lumiere-autochrome-1907.md) | `luts/Lumiere_Autochrome_1907_65pt.cube` |
 
 ## Part II — Darkroom, Landscape & Cibachrome (1866–1995)
 
@@ -36,7 +40,17 @@ Classic darkroom silver gelatin & selenium toning, American West conservation la
 | **37** | `Burkett — Intimations of Paradise (1995)` | Christopher Burkett *(8×10 hand-masked Cibachrome / Ilfochrome)* | Color (Cibachrome) | [`monographs/37-burkett-intimations-of-paradise-1995.md`](monographs/37-burkett-intimations-of-paradise-1995.md) | `luts/Burkett_IntimationsOfParadise_1995_65pt.cube` |
 | **38** | `Goldin — Ballad of Sexual Dependency (1985)` | Nan Goldin *(nocturnal tungsten/flash Cibachrome)* | Color (Cibachrome) | [`monographs/38-goldin-ballad-of-sexual-dependency-1985.md`](monographs/38-goldin-ballad-of-sexual-dependency-1985.md) | `luts/Goldin_BalladOfSexualDependency_1985_65pt.cube` |
 
-## Part III — Masters of Cinematography (1919–2023)
+## Part III — Street & Reportage (1932–1980)
+
+European 35mm Leica reportage, Japanese *Provoke* (*Are-Bure-Boke*) pushed high-contrast monochrome, and European Magnum Kodachrome street color.
+
+| # | Profile Name | Attribution & Process | Mode | Monograph | 65pt `.cube` LUT |
+| --- | --- | --- | --- | --- | --- |
+| **47** | `Cartier-Bresson — Gare Saint-Lazare (1932)` | Henri Cartier-Bresson *(35mm Leica European reportage)* | Mono | [`monographs/47-cartier-bresson-gare-saint-lazare-1932.md`](monographs/47-cartier-bresson-gare-saint-lazare-1932.md) | `luts/CartierBresson_GareSaintLazare_1932_65pt.cube` |
+| **48** | `Moriyama — Stray Dog, Misawa (1971)` | Daido Moriyama *(Japanese Provoke pushed high-contrast)* | Mono | [`monographs/48-moriyama-stray-dog-misawa-1971.md`](monographs/48-moriyama-stray-dog-misawa-1971.md) | `luts/Moriyama_StrayDogMisawa_1971_65pt.cube` |
+| **49** | `Gruyaert — Made in Belgium (1980)` | Harry Gruyaert *(European Magnum Kodachrome 64)* | Color | [`monographs/49-gruyaert-made-in-belgium-1980.md`](monographs/49-gruyaert-made-in-belgium-1980.md) | `luts/Gruyaert_MadeInBelgium_1980_65pt.cube` |
+
+## Part IV — Masters of Cinematography (1919–2023)
 
 | # | Profile Name | DP Credit | Mode | Monograph | 65pt `.cube` LUT |
 | --- | --- | --- | --- | --- | --- |

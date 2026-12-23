@@ -52,19 +52,24 @@ AMOUNT_MAX = 2.0
 
 GROUP_ORIGINS = "Masters — Origins of Photography"
 GROUP_DARKROOM = "Masters — Darkroom, Landscape & Cibachrome"
+GROUP_STREET = "Masters — Street & Reportage"
 GROUP_CINEMA = "Masters — Anamorphic & CinemaScope"
 
 # Curatorial ordering & group metadata keyed by DPProfileSpec.slug
 CURATORIAL_META: dict[str, tuple[str, str]] = {
-    # Part I — Origins of Photography (1826–1867)
+    # Part I — Origins of Photography (1826–1907)
     "niepce-view-from-le-gras-1826": (GROUP_ORIGINS, "01 1826 Niepce"),
     "daguerre-boulevard-du-temple-1838": (GROUP_ORIGINS, "02 1838 Daguerre"),
     "cornelius-self-portrait-1839": (GROUP_ORIGINS, "03 1839 Cornelius"),
     "bayard-drowned-man-1840": (GROUP_ORIGINS, "04 1840 Bayard"),
-    "talbot-the-open-door-1844": (GROUP_ORIGINS, "05 1844 Talbot"),
-    "beckmann-leipzig-studio-1848": (GROUP_ORIGINS, "06 1848 Beckmann"),
-    "southworth-hawes-boston-skylight-1850": (GROUP_ORIGINS, "07 1850 Southworth Hawes"),
-    "cameron-sir-john-herschel-1867": (GROUP_ORIGINS, "08 1867 Cameron"),
+    "atkins-british-algae-cyanotype-1843": (GROUP_ORIGINS, "05 1843 Atkins Cyanotype"),
+    "talbot-the-open-door-1844": (GROUP_ORIGINS, "06 1844 Talbot"),
+    "beckmann-leipzig-studio-1848": (GROUP_ORIGINS, "07 1848 Beckmann"),
+    "southworth-hawes-boston-skylight-1850": (GROUP_ORIGINS, "08 1850 Southworth Hawes"),
+    "cameron-sir-john-herschel-1867": (GROUP_ORIGINS, "09 1867 Cameron"),
+    "davison-the-onion-field-1890": (GROUP_ORIGINS, "10 1890 Davison Pinhole"),
+    "stieglitz-winter-fifth-avenue-1893": (GROUP_ORIGINS, "11 1893 Stieglitz Platinum"),
+    "lumiere-autochrome-1907": (GROUP_ORIGINS, "12 1907 Lumiere Autochrome"),
     # Part II — Masters of Cinematography (1919–2023)
     "figueroa-enamorada-1946": (GROUP_CINEMA, "01 Figueroa Enamorada 1946"),
     "figueroa-scope-translation": (GROUP_CINEMA, "01c Figueroa Scope Translation"),
@@ -102,6 +107,10 @@ CURATORIAL_META: dict[str, tuple[str, str]] = {
     "shore-uncommon-places-1974": (GROUP_DARKROOM, "06 Shore Uncommon Places 1974"),
     "burkett-intimations-of-paradise-1995": (GROUP_DARKROOM, "07 Burkett Intimations of Paradise 1995"),
     "goldin-ballad-of-sexual-dependency-1985": (GROUP_DARKROOM, "08 Goldin Ballad of Sexual Dependency 1985"),
+    # Part III — Street & Reportage (1932–1980)
+    "cartier-bresson-gare-saint-lazare-1932": (GROUP_STREET, "01 Cartier-Bresson Gare Saint-Lazare 1932"),
+    "moriyama-stray-dog-misawa-1971": (GROUP_STREET, "02 Moriyama Stray Dog Misawa 1971"),
+    "gruyaert-made-in-belgium-1980": (GROUP_STREET, "03 Gruyaert Made in Belgium 1980"),
 }
 
 XMP_TEMPLATE = """<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
