@@ -7,3 +7,8 @@
 - **Lighting & Exposure:** High-contrast natural dappled sunlight piercing shade, rain-drenched wood, and bright specular foliage highlights; expose to preserve sparkling highlight edges while letting wet forest shadows anchor firmly in deep silver black.
 - **Optical Translation Caveat:** Spherical 35mm panchromatic monochrome tuned for strong green-canopy separation and wide highlight latitude. On Sirui 1.33x / CinemaScope 2.39:1, shooting into backlit canopy light triggers horizontal anamorphic streak flares—use intentionally as directional sun shafts rather than veiling out black density.
 - **Failure Mode:** Flat overcast exteriors with zero specular contrast, or heavy highlight recovery that turns sunlit leaves into muddy gray.
+
+## Sources
+
+- Janus Films, *Rashomon* catalog page: https://www.janusfilms.com/films/1048
+- Academy Museum of Motion Pictures, *Rashomon* screening program: https://www.academymuseum.org/programs/detail/rashomon-017f321a-64b5-9ab0-7b44-bdfeb107b979

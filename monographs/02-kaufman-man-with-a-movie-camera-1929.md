@@ -6,3 +6,8 @@
 - **Lighting & Exposure:** Available-light contrast, gritty silver midtones, zero studio polish.
 - **Optical Translation Caveat:** Early cinema orthochromatic/panchromatic sensibilities translated to modern desktop monochrome/LUT pipelines.
 - **Failure Mode:** Over-smoothed skin or synthetic "HDR" recovery that erases texture.
+
+## Sources
+
+- San Francisco Silent Film Festival, *Man With A Movie Camera* program essay: https://silentfilm.org/man-with-a-movie-camera/
+- Wikipedia, *Man with a Movie Camera* (secondary): https://en.wikipedia.org/wiki/Man_with_a_Movie_Camera

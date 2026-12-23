@@ -7,3 +7,8 @@
 - **Lighting & Exposure:** Tactile natural desert daylight, incandescent lecture-hall tungsten, and practical window keys with real photochemical contrast; expose for dense, sculpted skin tones (warm copper/ochre daylight, deep shadow falloff) without synthetic digital highlight flattening.
 - **Optical Translation Caveat:** Large-format 65mm/IMAX lenses yield shallow focus planes with remarkably smooth focus falloff and natural edge-to-edge density. On Sirui 1.33x / CinemaScope 2.39:1, embrace intimate close-ups alongside stark desert horizon frames and avoid digital noise-reduction/sharpening that strips photochemical grain tactility.
 - **Failure Mode:** Clinical flat-lit corporate interiors, overly cool/clinical skin tones, or lifted gray shadows that erode 65mm print density.
+
+## Sources
+
+- Eastman Kodak, *Cinematographer Hoyte van Hoytema NSC FSF ASC gets up-close & personal on Oppenheimer*: https://www.kodak.com/en/motion/blog-post/oppenheimer/
+- Wikipedia, *Oppenheimer (film)* (secondary): https://en.wikipedia.org/wiki/Oppenheimer_(film)
