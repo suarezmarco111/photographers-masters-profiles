@@ -30,3 +30,6 @@ jobs:
 
       - name: Build and round-trip verify fresh Lightroom .xmp profiles
         run: python scripts/build_xmp.py --build --verify --out-dir /tmp/xmp-ci
+
+      - name: Verify 33-point web viewer LUT PNG strips against 65-point LUTs
+        run: python scripts/build_web_luts.py --verify
