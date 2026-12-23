@@ -3,7 +3,7 @@
 Eight representative profiles (two from each of the four catalog Parts) applied directly to a single ungraded reference image using exact trilinear interpolation of each profile's 65-point `.cube` LUT—no Lightroom sliders, no cropping, no added grain, and no vignettes.
 
 ## Source Image Provenance & License
-- **`00_original.jpg`** is an original synthetic daylight reference photograph generated specifically for this repository to benchmark sky filtration, warm stone, foliage, red accents, wet speculars, and deep doorway shadows in a single frame.
+- **`00_original.jpg`** is an **AI-generated** daylight reference image created specifically for this repository to benchmark sky filtration, warm stone, foliage, red accents, wet speculars, and deep doorway shadows in a single frame.
 - `00_original.jpg` and the rendered sample previews in this folder are dedicated to the public domain under **CC0 1.0** for testing and inspection. *(The `.xmp` profiles, `.cube` LUTs, monographs, and generator scripts remain governed by the repository [`LICENSE`](../LICENSE).)*
 
 ## Ungraded Reference (`00_original.jpg`)

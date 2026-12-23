@@ -21,7 +21,7 @@ See [`INDEX.md`](INDEX.md) for the full 49-artist / 50-profile catalog and links
 | :---: | :---: | :---: | :---: |
 | ![Original](samples/00_original.jpg) | ![Atkins](samples/01_atkins_cyanotype_1843.jpg) | ![Adams](samples/03_adams_moonrise_1941.jpg) | ![Burkett](samples/04_burkett_cibachrome_1995.jpg) |
 
-See all 8 comparisons (two per Part) and provenance notes in [`samples/README.md`](samples/README.md).
+See all 8 comparisons (two per Part) and provenance notes in [`samples/README.md`](samples/README.md). *(Note: `00_original.jpg` is an **AI-generated** reference image dedicated under CC0 1.0, processed directly through each profile's 65-point `.cube` LUT.)*
 
 ## Quick Import into Adobe Lightroom
 
