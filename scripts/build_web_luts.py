@@ -16,8 +16,11 @@ from dataclasses import replace
 import json
 from pathlib import Path
 import re
+import shutil
 import struct
+import subprocess
 import sys
+import tempfile
 import zlib
 
 import numpy as np
@@ -27,6 +30,7 @@ SCRIPTS_DIR = REPO_ROOT / "scripts"
 DOCS_DIR = REPO_ROOT / "docs"
 WEB_LUTS_DIR = DOCS_DIR / "luts"
 PROFILES_JSON = DOCS_DIR / "profiles.json"
+SAMPLE_JPG = DOCS_DIR / "sample.jpg"
 INDEX_MD = REPO_ROOT / "INDEX.md"
 FILTER_CHART_PNG = REPO_ROOT / "samples" / "filter_test_chart.png"
 WEB_LUT_SIZE = 33
@@ -214,6 +218,79 @@ def apply_lut_trilinear(img_f64: np.ndarray, lut: np.ndarray) -> np.ndarray:
     return c0 * (1.0 - fb) + c1 * fb
 
 
+def load_sample_320x180(path: Path = SAMPLE_JPG) -> np.ndarray:
+    """Decode docs/sample.jpg and downsample to (180, 320, 3) float64 in [0, 1]."""
+    img_u8: np.ndarray | None = None
+
+    try:
+        from PIL import Image  # type: ignore
+
+        with Image.open(path) as im:
+            img_u8 = np.asarray(im.convert("RGB"), dtype=np.uint8)
+    except ImportError:
+        img_u8 = None
+
+    if img_u8 is None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp_png = Path(td) / "sample.png"
+            if shutil.which("sips"):
+                subprocess.run(
+                    ["sips", "-s", "format", "png", str(path), "--out", str(tmp_png)],
+                    check=True,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
+            elif shutil.which("ffmpeg"):
+                subprocess.run(
+                    ["ffmpeg", "-y", "-i", str(path), str(tmp_png)],
+                    check=True,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
+            elif shutil.which("convert"):
+                subprocess.run(["convert", str(path), str(tmp_png)], check=True)
+            else:
+                raise RuntimeError("No JPEG decoder found (install Pillow or ensure sips/ffmpeg/convert is available)")
+            img_u8 = read_png_rgb(tmp_png)
+
+    h, w, _ = img_u8.shape
+    if h == 540 and w == 960:
+        # Exact 3x3 box average to 320x180
+        return img_u8.astype(np.float64).reshape(180, 3, 320, 3, 3).mean(axis=(1, 3)) / 255.0
+
+    # General bilinear fallback for other sample resolutions
+    ys = np.linspace(0, h - 1, 180)
+    xs = np.linspace(0, w - 1, 320)
+    y0 = np.floor(ys).astype(np.int32)
+    x0 = np.floor(xs).astype(np.int32)
+    y1 = np.minimum(y0 + 1, h - 1)
+    x1 = np.minimum(x0 + 1, w - 1)
+    fy = (ys - y0)[:, None, None]
+    fx = (xs - x0)[None, :, None]
+    f = img_u8.astype(np.float64) / 255.0
+    top = f[y0][:, x0] * (1.0 - fx) + f[y0][:, x1] * fx
+    bot = f[y1][:, x0] * (1.0 - fx) + f[y1][:, x1] * fx
+    return top * (1.0 - fy) + bot * fy
+
+
+def classify_strength(strength: float) -> str:
+    """Classify mean absolute RGB change (0-255 scale) into subtle / moderate / strong."""
+    if strength < 6.0:
+        return "subtle"
+    if strength <= 15.0:
+        return "moderate"
+    return "strong"
+
+
+def compute_profile_strength(strip_path: Path, sample_320x180: np.ndarray) -> tuple[float, str]:
+    """Compute mean absolute channel change (0-255 scale) of a 33-pt PNG LUT on 320x180 sample."""
+    lut33 = unpack_lut33_strip(read_png_rgb(strip_path))
+    graded = apply_lut_trilinear(sample_320x180, lut33)
+    raw = float(np.mean(np.abs(graded - sample_320x180)) * 255.0)
+    strength = round(raw, 1)
+    return strength, classify_strength(strength)
+
+
 # ---------------------------------------------------------------------------
 # Catalog & Monograph parser (INDEX.md + monographs/*.md -> docs/profiles.json)
 # ---------------------------------------------------------------------------
@@ -253,6 +330,7 @@ def parse_monograph(path: Path) -> dict[str, object]:
 def build_catalog_json() -> dict[str, object]:
     """Build docs/profiles.json grouped by Part in the exact order of INDEX.md."""
     spec_by_cube = {spec.filename: spec for spec in build_lut.PROFILE_SPECS}
+    sample_320 = load_sample_320x180(SAMPLE_JPG)
     parts: list[dict[str, object]] = []
     current_part: dict[str, object] | None = None
     seen_slugs: set[str] = set()
@@ -300,6 +378,9 @@ def build_catalog_json() -> dict[str, object]:
                     "Shares Monograph 01."
                 )
 
+            strip_rel = f"luts/{spec.slug}.png"
+            strength, strength_label = compute_profile_strength(DOCS_DIR / strip_rel, sample_320)
+
             current_part["profiles"].append(
                 {
                     "id": catalog_id,
@@ -307,7 +388,9 @@ def build_catalog_json() -> dict[str, object]:
                     "name": profile_name,
                     "attribution": attribution,
                     "mode": mode_label,
-                    "lut_png": f"luts/{spec.slug}.png",
+                    "strength": strength,
+                    "strength_label": strength_label,
+                    "lut_png": strip_rel,
                     "cube_file": f"luts/{spec.filename}",
                     "monograph_path": mono_rel,
                     "companion_note": companion_note,
@@ -373,6 +456,14 @@ def verify_all() -> bool:
                 return False
             if not p.get("monograph", {}).get("fields"):
                 print(f"ERROR: Empty monograph fields for {p['slug']}", file=sys.stderr)
+                return False
+            strength = p.get("strength")
+            slabel = p.get("strength_label")
+            if not isinstance(strength, (int, float)) or not np.isfinite(strength) or strength < 0:
+                print(f"ERROR: Invalid strength for {p['slug']}: {strength}", file=sys.stderr)
+                return False
+            if slabel != classify_strength(float(strength)):
+                print(f"ERROR: Mismatched strength_label for {p['slug']}: {strength} -> {slabel}", file=sys.stderr)
                 return False
     if len(catalog_slugs) != len(build_lut.PROFILE_SPECS):
         print(

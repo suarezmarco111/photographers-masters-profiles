@@ -25,6 +25,7 @@
     uniform float u_split;
     uniform float u_lutSize;
     uniform float u_showOrig;
+    uniform float u_exaggerate;
     varying vec2 v_uv;
 
     vec3 applyLut3D(vec3 rgb) {
@@ -53,7 +54,11 @@
       if (u_showOrig > 0.5 || v_uv.x < u_split) {
         gl_FragColor = vec4(src.rgb, 1.0);
       } else {
-        gl_FragColor = vec4(applyLut3D(src.rgb), 1.0);
+        vec3 graded = applyLut3D(src.rgb);
+        vec3 outCol = (u_exaggerate == 1.0)
+          ? graded
+          : clamp(src.rgb + u_exaggerate * (graded - src.rgb), 0.0, 1.0);
+        gl_FragColor = vec4(outCol, 1.0);
       }
     }
   `;
@@ -66,6 +71,8 @@
     searchQuery: "",
     split: 0.5,
     holdOriginal: false,
+    exaggerateOn: false,
+    exaggerateFactor: 1.0,
     imageLabel: "Default Sample (CC0)",
     imageWidth: 0,
     imageHeight: 0,
@@ -101,6 +108,11 @@
     btnSplit50: document.getElementById("btn-split-50"),
     btnSplitAfter: document.getElementById("btn-split-after"),
     btnHoldBefore: document.getElementById("btn-hold-before"),
+    exaggerateToggle: document.getElementById("exaggerate-toggle"),
+    exaggerateControls: document.getElementById("exaggerate-controls"),
+    exaggerateRange: document.getElementById("exaggerate-range"),
+    exaggerateVal: document.getElementById("exaggerate-val"),
+    exaggerateBadge: document.getElementById("exaggerate-badge"),
     renderStatus: document.getElementById("render-status"),
     stageError: document.getElementById("stage-error"),
     monographContent: document.getElementById("monograph-content"),
@@ -186,6 +198,7 @@
       u_split: gl.getUniformLocation(prog, "u_split"),
       u_lutSize: gl.getUniformLocation(prog, "u_lutSize"),
       u_showOrig: gl.getUniformLocation(prog, "u_showOrig"),
+      u_exaggerate: gl.getUniformLocation(prog, "u_exaggerate"),
     };
     state.imageTex = createTexture(gl, gl.LINEAR);
     state.lutTex = createTexture(gl, gl.LINEAR);
@@ -260,7 +273,7 @@
 
   function renderFallback2D() {
     if (!state.currentImage) return;
-    const ctx = el.canvas.getContext("2d");
+    const ctx = el.canvas.getContext("2d", { willReadFrequently: true });
     const w = el.canvas.width;
     const h = el.canvas.height;
     ctx.drawImage(state.currentImage, 0, 0, w, h);
@@ -269,7 +282,7 @@
     const lutCanvas = document.createElement("canvas");
     lutCanvas.width = state.currentLutImage.width;
     lutCanvas.height = state.currentLutImage.height;
-    const lctx = lutCanvas.getContext("2d");
+    const lctx = lutCanvas.getContext("2d", { willReadFrequently: true });
     lctx.drawImage(state.currentLutImage, 0, 0);
     const lutData = lctx.getImageData(0, 0, lutCanvas.width, lutCanvas.height).data;
 
@@ -285,6 +298,7 @@
       return lutData[idx];
     }
 
+    const k = state.exaggerateOn ? state.exaggerateFactor : 1.0;
     for (let i = 0; i < d.length; i += 4) {
       const r = (d[i] / 255) * maxI;
       const g = (d[i + 1] / 255) * maxI;
@@ -299,7 +313,13 @@
         const c11 = sampleLut(r0, g1, b1, c) * (1 - fr) + sampleLut(r1, g1, b1, c) * fr;
         const c0 = c00 * (1 - fg) + c01 * fg;
         const c1 = c10 * (1 - fg) + c11 * fg;
-        d[i + c] = Math.round(c0 * (1 - fb) + c1 * fb);
+        const graded = c0 * (1 - fb) + c1 * fb;
+        if (k === 1.0) {
+          d[i + c] = Math.round(graded);
+        } else {
+          const orig = d[i + c];
+          d[i + c] = Math.max(0, Math.min(255, Math.round(orig + k * (graded - orig))));
+        }
       }
     }
     ctx.putImageData(imgData, splitX, 0);
@@ -312,16 +332,19 @@
       renderFallback2D();
     } else if (state.gl) {
       const gl = state.gl;
+      const k = state.exaggerateOn ? state.exaggerateFactor : 1.0;
       gl.useProgram(state.program);
       gl.uniform1i(state.loc.u_image, 0);
       gl.uniform1i(state.loc.u_lut, 1);
       gl.uniform1f(state.loc.u_split, state.split);
       gl.uniform1f(state.loc.u_lutSize, LUT_SIZE);
       gl.uniform1f(state.loc.u_showOrig, state.holdOriginal ? 1.0 : 0.0);
+      gl.uniform1f(state.loc.u_exaggerate, k);
       gl.drawArrays(gl.TRIANGLES, 0, 6);
     }
 
     updateSplitUI();
+    updateExaggerateUI();
     const engine = state.useFallback2D ? "Canvas 2D" : "WebGL 33³ Trilinear";
     const idTag = state.activeProfile ? `#${state.activeProfile.id}` : "";
     el.renderStatus.textContent = `${engine} · ${state.imageWidth}×${state.imageHeight} · ${idTag}`;
@@ -335,6 +358,18 @@
     el.splitLine.style.opacity = state.holdOriginal ? "0" : "1";
     el.pillBefore.style.opacity = state.holdOriginal || state.split > 0.08 ? "1" : "0";
     el.pillAfter.style.opacity = !state.holdOriginal && state.split < 0.92 ? "1" : "0";
+  }
+
+  function updateExaggerateUI() {
+    const label = `${state.exaggerateFactor.toFixed(1)}x`;
+    el.exaggerateControls.hidden = !state.exaggerateOn;
+    el.exaggerateVal.textContent = label;
+    el.exaggerateBadge.textContent = `Exaggerated ${label}: preview only, not the profile's true output`;
+    if (state.activeProfile) {
+      el.pillAfter.textContent = state.exaggerateOn
+        ? `After · ${state.activeProfile.name} (${label} preview)`
+        : `After · ${state.activeProfile.name}`;
+    }
   }
 
   function setSplit(val) {
@@ -391,16 +426,12 @@
 
   async function selectProfile(profile) {
     state.activeProfile = profile;
-    el.pillAfter.textContent = `After · ${profile.name}`;
+    updateExaggerateUI();
     if (el.mobileActiveLabel) {
       el.mobileActiveLabel.textContent = `#${profile.id} · ${profile.name}`;
     }
     highlightActiveButton(profile.slug);
     renderMonograph(profile);
-    // On narrow screens, collapse the profile picker after selection so the graded image is visible.
-    if (window.matchMedia("(max-width: 900px)").matches && el.sidebarPanel.classList.contains("mobile-open")) {
-      setMobilePanel(null);
-    }
 
     try {
       showError("");
@@ -459,13 +490,28 @@
     }
   }
 
+  function createStrengthTag(profile) {
+    if (!profile.strength_label) return null;
+    const tag = document.createElement("span");
+    tag.className = `strength-tag strength-${profile.strength_label}`;
+    tag.textContent = profile.strength_label;
+    if (typeof profile.strength === "number") {
+      tag.title = `Mean RGB delta on sample: ${profile.strength.toFixed(1)} / 255`;
+    }
+    return tag;
+  }
+
   function renderMonograph(profile) {
     const container = el.monographContent;
     container.textContent = "";
 
     const kicker = document.createElement("div");
     kicker.className = "monograph-kicker";
-    kicker.textContent = `#${profile.id} · ${profile.partShort} · ${profile.mode}`;
+    const kickerText = document.createElement("span");
+    kickerText.textContent = `#${profile.id} · ${profile.partShort} · ${profile.mode}`;
+    kicker.appendChild(kickerText);
+    const sTag = createStrengthTag(profile);
+    if (sTag) kicker.appendChild(sTag);
     container.appendChild(kicker);
 
     const title = document.createElement("h2");
@@ -599,12 +645,19 @@
         nameSpan.className = "profile-item-name";
         nameSpan.textContent = p.name;
 
+        const metaSpan = document.createElement("span");
+        metaSpan.className = "profile-item-meta";
+
         const modeSpan = document.createElement("span");
         modeSpan.className = "profile-item-mode";
         modeSpan.textContent = p.mode;
+        metaSpan.appendChild(modeSpan);
+
+        const sTag = createStrengthTag(p);
+        if (sTag) metaSpan.appendChild(sTag);
 
         mainSpan.appendChild(nameSpan);
-        mainSpan.appendChild(modeSpan);
+        mainSpan.appendChild(metaSpan);
         btn.appendChild(idSpan);
         btn.appendChild(mainSpan);
 
@@ -685,7 +738,8 @@
       try {
         const a = document.createElement("a");
         const slug = state.activeProfile ? state.activeProfile.slug : "graded";
-        a.download = `${slug}.png`;
+        const suffix = state.exaggerateOn ? `-exaggerated-${state.exaggerateFactor.toFixed(1)}x` : "";
+        a.download = `${slug}${suffix}.png`;
         a.href = el.canvas.toDataURL("image/png");
         a.click();
       } finally {
@@ -693,6 +747,19 @@
         state.holdOriginal = prevHold;
         render();
       }
+    });
+
+    el.exaggerateToggle.addEventListener("change", () => {
+      state.exaggerateOn = el.exaggerateToggle.checked;
+      updateExaggerateUI();
+      fitCanvasToStage();
+      render();
+    });
+
+    el.exaggerateRange.addEventListener("input", () => {
+      state.exaggerateFactor = parseFloat(el.exaggerateRange.value);
+      updateExaggerateUI();
+      render();
     });
 
     el.splitRange.addEventListener("input", () => {

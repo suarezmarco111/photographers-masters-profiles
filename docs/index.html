@@ -25,6 +25,7 @@
   <div class="notice-bar" role="note">
     <strong>Interpretations, not reproductions:</strong>
     These profiles are tonal and color interpretations in the spirit of each master's work—not physical reproductions of original film stocks, lenses, or darkroom chemistry.
+    Some profiles are deliberately subtle. Use Exaggerate to preview what they do.
     <strong>Local browser processing only:</strong> Your photos are graded on-device via WebGL and are never uploaded anywhere.
   </div>
 
@@ -74,17 +75,30 @@
       </div>
 
       <div class="stage-toolbar">
-        <div class="toolbar-group toolbar-split">
-          <label for="split-range">Before / After</label>
-          <input id="split-range" type="range" min="0" max="100" value="50" step="0.5" aria-label="Before and after split position">
-          <span class="split-pct" id="split-pct">50%</span>
+        <div class="toolbar-row">
+          <div class="toolbar-group toolbar-split">
+            <label for="split-range">Before / After</label>
+            <input id="split-range" type="range" min="0" max="100" value="50" step="0.5" aria-label="Before and after split position">
+            <span class="split-pct" id="split-pct">50%</span>
+          </div>
+          <div class="toolbar-group toolbar-buttons">
+            <button type="button" class="btn btn-sm" id="btn-split-50">50 / 50</button>
+            <button type="button" class="btn btn-sm" id="btn-split-after">100% After</button>
+            <button type="button" class="btn btn-sm" id="btn-hold-before" title="Hold mouse/touch to view original">Hold: Original</button>
+          </div>
+          <div class="toolbar-meta" id="render-status">Initializing WebGL…</div>
         </div>
-        <div class="toolbar-group toolbar-buttons">
-          <button type="button" class="btn btn-sm" id="btn-split-50">50 / 50</button>
-          <button type="button" class="btn btn-sm" id="btn-split-after">100% After</button>
-          <button type="button" class="btn btn-sm" id="btn-hold-before" title="Hold mouse/touch to view original">Hold: Original</button>
+        <div class="toolbar-row toolbar-exaggerate">
+          <label class="exaggerate-check">
+            <input id="exaggerate-toggle" type="checkbox">
+            <span>Exaggerate effect (preview)</span>
+          </label>
+          <div class="exaggerate-controls" id="exaggerate-controls" hidden>
+            <input id="exaggerate-range" type="range" min="1.0" max="3.0" value="1.0" step="0.1" aria-label="Exaggerate effect multiplier">
+            <span class="exaggerate-val" id="exaggerate-val">1.0x</span>
+            <span class="exaggerate-badge" id="exaggerate-badge">Exaggerated 1.0x: preview only, not the profile's true output</span>
+          </div>
         </div>
-        <div class="toolbar-meta" id="render-status">Initializing WebGL…</div>
       </div>
     </section>
 
