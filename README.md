@@ -58,6 +58,10 @@ python3 -m venv .venv
 .venv/bin/python scripts/build_xmp.py --build --verify --zip
 ```
 
+## Credits
+
+Created by suarezmarco111 (concept, direction, review and all decisions), built as a human and AI collaboration with Claude (Anthropic), which wrote the briefs and audited the work, and Gemini (Google), which implemented it. The sample photo in samples/ is AI-generated (CC0).
+
 ## License
 
 Copyright (c) 2026 Marco Suarez (`@suarezmarco111`). **All Rights Reserved.**

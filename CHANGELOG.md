@@ -2,6 +2,9 @@
 
 All notable changes to **Photographers & Masters Profiles** are documented here.
 
+## Unreleased
+- Added credits; viewer polish.
+
 ## v1.4.0 — Accuracy, Consistency, Samples & CI Cleanup
 - **Historical & factual fixes (monographs 43–49):** Corrected Lumière Autochrome timeline relative to three-strip Technicolor (1932) and Kodachrome (1935); removed anachronistic Zone System wording and clarified photogravure provenance in Stieglitz (`45`); clarified Schwarzschild reciprocity failure vs. tonal approximation in Davison (`44`); separated *Hunter* (1972) and *Inu no kioku* in Moriyama (`48`); removed anachronistic 1933 Summar reference in Cartier-Bresson (`47`); softened film-stock and date claims in Gruyaert (`49`); softened interpretive phrasing in Atkins (`43`).
 - **Privacy metadata (`crs:ContactInfo`):** Replaced personal email in `crs:ContactInfo` with the repository URL (`https://github.com/suarezmarco111/photographers-masters-profiles`) across `scripts/build_xmp.py` and all 50 `.xmp` files (`LICENSE` left unchanged).
