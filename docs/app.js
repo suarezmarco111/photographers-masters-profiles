@@ -220,9 +220,21 @@
     if (state.gl) {
       const maxTex = state.gl.getParameter(state.gl.MAX_TEXTURE_SIZE) || 4096;
       const maxRb = state.gl.getParameter(state.gl.MAX_RENDERBUFFER_SIZE) || maxTex;
-      return Math.min(maxTex, maxRb, 8192);
+      const maxVp = state.gl.getParameter(state.gl.MAX_VIEWPORT_DIMS);
+      const vpLimit = maxVp ? Math.min(maxVp[0] || maxTex, maxVp[1] || maxTex) : maxTex;
+      return Math.min(maxTex, maxRb, vpLimit, 8192);
     }
     return 8192;
+  }
+
+  function syncStateFromControls() {
+    const parsedDesqueeze = parseFloat(el.desqueezeSelect.value);
+    state.desqueezeFactor = Number.isFinite(parsedDesqueeze) && parsedDesqueeze > 0 ? parsedDesqueeze : 1.0;
+    state.exaggerateOn = Boolean(el.exaggerateToggle.checked);
+    const parsedExag = parseFloat(el.exaggerateRange.value);
+    state.exaggerateFactor = Number.isFinite(parsedExag) && parsedExag >= 1.0 ? parsedExag : 1.0;
+    updateExaggerateUI();
+    updateDesqueezeUI();
   }
 
   function computeTargetSize(origW, origH, factor) {
@@ -815,10 +827,25 @@
     });
 
     el.desqueezeSelect.addEventListener("change", () => {
-      state.desqueezeFactor = parseFloat(el.desqueezeSelect.value) || 1.0;
-      updateDesqueezeUI();
+      syncStateFromControls();
       applyCanvasGeometry();
       render();
+    });
+
+    window.addEventListener("pageshow", (e) => {
+      const prevDsq = state.desqueezeFactor;
+      const prevExagOn = state.exaggerateOn;
+      const prevExagVal = state.exaggerateFactor;
+      syncStateFromControls();
+      if (
+        e.persisted ||
+        state.desqueezeFactor !== prevDsq ||
+        state.exaggerateOn !== prevExagOn ||
+        state.exaggerateFactor !== prevExagVal
+      ) {
+        applyCanvasGeometry();
+        render();
+      }
     });
 
     el.exaggerateToggle.addEventListener("change", () => {
@@ -940,6 +967,7 @@
     try {
       initWebGL();
       bindInteractions();
+      syncStateFromControls();
 
       const resp = await fetch("profiles.json");
       if (!resp.ok) throw new Error(`Failed to load profiles.json (HTTP ${resp.status})`);
