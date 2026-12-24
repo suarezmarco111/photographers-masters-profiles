@@ -90,11 +90,11 @@
         </div>
         <div class="toolbar-row toolbar-exaggerate">
           <label class="exaggerate-check">
-            <input id="exaggerate-toggle" type="checkbox">
+            <input id="exaggerate-toggle" type="checkbox" autocomplete="off">
             <span>Exaggerate effect (preview)</span>
           </label>
           <div class="exaggerate-controls" id="exaggerate-controls" hidden>
-            <input id="exaggerate-range" type="range" min="1.0" max="3.0" value="1.0" step="0.1" aria-label="Exaggerate effect multiplier">
+            <input id="exaggerate-range" type="range" min="1.0" max="3.0" value="1.0" step="0.1" autocomplete="off" aria-label="Exaggerate effect multiplier">
             <span class="exaggerate-val" id="exaggerate-val">1.0x</span>
             <span class="exaggerate-badge" id="exaggerate-badge">Exaggerated 1.0x: preview only, not the profile's true output</span>
           </div>
@@ -102,7 +102,7 @@
         <div class="toolbar-row toolbar-desqueeze">
           <div class="desqueeze-controls">
             <label for="desqueeze-select">Desqueeze</label>
-            <select id="desqueeze-select" aria-label="Anamorphic horizontal desqueeze factor">
+            <select id="desqueeze-select" autocomplete="off" aria-label="Anamorphic horizontal desqueeze factor">
               <option value="1" selected>1.0x</option>
               <option value="1.33">1.33x</option>
               <option value="1.5">1.5x</option>
