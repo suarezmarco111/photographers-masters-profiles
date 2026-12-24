@@ -73,9 +73,13 @@
     holdOriginal: false,
     exaggerateOn: false,
     exaggerateFactor: 1.0,
+    desqueezeFactor: 1.0,
     imageLabel: "Default Sample (CC0)",
+    origWidth: 0,
+    origHeight: 0,
     imageWidth: 0,
     imageHeight: 0,
+    sizeCapped: false,
     lutCache: new Map(),
     gl: null,
     program: null,
@@ -113,6 +117,8 @@
     exaggerateRange: document.getElementById("exaggerate-range"),
     exaggerateVal: document.getElementById("exaggerate-val"),
     exaggerateBadge: document.getElementById("exaggerate-badge"),
+    desqueezeSelect: document.getElementById("desqueeze-select"),
+    desqueezeBadge: document.getElementById("desqueeze-badge"),
     renderStatus: document.getElementById("render-status"),
     stageError: document.getElementById("stage-error"),
     monographContent: document.getElementById("monograph-content"),
@@ -205,6 +211,59 @@
     return true;
   }
 
+  function formatDesqueezeLabel(factor) {
+    if (factor === 1.33) return "1.33x";
+    return `${factor.toFixed(1)}x`;
+  }
+
+  function getMaxCanvasDim() {
+    if (state.gl) {
+      const maxTex = state.gl.getParameter(state.gl.MAX_TEXTURE_SIZE) || 4096;
+      const maxRb = state.gl.getParameter(state.gl.MAX_RENDERBUFFER_SIZE) || maxTex;
+      return Math.min(maxTex, maxRb, 8192);
+    }
+    return 8192;
+  }
+
+  function computeTargetSize(origW, origH, factor) {
+    const rawW = Math.max(1, Math.round(origW * factor));
+    const rawH = Math.max(1, origH);
+    const maxDim = getMaxCanvasDim();
+    if (rawW <= maxDim && rawH <= maxDim) {
+      return { width: rawW, height: rawH, rawW, rawH, capped: false };
+    }
+    const scale = Math.min(maxDim / rawW, maxDim / rawH);
+    return {
+      width: Math.max(1, Math.round(rawW * scale)),
+      height: Math.max(1, Math.round(rawH * scale)),
+      rawW,
+      rawH,
+      capped: true,
+    };
+  }
+
+  function applyCanvasGeometry() {
+    if (!state.origWidth || !state.origHeight) return;
+    const sz = computeTargetSize(state.origWidth, state.origHeight, state.desqueezeFactor);
+    state.imageWidth = sz.width;
+    state.imageHeight = sz.height;
+    state.sizeCapped = sz.capped;
+
+    el.canvas.width = sz.width;
+    el.canvas.height = sz.height;
+    if (state.gl) {
+      state.gl.viewport(0, 0, sz.width, sz.height);
+    }
+    if (sz.capped) {
+      showError(
+        `Desqueezed size (${sz.rawW}×${sz.rawH}) exceeded browser canvas limit; capped to ${sz.width}×${sz.height} while preserving aspect ratio.`
+      );
+    } else {
+      showError("");
+    }
+    fitCanvasToStage();
+  }
+
   function uploadImageToGL(img) {
     state.currentImage = img;
     let w = img.naturalWidth || img.width;
@@ -224,22 +283,16 @@
         img = off;
         state.currentImage = off;
       }
-      el.canvas.width = w;
-      el.canvas.height = h;
       const gl = state.gl;
-      gl.viewport(0, 0, w, h);
       gl.activeTexture(gl.TEXTURE0);
       gl.bindTexture(gl.TEXTURE_2D, state.imageTex);
       gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
-    } else {
-      el.canvas.width = w;
-      el.canvas.height = h;
     }
 
-    state.imageWidth = w;
-    state.imageHeight = h;
-    fitCanvasToStage();
+    state.origWidth = w;
+    state.origHeight = h;
+    applyCanvasGeometry();
     render();
   }
 
@@ -345,9 +398,11 @@
 
     updateSplitUI();
     updateExaggerateUI();
+    updateDesqueezeUI();
     const engine = state.useFallback2D ? "Canvas 2D" : "WebGL 33³ Trilinear";
     const idTag = state.activeProfile ? `#${state.activeProfile.id}` : "";
-    el.renderStatus.textContent = `${engine} · ${state.imageWidth}×${state.imageHeight} · ${idTag}`;
+    const dsqTag = state.desqueezeFactor !== 1.0 ? ` (${formatDesqueezeLabel(state.desqueezeFactor)})` : "";
+    el.renderStatus.textContent = `${engine} · ${state.imageWidth}×${state.imageHeight}${dsqTag} · ${idTag}`;
   }
 
   function updateSplitUI() {
@@ -369,6 +424,14 @@
       el.pillAfter.textContent = state.exaggerateOn
         ? `After · ${state.activeProfile.name} (${label} preview)`
         : `After · ${state.activeProfile.name}`;
+    }
+  }
+
+  function updateDesqueezeUI() {
+    const active = state.desqueezeFactor !== 1.0;
+    el.desqueezeBadge.hidden = !active;
+    if (active) {
+      el.desqueezeBadge.textContent = `Desqueezed ${formatDesqueezeLabel(state.desqueezeFactor)} (preview geometry)`;
     }
   }
 
@@ -729,7 +792,7 @@
 
     el.btnDownload.addEventListener("click", () => {
       if (!state.currentImage || !state.currentLutImage) return;
-      // Render 100% graded frame momentarily to export clean PNG locally
+      // Render 100% graded frame momentarily at current desqueezed size to export clean PNG locally
       const prevSplit = state.split;
       const prevHold = state.holdOriginal;
       state.split = 0;
@@ -738,8 +801,10 @@
       try {
         const a = document.createElement("a");
         const slug = state.activeProfile ? state.activeProfile.slug : "graded";
-        const suffix = state.exaggerateOn ? `-exaggerated-${state.exaggerateFactor.toFixed(1)}x` : "";
-        a.download = `${slug}${suffix}.png`;
+        const dsqSuffix =
+          state.desqueezeFactor !== 1.0 ? `-desqueezed-${formatDesqueezeLabel(state.desqueezeFactor)}` : "";
+        const exagSuffix = state.exaggerateOn ? `-exaggerated-${state.exaggerateFactor.toFixed(1)}x` : "";
+        a.download = `${slug}${dsqSuffix}${exagSuffix}.png`;
         a.href = el.canvas.toDataURL("image/png");
         a.click();
       } finally {
@@ -747,6 +812,13 @@
         state.holdOriginal = prevHold;
         render();
       }
+    });
+
+    el.desqueezeSelect.addEventListener("change", () => {
+      state.desqueezeFactor = parseFloat(el.desqueezeSelect.value) || 1.0;
+      updateDesqueezeUI();
+      applyCanvasGeometry();
+      render();
     });
 
     el.exaggerateToggle.addEventListener("change", () => {

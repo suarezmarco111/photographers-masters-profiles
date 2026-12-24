@@ -13,7 +13,7 @@ Desktop-first, camera-literate catalog of **49 foundational photographers and ci
 
 No mobile shortcuts, no "pixie dust" presets, no baked vignettes or synthetic grain/scratches. Every profile is paired with a monograph stating the **rule broken**, **lighting requirement**, **optical translation caveat**, and **failure mode**.
 
-See [`INDEX.md`](INDEX.md) for the full 49-artist / 50-profile catalog and links to all monographs, [`samples/README.md`](samples/README.md) for before/after comparisons across all four Parts, and the **[Interactive Browser Viewer](https://suarezmarco111.github.io/photographers-masters-profiles/)** (`docs/`) to test all 50 profiles locally on your own photos beside each master's monograph (100% client-side WebGL; photos never leave your computer).
+See [`INDEX.md`](INDEX.md) for the full 49-artist / 50-profile catalog and links to all monographs, [`samples/README.md`](samples/README.md) for before/after comparisons across all four Parts, and the **[Interactive Browser Viewer](https://suarezmarco111.github.io/photographers-masters-profiles/)** (`docs/`) to test all 50 profiles locally on your own photos beside each master's monograph (100% client-side WebGL; photos never leave your computer). The browser viewer includes an anamorphic **Desqueeze** preview/export selector (`1.0x`–`2.0x`) for horizontally squeezed footage and an **Exaggerate** preview slider for subtle profiles.
 
 ## How to Read the Monographs
 
