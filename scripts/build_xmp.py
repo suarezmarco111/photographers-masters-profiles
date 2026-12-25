@@ -107,6 +107,7 @@ CURATORIAL_META: dict[str, tuple[str, str]] = {
     "shore-uncommon-places-1974": (GROUP_DARKROOM, "06 Shore Uncommon Places 1974"),
     "burkett-intimations-of-paradise-1995": (GROUP_DARKROOM, "07 Burkett Intimations of Paradise 1995"),
     "goldin-ballad-of-sexual-dependency-1985": (GROUP_DARKROOM, "08 Goldin Ballad of Sexual Dependency 1985"),
+    "manray-miller-solarization-1930": (GROUP_DARKROOM, "50 Man Ray Miller Solarization 1930"),
     # Part III — Street & Reportage (1932–1980)
     "cartier-bresson-gare-saint-lazare-1932": (GROUP_STREET, "01 Cartier-Bresson Gare Saint-Lazare 1932"),
     "moriyama-stray-dog-misawa-1971": (GROUP_STREET, "02 Moriyama Stray Dog Misawa 1971"),
@@ -407,12 +408,21 @@ def verify_xmp(
     if max_err > 1.6e-5:
         errors.append(f"Round-trip quantization error too high: {max_err:.7f}")
 
-    # Neutral diagonal monotonicity & primary orientation check
+    # Neutral diagonal monotonicity (or controlled reversal) & primary orientation check
     idx = np.arange(expected_size)
     neutral = decoded_rgb[idx, idx, idx]
     neutral_luma = 0.2126 * neutral[:, 0] + 0.7152 * neutral[:, 1] + 0.0722 * neutral[:, 2]
-    if np.any(np.diff(neutral_luma) < -1e-4):
-        errors.append("Decoded neutral diagonal is not monotonic")
+    if spec.reversal_depth <= 0.0:
+        if np.any(np.diff(neutral_luma) < -1e-4):
+            errors.append("Decoded neutral diagonal is not monotonic")
+    else:
+        mid_idx = expected_size // 2
+        if np.any(np.diff(neutral_luma[: mid_idx + 1]) < -1e-4):
+            errors.append("Decoded reversal profile shadows/midtones (0–50%) are not monotonic")
+        if not (float(np.max(neutral_luma)) > float(neutral_luma[-1]) + 0.05):
+            errors.append("Decoded reversal profile did not invert highlights as expected")
+        if float(neutral_luma[-1]) < 0.10:
+            errors.append(f"Decoded reversal profile white collapsed too close to black ({neutral_luma[-1]:.4f})")
 
     # Pure Red = [N-1, 0, 0], Pure Green = [0, N-1, 0], Pure Blue = [0, 0, N-1]
     pure_r = decoded_rgb[-1, 0, 0]
