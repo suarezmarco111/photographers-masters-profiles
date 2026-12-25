@@ -6,6 +6,7 @@ All notable changes to **Photographers & Masters Profiles** are documented here.
 - Added credits; viewer polish.
 - Added anamorphic Desqueeze selector (1.0x–2.0x) and desqueezed PNG export to the browser viewer.
 - Fixed Desqueeze/Exaggerate control-state mismatch after reload or back/forward navigation.
+- Added monograph #50 and profile #50: `Man Ray & Lee Miller — Solarization (c. 1930)` (optional mono highlight-reversal curve; catalog now 50 monographs / 51 profiles).
 
 ## v1.4.0 — Accuracy, Consistency, Samples & CI Cleanup
 - **Historical & factual fixes (monographs 43–49):** Corrected Lumière Autochrome timeline relative to three-strip Technicolor (1932) and Kodachrome (1935); removed anachronistic Zone System wording and clarified photogravure provenance in Stieglitz (`45`); clarified Schwarzschild reciprocity failure vs. tonal approximation in Davison (`44`); separated *Hunter* (1972) and *Inu no kioku* in Moriyama (`48`); removed anachronistic 1933 Summar reference in Cartier-Bresson (`47`); softened film-stock and date claims in Gruyaert (`49`); softened interpretive phrasing in Atkins (`43`).

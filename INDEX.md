@@ -2,14 +2,14 @@
 
 **Version:** `v1.4.0` ([`CHANGELOG.md`](CHANGELOG.md))
 
-Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, and **Masters of Cinematography (1919–2023)** — **49 artists, 50 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified; the 50th profile is `01c` `Figueroa — Scope Translation`, a color-translation companion study to `01`). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, and **Masters of Cinematography (1919–2023)** — **50 monographs, 51 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified; the 51st profile is `01c` `Figueroa — Scope Translation`, a color-translation companion study to `01`). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
 
 > **Accuracy note:** In this catalog, **"verified"** means the build and round-trip checks pass (LUT and XMP table values match within 16-bit quantization tolerance)—it does **not** mean a profile matches the original historical process. The **Part I (Origins)** profiles are tonal and color interpretations in the spirit of each process, not reproductions of its spectral response or materials.
 
 ## Naming & Numbering Standard
 - `[Surname] — [Work / Year]`
 - Optical/format tags (e.g., `Sirui 1.33x`, `Scope 2.39`, `Whole-Plate Daguerreotype`) live in monographs and sidecar metadata.
-- **Catalog IDs (`01`–`49`, plus `01c`):** IDs are permanent accession numbers assigned as entries were added so filenames and links never break. Within Part I, rows are ordered chronologically by reference year (so `43` sits between `26` and `27`); in Part IV, `01c` sits directly beneath `01` as its color-study companion.
+- **Catalog IDs (`01`–`50`, plus `01c`):** IDs are permanent accession numbers assigned as entries were added so filenames and links never break. Within Part I, rows are ordered chronologically by reference year (so `43` sits between `26` and `27`); in Part IV, `01c` sits directly beneath `01` as its color-study companion.
 
 ## Part I — Origins of Photography (1826–1907)
 
@@ -44,6 +44,7 @@ Classic darkroom silver gelatin & selenium toning, American West conservation la
 | **36** | `Shore — Uncommon Places (1974)` | Stephen Shore *(8×10 Vericolor II New Color landscape)* | Color | [`monographs/36-shore-uncommon-places-1974.md`](monographs/36-shore-uncommon-places-1974.md) | `luts/Shore_UncommonPlaces_1974_65pt.cube` |
 | **37** | `Burkett — Intimations of Paradise (1995)` | Christopher Burkett *(8×10 hand-masked Cibachrome / Ilfochrome)* | Color (Cibachrome) | [`monographs/37-burkett-intimations-of-paradise-1995.md`](monographs/37-burkett-intimations-of-paradise-1995.md) | `luts/Burkett_IntimationsOfParadise_1995_65pt.cube` |
 | **38** | `Goldin — Ballad of Sexual Dependency (1985)` | Nan Goldin *(nocturnal tungsten/flash Cibachrome)* | Color (Cibachrome) | [`monographs/38-goldin-ballad-of-sexual-dependency-1985.md`](monographs/38-goldin-ballad-of-sexual-dependency-1985.md) | `luts/Goldin_BalladOfSexualDependency_1985_65pt.cube` |
+| **50** | `Man Ray & Lee Miller — Solarization (c. 1930)` | Man Ray & Lee Miller *(Sabattier effect / solarized gelatin silver)* | Mono | [`monographs/50-manray-miller-solarization-1930.md`](monographs/50-manray-miller-solarization-1930.md) | `luts/ManRayMiller_Solarization_1930_65pt.cube` |
 
 ## Part III — Street & Reportage (1932–1980)
 

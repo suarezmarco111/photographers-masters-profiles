@@ -517,7 +517,10 @@ def verify_all() -> bool:
     worst_slug, worst_max, worst_rms = max(errors_list, key=lambda x: x[1])
     mean_max = float(np.mean([e[1] for e in errors_list]))
 
-    print("\n=== WEB LUT SUMMARY (50 profiles, 33-pt PNG vs 65-pt float64 on filter_test_chart.png) ===")
+    print(
+        f"\n=== WEB LUT SUMMARY ({len(build_lut.PROFILE_SPECS)} profiles, "
+        "33-pt PNG vs 65-pt float64 on filter_test_chart.png) ==="
+    )
     print(f"  Total PNG size : {total_bytes / (1024 * 1024):.2f} MB ({total_bytes / 1024:.1f} KB)")
     print(f"  Min PNG size   : {min_sz / 1024:.1f} KB ({min_slug})")
     print(f"  Max PNG size   : {max_sz / 1024:.1f} KB ({max_slug})")
@@ -532,7 +535,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         description="Build and verify 33-point web LUT PNG strips and docs/profiles.json."
     )
     parser.add_argument("--build", action="store_true", help="Generate docs/luts/*.png and docs/profiles.json.")
-    parser.add_argument("--verify", action="store_true", help="Verify all 50 PNG strips against 65-point LUTs.")
+    parser.add_argument(
+        "--verify",
+        action="store_true",
+        help="Verify all 33-point PNG strips against 65-point LUTs.",
+    )
     return parser.parse_args(argv)
 
 

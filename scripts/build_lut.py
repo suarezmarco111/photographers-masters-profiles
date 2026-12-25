@@ -66,6 +66,10 @@ class DPProfileSpec:
     white_balance_lin: tuple[float, float, float] = (1.0, 1.0, 1.0)
     # ENR / bleach-bypass silver-retention overlay strength [0.0, 1.0]
     bleach_bypass: float = 0.0
+    # Optional Sabattier / pseudo-solarization tonal reversal on mono curves (disabled when reversal_depth == 0.0)
+    reversal_start: float = 0.55
+    reversal_full: float = 1.00
+    reversal_depth: float = 0.0
     optical_note: str = ""
 
 
@@ -1152,6 +1156,26 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         split_highlight_rgb=(0.007, 0.003, -0.005),
         optical_note="European Magnum Kodachrome 64 street discipline; rewards raking light and deep shadow geometry.",
     ),
+    DPProfileSpec(
+        slug="manray-miller-solarization-1930",
+        filename="ManRayMiller_Solarization_1930_65pt.cube",
+        title="Man Ray & Lee Miller — Solarization (c. 1930)",
+        dp_credit="Man Ray & Lee Miller (Sabattier effect / pseudo-solarized gelatin silver darkroom print)",
+        reference_work="Solarized gelatin silver portraits (c. 1929–1933)",
+        mode="mono",
+        # Neutral panchromatic weights with smooth cubic highlight reversal (Sabattier tonal reversal only;
+        # per-pixel LUT cannot synthesize spatial Mackie lines; pure white folds to ~25%, not black).
+        mono_weights=(0.30, 0.59, 0.11),
+        contrast=3.2,
+        pivot=0.46,
+        midtone_gamma=1.0,
+        black_floor=0.020,
+        white_ceiling=0.985,
+        reversal_start=0.55,
+        reversal_full=1.00,
+        reversal_depth=0.75,
+        optical_note="Sabattier tonal reversal only; a per-pixel LUT cannot synthesize spatial Mackie lines.",
+    ),
 )
 
 
@@ -1218,6 +1242,13 @@ def evaluate_profile(spec: DPProfileSpec) -> np.ndarray:
             black_floor=spec.black_floor,
             white_ceiling=spec.white_ceiling,
         )
+        if spec.reversal_depth > 0.0:
+            # Optional Sabattier / pseudo-solarization highlight reversal:
+            # after the normal filmic curve, multiply by (1 - depth * smoothstep(start, full, L)).
+            span = max(spec.reversal_full - spec.reversal_start, 1e-6)
+            t_rev = np.clip((y_curved - spec.reversal_start) / span, 0.0, 1.0)
+            smooth = t_rev * t_rev * (3.0 - 2.0 * t_rev)
+            y_curved = y_curved * (1.0 - spec.reversal_depth * smooth)
         if spec.mode == "mono":
             out = np.stack([y_curved, y_curved, y_curved], axis=-1)
             return np.clip(out, 0.0, 1.0)
@@ -1486,8 +1517,19 @@ def verify_cube(path: Path, expected_spec: DPProfileSpec | None = None) -> tuple
         idx = np.arange(lut_size)
         neutral = cube[idx, idx, idx]
         neutral_luma = 0.2126 * neutral[:, 0] + 0.7152 * neutral[:, 1] + 0.0722 * neutral[:, 2]
-        if np.any(np.diff(neutral_luma) < -1e-6):
-            errors.append("Neutral diagonal luminance is not monotonic (tone inversion detected)")
+        if expected_spec is None or expected_spec.reversal_depth <= 0.0:
+            if np.any(np.diff(neutral_luma) < -1e-6):
+                errors.append("Neutral diagonal luminance is not monotonic (tone inversion detected)")
+        else:
+            # Intentional Sabattier highlight reversal: shadows/midtones must still rise smoothly,
+            # highlights must turn down above the peak, and pure white must not collapse to black.
+            mid_idx = lut_size // 2
+            if np.any(np.diff(neutral_luma[: mid_idx + 1]) < -1e-6):
+                errors.append("Reversal profile shadows/midtones (0–50%) are not monotonic")
+            if not (float(np.max(neutral_luma)) > float(neutral_luma[-1]) + 0.05):
+                errors.append("Reversal profile did not invert highlights as expected")
+            if float(neutral_luma[-1]) < 0.10:
+                errors.append(f"Reversal profile white collapsed too close to black ({neutral_luma[-1]:.4f})")
 
         # R-fastest axis sanity checks:
         # Pure Red input = (B=0, G=0, R=max) -> cube[0, 0, -1]
