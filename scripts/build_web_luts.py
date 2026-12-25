@@ -404,7 +404,7 @@ def build_catalog_json() -> dict[str, object]:
         raise RuntimeError(f"Catalog mismatch: missing slugs from INDEX.md: {missing}")
 
     return {
-        "version": "1.4.0",
+        "version": "1.5.0",
         "lut_size": WEB_LUT_SIZE,
         "strip_width": WEB_LUT_SIZE * WEB_LUT_SIZE,
         "strip_height": WEB_LUT_SIZE,
