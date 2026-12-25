@@ -2,6 +2,9 @@
 
 All notable changes to **Photographers & Masters Profiles** are documented here.
 
+## Unreleased
+- Documented the browser viewer's 4096 px long-edge scaling limit in `README.md` and `docs/index.html`.
+
 ## v1.5.0 — Browser Viewer, Solarization & Credits (50 Monographs / 51 Profiles)
 - **Interactive Browser Viewer (`docs/`):** Added client-side WebGL 33-point trilinear LUT viewer on GitHub Pages (`https://suarezmarco111.github.io/photographers-masters-profiles/`) with before/after split slider, monograph panel, phone-width responsive layout, strength labels (`subtle` / `moderate` / `strong`), `Exaggerate` preview (`1.0x`–`3.0x`), anamorphic `Desqueeze` selector (`1.0x`–`2.0x`) with desqueezed PNG export, and reload/navigation control-state sync (`autocomplete="off"` + `pageshow`).
 - **New monograph #50 & profile #50:** Added `Man Ray & Lee Miller — Solarization (c. 1930)` in Part II (*Masters — Darkroom, Landscape & Cibachrome*) with an optional mono highlight-reversal curve (`reversal_start=0.55`, `reversal_full=1.00`, `reversal_depth=0.75`; off for all 50 existing profiles, which remain unchanged since `v1.4.0`).
