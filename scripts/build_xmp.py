@@ -5,7 +5,8 @@ Implements the Adobe DNG SDK `dng_big_table` / `dng_rgb_table` binary format:
 - 32x32x32 3D RGB lookup table evaluated analytically from each DPProfileSpec (zero resampling loss)
 - 16-bit unsigned mod-65536 delta encoding relative to the 32-point identity lattice
 - Little-endian binary stream: <4I header (1, 1, 3, size) + body (R-slowest, G-middle, B-fastest)
-  + <3I footer (primaries=0 [sRGB], gamma=1 [sRGB], gamut=0 [clip]) + <2d amount range (0.0, 2.0)
+  + <3I footer (primaries=0 [sRGB], gamma=1 [sRGB], gamut=0 [clip]) + <2d amount range
+  (0.0, 2.0) for color modes, (0.0, 1.0) for mono and toned_mono
 - Uncompressed stream MD5 fingerprint (`crs:RGBTable` / `crs:Table_<MD5>`)
 - Prefix <I uncompressed byte length + zlib stream, encoded with Adobe's 85-char XML-safe alphabet
 - Camera-agnostic (`crs:CameraModelRestriction=""`), `crs:ConvertToGrayscale="False"` so spectral
@@ -49,6 +50,10 @@ GAMUT_CLIP = 0
 DEFAULT_XMP_LUT_SIZE = 32
 AMOUNT_MIN = 0.0
 AMOUNT_MAX = 2.0
+# Above 100% Lightroom extrapolates past the LUT. On black-and-white looks that brings the photo's
+# own color back inverted (a red sign turns teal), so those modes stop at 100%.
+AMOUNT_MAX_MONO = 1.0
+MONO_MODES = ("mono", "toned_mono")
 
 GROUP_ORIGINS = "Masters — Origins of Photography"
 GROUP_DARKROOM = "Masters — Darkroom, Landscape & Cibachrome"
@@ -308,10 +313,15 @@ def evaluate_spec_rgb_order(spec: build_lut.DPProfileSpec, size: int = DEFAULT_X
     return np.transpose(cube_bgr, (2, 1, 0, 3)).copy()
 
 
+def max_amount_for_spec(spec: build_lut.DPProfileSpec) -> float:
+    """Upper limit of Lightroom's profile Amount: 1.0 for black-and-white looks, otherwise 2.0."""
+    return AMOUNT_MAX_MONO if spec.mode in MONO_MODES else AMOUNT_MAX
+
+
 def write_xmp(spec: build_lut.DPProfileSpec, out_dir: Path = XMP_DIR, size: int = DEFAULT_XMP_LUT_SIZE) -> Path:
     """Compile and write a Lightroom Enhanced Profile (.xmp) for a DPProfileSpec."""
     values_rgb = evaluate_spec_rgb_order(spec, size=size)
-    _, md5_hex, encoded = encode_rgb_table(values_rgb)
+    _, md5_hex, encoded = encode_rgb_table(values_rgb, max_amount=max_amount_for_spec(spec))
 
     group, sort_name = CURATORIAL_META.get(spec.slug, (GROUP_CINEMA, spec.title))
     desc_parts = [f"Credit: {spec.dp_credit}", f"Reference: {spec.reference_work}"]
@@ -407,6 +417,12 @@ def verify_xmp(
         GAMUT_CLIP,
     ):
         errors.append(f"Unexpected color space footer: {tbl_meta}")
+    expected_amounts = (AMOUNT_MIN, max_amount_for_spec(spec))
+    if (tbl_meta["min_amount"], tbl_meta["max_amount"]) != expected_amounts:
+        errors.append(
+            f"Amount range must be {expected_amounts} for mode {spec.mode!r}, "
+            f"got {(tbl_meta['min_amount'], tbl_meta['max_amount'])}"
+        )
 
     # Round-trip numeric accuracy against analytical spec evaluation
     expected_rgb = evaluate_spec_rgb_order(spec, size=expected_size)
@@ -438,7 +454,7 @@ def verify_xmp(
         max_dev = float(np.max(np.abs(decoded_rgb - decoded_rgb[..., 0:1])))
         if max_dev > 1.6e-5:
             errors.append(f"Mono XMP profile has chroma deviation {max_dev:.6f}")
-    if spec.mode in ("mono", "toned_mono"):
+    if spec.mode in MONO_MODES:
         rec709 = np.array([0.2126, 0.7152, 0.0722], dtype=np.float64)
         luma_r = float(np.dot(pure_r, rec709))
         luma_b = float(np.dot(pure_b, rec709))

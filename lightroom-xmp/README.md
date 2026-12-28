@@ -39,6 +39,6 @@ Run from the repository root (or any working directory) using the repository `.v
 ```
 
 ### Technical Guarantees Enforced by `--verify`
-- **XML & Metadata:** Strict XML validation, globally unique deterministic 32-char uppercase hex `crs:UUID`, `crs:PresetType="Look"`, `crs:CameraModelRestriction=""` (works on all cameras, RAW/DNG/TIFF/JPEG), `crs:SupportsAmount="True"` (`0`–`200%`, default `100%`).
+- **XML & Metadata:** Strict XML validation, globally unique deterministic 32-char uppercase hex `crs:UUID`, `crs:PresetType="Look"`, `crs:CameraModelRestriction=""` (works on all cameras, RAW/DNG/TIFF/JPEG), `crs:SupportsAmount="True"` (default `100%`; the table allows `0`–`200%` for color and false-color profiles and `0`–`100%` for `mono` and `toned_mono`, because going past 100% on a black-and-white look brings the photo's own colors back inverted).
 - **Spectral Preservation:** `crs:ConvertToGrayscale="False"` on all `mono` and `toned_mono` profiles so Lightroom passes intact RGB data into our panchromatic, orthochromatic, and 19th-century UV/blue halide lookup tables.
 - **Binary Round-Trip:** Decodes every `crs:Table_<MD5>` payload back through Adobe Base-85, zlib decompression, and 16-bit delta reconstruction, verifying exact MD5 match, sRGB primaries/gamma footer (`primaries=0, gamma=1, gamut=0`), neutral-axis monotonicity (or controlled highlight reversal for Solarization), primary R/G/B orientation, and `<= 0.5 LSB` (`7.63e-6`) fidelity against `scripts/build_lut.py`.
