@@ -4,6 +4,7 @@ All notable changes to **Photographers & Masters Profiles** are documented here.
 
 ## Unreleased
 - Documented the browser viewer's 4096 px long-edge scaling limit in `README.md` and `docs/index.html`.
+- Added Part V (*Beyond the Visible*, 1908–2011) with three new monographs and profiles (`#51` Wood — Infrared Landscapes 1910, `#52` Mosse — Infra 2011, `#53` Hale — Solar Hydrogen-Alpha 1908), `ir_gain` foliage-lift and `false_color` LUT mode, and Lightroom group `Masters — Beyond the Visible` (catalog now 53 monographs / 54 profiles across five Parts).
 
 ## v1.5.0 — Browser Viewer, Solarization & Credits (50 Monographs / 51 Profiles)
 - **Interactive Browser Viewer (`docs/`):** Added client-side WebGL 33-point trilinear LUT viewer on GitHub Pages (`https://suarezmarco111.github.io/photographers-masters-profiles/`) with before/after split slider, monograph panel, phone-width responsive layout, strength labels (`subtle` / `moderate` / `strong`), `Exaggerate` preview (`1.0x`–`3.0x`), anamorphic `Desqueeze` selector (`1.0x`–`2.0x`) with desqueezed PNG export, and reload/navigation control-state sync (`autocomplete="off"` + `pageshow`).

@@ -54,6 +54,7 @@ GROUP_ORIGINS = "Masters — Origins of Photography"
 GROUP_DARKROOM = "Masters — Darkroom, Landscape & Cibachrome"
 GROUP_STREET = "Masters — Street & Reportage"
 GROUP_CINEMA = "Masters — Anamorphic & CinemaScope"
+GROUP_BEYOND = "Masters — Beyond the Visible"
 
 # Curatorial ordering & group metadata keyed by DPProfileSpec.slug
 CURATORIAL_META: dict[str, tuple[str, str]] = {
@@ -112,6 +113,10 @@ CURATORIAL_META: dict[str, tuple[str, str]] = {
     "cartier-bresson-gare-saint-lazare-1932": (GROUP_STREET, "01 Cartier-Bresson Gare Saint-Lazare 1932"),
     "moriyama-stray-dog-misawa-1971": (GROUP_STREET, "02 Moriyama Stray Dog Misawa 1971"),
     "gruyaert-made-in-belgium-1980": (GROUP_STREET, "03 Gruyaert Made in Belgium 1980"),
+    # Part V — Beyond the Visible (1908–2011)
+    "wood-infrared-landscapes-1910": (GROUP_BEYOND, "51 Wood Infrared Landscapes 1910"),
+    "mosse-infra-2011": (GROUP_BEYOND, "52 Mosse Infra 2011"),
+    "hale-solar-h-alpha-1908": (GROUP_BEYOND, "53 Hale Solar H-Alpha 1908"),
 }
 
 XMP_TEMPLATE = """<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
@@ -444,6 +449,17 @@ def verify_xmp(
     elif spec.mode == "color":
         if not (pure_r[0] > pure_r[2] and pure_b[2] > pure_b[0] and pure_g[1] > pure_g[0]):
             errors.append("R/G/B primary channel swap detected in decoded RGBTable")
+    elif spec.mode == "false_color":
+        # Expected color-infrared layout: green (foliage) -> red-dominant, blue -> blue-dominant,
+        # red -> yellow (red and green both well above blue). Neutrals must stay neutral.
+        if not (
+            pure_g[0] > pure_g[1] + 0.05
+            and pure_b[2] > pure_b[0] + 0.05
+            and min(pure_r[0], pure_r[1]) > pure_r[2] + 0.05
+        ):
+            errors.append("False-color channel layout is wrong or axes are swapped")
+        if float(np.max(np.abs(neutral - neutral[:, 0:1]))) > 5e-5:
+            errors.append("False-color profile tints neutral grays")
 
     name_el = desc.find("crs:Name/rdf:Alt/rdf:li", ns)
     group_el = desc.find("crs:Group/rdf:Alt/rdf:li", ns)
