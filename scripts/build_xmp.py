@@ -117,6 +117,7 @@ CURATORIAL_META: dict[str, tuple[str, str]] = {
     "wood-infrared-landscapes-1910": (GROUP_BEYOND, "51 Wood Infrared Landscapes 1910"),
     "mosse-infra-2011": (GROUP_BEYOND, "52 Mosse Infra 2011"),
     "hale-solar-h-alpha-1908": (GROUP_BEYOND, "53 Hale Solar H-Alpha 1908"),
+    "hester-scowen-pillars-of-creation-1995": (GROUP_BEYOND, "54 Hester Scowen Pillars of Creation 1995"),
 }
 
 XMP_TEMPLATE = """<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">

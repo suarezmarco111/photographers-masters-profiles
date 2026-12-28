@@ -1237,6 +1237,27 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         white_ceiling=1.0,
         optical_note="Gold is a modern display convention; a LUT cannot isolate the 656.28 nm line.",
     ),
+    DPProfileSpec(
+        slug="hester-scowen-pillars-of-creation-1995",
+        filename="HesterScowen_PillarsOfCreation_1995_65pt.cube",
+        title="Hester & Scowen — Pillars of Creation (1995)",
+        dp_credit="Jeff Hester & Paul Scowen (Hubble WFPC2; sulfur/hydrogen/oxygen narrowband palette)",
+        reference_work="Eagle Nebula (M16), Hubble Space Telescope (1995)",
+        mode="color",
+        # Broadband look-alike of the SHO palette: reds -> gold, greens/teals -> blue, neutrals unchanged.
+        color_matrix=(
+            (0.88, 0.12, 0.00),
+            (0.40, 0.40, 0.20),
+            (-0.06, 0.53, 0.53),
+        ),
+        saturation=1.12,
+        contrast=2.6,
+        pivot=0.43,
+        midtone_gamma=1.0,
+        black_floor=0.010,
+        white_ceiling=0.990,
+        optical_note="Simulated SHO palette: broadband RGB cannot separate sulfur from hydrogen emission.",
+    ),
 )
 
 
