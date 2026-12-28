@@ -20,7 +20,7 @@ Ready-to-import Lightroom Enhanced Profiles (`crs:PresetType="Look"`) compiled d
    - **Masters — Darkroom, Landscape & Cibachrome** (`1866`–`1995`: Adams, Weston, Watkins, Porter, Baltz, Shore, Burkett, Goldin, Man Ray & Lee Miller)
    - **Masters — Street & Reportage** (`1932`–`1980`: Cartier-Bresson, Moriyama, Gruyaert)
    - **Masters — Anamorphic & CinemaScope** (`1919`–`2023`: Figueroa through van Hoytema, plus Cronenweth, Wolski, Pope, and Miranda)
-   - **Masters — Beyond the Visible** (`1908`–`2011`: Wood, Mosse, Hale)
+   - **Masters — Beyond the Visible** (`1908`–`2011`: Wood, Mosse, Hale, Hester & Scowen)
 
 ### Lightroom (Cloud / Desktop)
 1. Open **Adobe Lightroom**.
