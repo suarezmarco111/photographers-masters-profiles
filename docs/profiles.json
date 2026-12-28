@@ -4,7 +4,7 @@
   "strip_width": 1089,
   "strip_height": 33,
   "default_sample": "sample.jpg",
-  "profile_count": 51,
+  "profile_count": 54,
   "parts": [
     {
       "title": "Part I — Origins of Photography (1826–1907)",
@@ -2670,6 +2670,167 @@
               "Wikipedia, *Tron: Legacy* (secondary): https://en.wikipedia.org/wiki/Tron:_Legacy (supports: 2010 release, Joseph Kosinski direction, and secondary summary of electroluminescent practical suits and aspect-ratio framing)"
             ],
             "note": "Practical suit lighting details and 2.39:1 / IMAX framing shifts rest on secondary sources beyond the *British Cinematographer* article."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part V — Beyond the Visible (1908–2011)",
+      "summary": "Simulations made from visible-light RGB evoking near-infrared monochrome, color-infrared false color, and narrowband solar hydrogen-alpha imaging—visible RGB holds no infrared or narrowband spectral data.",
+      "profiles": [
+        {
+          "id": "51",
+          "slug": "wood-infrared-landscapes-1910",
+          "name": "Wood — Infrared Landscapes (1910)",
+          "attribution": "Robert W. Wood *(early near-infrared landscape; Wood effect)*",
+          "mode": "Mono",
+          "strength": 25.8,
+          "strength_label": "strong",
+          "lut_png": "luts/wood-infrared-landscapes-1910.png",
+          "cube_file": "luts/Wood_InfraredLandscapes_1910_65pt.cube",
+          "monograph_path": "monographs/51-wood-infrared-landscapes-1910.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "51 — Robert W. Wood (*Infrared Landscapes*, 1910)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Wood — Infrared Landscapes (1910)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "American experimental physicist **Robert Williams Wood** (Johns Hopkins University) published the earliest infrared landscape photographs (as distinct from laboratory spectrographs) in 1910: *\"A New Departure in Photography\"* in *The Century Magazine* (February 1910, photographed near East Hampton, Long Island) and *\"Photography by Invisible Rays\"* in the Royal Photographic Society's *The Photographic Journal* (October 1910). Using experimental infrared-sensitized photographic plates and deep visible-blocking filters (and Wratten & Wainwright infrared spectrum plates during his 1911 Italian trip), Wood demonstrated the bright, snow-like foliage and darkened clear skies now known as the **Wood effect**—named after Robert W. Wood, not after the material wood. Living foliage reflects near-infrared light (~700–900 nm) strongly through internal scattering within plant cells, whereas clear blue sky scatters far less infrared light than visible blue and renders deep charcoal to black."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Stepped beyond the visible spectrum altogether, inverting familiar daylight tonal relationships so sunlit summer trees glow like winter snow beneath dark, cloudless skies."
+              },
+              {
+                "label": "Reference",
+                "text": "Robert W. Wood's infrared landscape photographs published in *The Century Magazine* (February 1910) and *The Photographic Journal* (October 1910)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Bright, direct sunlight over lush green foliage against a clear blue sky and crisp clouds; strong daylight provides the foliage-to-sky separation needed for an infrared-style monochrome reading."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Visible RGB contains **no infrared data**. This profile simulates the Wood effect from visible channels alone—using a red-weighted monochrome base to darken blue sky while lifting green and yellow-green pixels (`ir_gain = 9.0`). Because the lift keys on visible green, green paint, green signage, or green fabrics will glow like leaves, while red autumn leaves or very dark or blue-green foliage may not glow. No infrared film halation, optical focus shift, or grain is simulated."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Indoor scenes, urban frames full of green paint or synthetic surfaces that falsely turn snow-white, overcast pale skies with no blue channel to darken, or autumn/conifer landscapes lacking bright green reflectance."
+              }
+            ],
+            "sources": [
+              "Andy Finney, *Invisible Light: A history of infrared photography* (ATSF, secondary): https://atsf.co.uk/ilight/history-of-infrared-photography.html (supports: Robert W. Wood's February 1910 *Century Magazine* article *\"A New Departure in Photography\"* with East Hampton landscapes, October 1910 RPS *Photographic Journal* paper *\"Photography by Invisible Rays\"*, Wratten & Wainwright plates in 1911, and plant-cell internal reflection mechanism of the Wood effect)",
+              "Wikipedia, *Infrared photography* (secondary): https://en.wikipedia.org/wiki/Infrared_photography (supports: bibliographic citations for Wood's February 1910 *Century Magazine* Vol. 79(4) and October 1910 *Photographic Journal* Vol. 50(10) papers, clarification that the Wood effect is named after Robert W. Wood rather than the material wood, ~700–900 nm near-infrared range, and dark clear skies from reduced Rayleigh scattering)"
+            ],
+            "note": "Original 1910 print issues of *The Century Magazine* and *The Photographic Journal* were not directly accessed in this session; publication details and dates rely on the two secondary references above."
+          }
+        },
+        {
+          "id": "52",
+          "slug": "mosse-infra-2011",
+          "name": "Mosse — Infra (2011)",
+          "attribution": "Richard Mosse *(Kodak Aerochrome color-infrared interpretation)*",
+          "mode": "Color (Infrared)",
+          "strength": 14.9,
+          "strength_label": "moderate",
+          "lut_png": "luts/mosse-infra-2011.png",
+          "cube_file": "luts/Mosse_Infra_2011_65pt.cube",
+          "monograph_path": "monographs/52-mosse-infra-2011.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "52 — Richard Mosse (*Infra*, 2011)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Mosse — Infra (2011)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "This profile is a tonal and false-color **interpretation** in the spirit of **Richard Mosse's** *Infra*—Mosse is a living artist, and this profile implies no endorsement or affiliation. In eastern Democratic Republic of Congo, Mosse documented an ongoing, devastating armed conflict and humanitarian crisis using **Kodak Aerochrome**, a discontinued color-infrared reversal film originally developed for military aerial reconnaissance and camouflage detection (officially discontinued by Kodak in December 2009). By registering an invisible near-infrared band alongside visible red and green—shifting infrared to red, visible red to green, and visible green to blue—Aerochrome transformed the green Congolese landscape into stark shades of lavender, crimson, and hot pink, confronting the limits of conventional documentary realism in depicting a complex and tragic war."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Rejected the neutral visual conventions of war photojournalism—turning a military reconnaissance emulsion onto an active conflict zone so an invisible spectral register foregrounds the tension between documentary witness, representation, and an under-reported humanitarian tragedy."
+              },
+              {
+                "label": "Reference",
+                "text": "Richard Mosse, *Infra: Images from Eastern Congo* (Pulitzer Center project dated November 10, 2011; exhibition at Jack Shainman Gallery, November–December 2011; monograph co-published by Aperture Foundation and the Pulitzer Center, early 2012)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Open daylight landscapes with clear separation between green vegetation, blue sky, and neutral earth or architecture; avoid blown highlights so lifted magenta foliage keeps structure and depth."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Same visible-RGB limit as `#51`: a standard RGB photograph contains **no infrared data**. This `false_color` profile estimates near-infrared luminance from green and yellow-green pixels (`ir_gain = 8.0`) and remaps estimated infrared → red, visible red → green, and visible green → blue while preserving neutral grays. As a result, green paint or clothing turns pink like foliage, warm stone and skin tones shift toward yellow-green, and strong reds shift toward yellow—while red autumn leaves or very dark or blue-green foliage may not shift cleanly to pink. No film grain, halation, or large-format optical characteristics are simulated."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Scenes dominated by warm skin tones or red brick (which shift toward yellow-green and yellow), synthetic green objects falsely turning bright pink, flat overcast skies without blue contrast, or treating a false-color palette as decorative when working with serious documentary subjects."
+              }
+            ],
+            "sources": [
+              "Pulitzer Center, *Infra: Images from Eastern Congo* (November 10, 2011): https://pulitzercenter.org/projects/infra-images-eastern-congo (supports: November 10, 2011 project date, eastern Democratic Republic of Congo conflict context, discontinued Kodak Aerochrome military reconnaissance color-infrared film, lavender/crimson/hot-pink foliage palette, and Aperture Foundation co-publication)",
+              "Richard Mosse, *Through a Glass Brightly: Eastern Congo by Infrared*, Pulitzer Center (November 10, 2011): https://pulitzercenter.org/stories/through-glass-brightly-eastern-congo-infrared (supports: Mosse's own account of photographing eastern Congo, Kodak's December 2009 discontinuation of Aerochrome, US military surveillance origin, Aperture Foundation / Pulitzer Center co-publication with Adam Hochschild essay, and early 2012 trade-book release)",
+              "Jack Shainman Gallery, *Richard Mosse* artist biography and exhibition archive: https://jackshainman.com/artists/richard_mosse (supports: *Infra* exhibition dates November 17 – December 23, 2011, 2012 monograph date, and eastern Democratic Republic of Congo subject context)"
+            ],
+            "note": "The Artbook listing (`artbook.com/9781597112024.html`) returned HTTP 404 in this session, so the specific February 2012 publication month was not independently confirmed and is softened here to \"early 2012\" per the Pulitzer Center editor's note. No photographs by Richard Mosse are copied into this repository."
+          }
+        },
+        {
+          "id": "53",
+          "slug": "hale-solar-h-alpha-1908",
+          "name": "Hale — Solar Hydrogen-Alpha (1908)",
+          "attribution": "George Ellery Hale *(Mount Wilson Hα spectroheliograph; modern gold false color)*",
+          "mode": "Toned Mono",
+          "strength": 28.6,
+          "strength_label": "strong",
+          "lut_png": "luts/hale-solar-h-alpha-1908.png",
+          "cube_file": "luts/Hale_SolarHAlpha_1908_65pt.cube",
+          "monograph_path": "monographs/53-hale-solar-h-alpha-1908.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "53 — George Ellery Hale (*Solar Hydrogen-Alpha*, 1908)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Hale — Solar Hydrogen-Alpha (1908)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "In 1908 at the Mount Wilson Solar Observatory, **George Ellery Hale** paired newly available red-sensitized photographic plates with a **spectroheliograph** tuned to the deep-red **hydrogen-alpha (Hα)** spectral line (`656.28 nm`) to photograph the solar chromosphere. Those Mount Wilson spectroheliograms revealed swirling radial **vortices surrounding sunspots**, prompting Hale's landmark detection of sunspot magnetic fields via the Zeeman effect (*Astrophysical Journal* 28, 1908). Crucially, Hale's original glass-plate spectroheliograms were **monochrome**; the amber-gold palette in this profile is a **modern false-color display convention** used in contemporary Hα solar imaging, not the appearance of Hale's 1908 plates."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Isolated a single narrow atomic spectral line of hydrogen across the full solar disk instead of recording broadband white sunlight—making chromospheric flocculi, filaments, and sunspot vortices visible on photographic plates."
+              },
+              {
+                "label": "Reference",
+                "text": "George Ellery Hale's 1908 Mount Wilson hydrogen-alpha spectroheliograms (*\"Solar Vortices\"*, *Astrophysical Journal* 28, 100, 1908; *\"On the Probable Existence of a Magnetic Field in Sun-Spots\"*, *Astrophysical Journal* 28, 315, 1908), combined with modern amber-gold false-color solar display convention."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "**Safety warning: never point a camera, telescope, binoculars, or eye at the Sun without proper certified solar filtration secured over the front of the optics—doing so causes instant, severe eye injury and sensor damage. This profile is not a filter.** Built for already-captured, properly filtered monochrome Hα solar imagery (adding disk-centered contrast and gold false color), or for graphic high-contrast monochrome studies."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "A 3D LUT **cannot** isolate the `656.28 nm` hydrogen-alpha spectral line; narrowband optical filtration must occur physically at capture. On genuine monochrome Hα solar data, this profile adds high contrast centered on the solar disk (`contrast = 5.0`, `pivot = 0.52`) and maps grayscale density through a modern amber-to-gold false-color ramp. On an ordinary broadband photograph, it behaves strictly as a red-weighted, high-contrast gold-toned monochrome."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Expecting a LUT to reveal solar chromospheric structure from an ordinary unfiltered image, clipping bright active regions before grading, or mistaking the modern gold false-color display convention for the monochrome plates Hale exposed in 1908."
+              }
+            ],
+            "sources": [
+              "George E. Hale, *\"On the Probable Existence of a Magnetic Field in Sun-Spots\"*, *Astrophysical Journal* 28, 315 (1908), via NASA ADS: https://articles.adsabs.harvard.edu/pdf/1908ApJ....28..315H (supports: 1908 daily Mount Wilson Hα spectroheliograph photography, discovery of vortices surrounding sunspots, and solar magnetic field investigation via the Zeeman effect)",
+              "George E. Hale, *\"Solar Vortices\"*, *Astrophysical Journal* 28, 100 (1908), via NASA ADS: https://articles.adsabs.harvard.edu/pdf/1908ApJ....28..100H (supports: red-sensitized Wallace-formula photographic plates on Mount Wilson's Snow telescope 5-foot spectroheliograph, strong Hα flocculi and radial sunspot-vortex structure, and monochrome plate medium)",
+              "NASA Science, *Eclipse Viewing Safety*: https://science.nasa.gov/eclipses/safety/ (supports: solar viewing safety requirement that viewing any part of the bright Sun through a camera lens, binoculars, or telescope without a special-purpose solar filter over the front of the optics causes instant severe eye injury)"
+            ],
+            "note": "The `656.28 nm` air wavelength of the hydrogen-alpha Balmer line and the modern amber-gold false-color display convention are standard astronomical references not stated in Hale's 1908 papers."
           }
         }
       ]

@@ -2,7 +2,7 @@
 
 **Version:** `v1.5.0` ([`CHANGELOG.md`](CHANGELOG.md))
 
-Desktop-first, camera-literate catalog of **50 monographs** covering foundational photographers and cinematographers (**51 Lightroom `.xmp` Enhanced Profiles** and **65-point `.cube` 3D LUTs**, build- and round-trip-verified) spanning **1826–2023**. The 51st profile is `Figueroa — Scope Translation` (listed as `01c` in [`INDEX.md`](INDEX.md)), a color-translation companion study to Gabriel Figueroa's monochrome `01`.
+Desktop-first, camera-literate catalog of **53 monographs** covering foundational photographers, cinematographers, and scientific imaging pioneers (**54 Lightroom `.xmp` Enhanced Profiles** and **65-point `.cube` 3D LUTs**, build- and round-trip-verified) spanning **1826–2023**. The 54th profile is `Figueroa — Scope Translation` (listed as `01c` in [`INDEX.md`](INDEX.md)), a color-translation companion study to Gabriel Figueroa's monochrome `01`.
 
 > **Scope & accuracy note:** Throughout this repository, **"verified"** means the automated build and round-trip integrity checks pass (LUT lattice, headers, MD5 hashes, UUIDs, and XMP binary tables match within 16-bit quantization tolerance)—it does **not** mean a profile reproduces the exact look of an original historical process. In particular, the **Part I (Origins)** profiles are tonal and color interpretations in the spirit of each process, not reproductions of its spectral response or materials.
 
@@ -10,10 +10,11 @@ Desktop-first, camera-literate catalog of **50 monographs** covering foundationa
 - **Part II — Darkroom, Landscape & Cibachrome (1866–1995):** Ansel Adams, Edward Weston, Carleton Watkins, Eliot Porter, Lewis Baltz, Stephen Shore, Christopher Burkett, Nan Goldin, Man Ray & Lee Miller *(Zone System selenium silver gelatin, Group f/64 contact prints, American West conservation, New Topographics, silver dye-bleach Cibachrome/Ilfochrome, and Sabattier solarization)*.
 - **Part III — Street & Reportage (1932–1980):** Henri Cartier-Bresson *(European 35mm reportage)*, Daido Moriyama *(Japanese Provoke pushed monochrome)*, Harry Gruyaert *(European Kodachrome-era color street)*.
 - **Part IV — Masters of Cinematography (1919–2023):** Figueroa, Kaufman, Toland, Nykvist, Doyle, Bitzer, Cardiff, Miyagawa, Howe, Young, Zsigmond, Willis, Almendros, Storaro, Müller, Ballhaus, Kamiński, Hall, Richardson, Lubezki, Deakins, van Hoytema, Cronenweth, Wolski, Pope, Miranda.
+- **Part V — Beyond the Visible (1908–2011):** Robert W. Wood *(near-infrared landscape simulation)*, Richard Mosse *(Kodak Aerochrome color-infrared interpretation)*, George Ellery Hale *(solar hydrogen-alpha spectroheliogram with modern gold false color)*.
 
 No mobile shortcuts, no "pixie dust" presets, no baked vignettes or synthetic grain/scratches. Every profile is paired with a monograph stating the **rule broken**, **lighting requirement**, **optical translation caveat**, and **failure mode**.
 
-See [`INDEX.md`](INDEX.md) for the full 50-monograph / 51-profile catalog and links to all monographs, [`samples/README.md`](samples/README.md) for before/after comparisons across all four Parts, and the **[Interactive Browser Viewer](https://suarezmarco111.github.io/photographers-masters-profiles/)** (`docs/`) to test all 51 profiles locally on your own photos beside each master's monograph (100% client-side WebGL; photos never leave your computer). The browser viewer includes an anamorphic **Desqueeze** preview/export selector (`1.0x`–`2.0x`) for horizontally squeezed footage and an **Exaggerate** preview slider for subtle profiles. Photos larger than 4096 px on the long edge are scaled down for preview and export; use the Lightroom/LUT files for full-resolution work.
+See [`INDEX.md`](INDEX.md) for the full 53-monograph / 54-profile catalog across five Parts and links to all monographs, [`samples/README.md`](samples/README.md) for before/after comparisons from Parts I–IV, and the **[Interactive Browser Viewer](https://suarezmarco111.github.io/photographers-masters-profiles/)** (`docs/`) to test all 54 profiles locally on your own photos beside each master's monograph (100% client-side WebGL; photos never leave your computer). The browser viewer includes an anamorphic **Desqueeze** preview/export selector (`1.0x`–`2.0x`) for horizontally squeezed footage and an **Exaggerate** preview slider for subtle profiles. Photos larger than 4096 px on the long edge are scaled down for preview and export; use the Lightroom/LUT files for full-resolution work.
 
 ## How to Read the Monographs
 
@@ -28,18 +29,19 @@ See [`INDEX.md`](INDEX.md) for the full 50-monograph / 51-profile catalog and li
 | :---: | :---: | :---: | :---: |
 | ![Original](samples/00_original.jpg) | ![Atkins](samples/01_atkins_cyanotype_1843.jpg) | ![Adams](samples/03_adams_moonrise_1941.jpg) | ![Burkett](samples/04_burkett_cibachrome_1995.jpg) |
 
-See all 8 photo comparisons (two per Part), the programmatic color/gray-ramp test chart ([`filter_test_chart.png`](samples/filter_test_chart.png) & [`filter_test_strip.png`](samples/filter_test_strip.png)), and provenance notes in [`samples/README.md`](samples/README.md). *(Note: `00_original.jpg` is an **AI-generated** reference image dedicated under CC0 1.0, processed directly through each profile's 65-point `.cube` LUT.)*
+See all 8 photo comparisons (two each from Parts I–IV), the programmatic color/gray-ramp test chart ([`filter_test_chart.png`](samples/filter_test_chart.png) & [`filter_test_strip.png`](samples/filter_test_strip.png)), and provenance notes in [`samples/README.md`](samples/README.md). *(Note: `00_original.jpg` is an **AI-generated** reference image dedicated under CC0 1.0, processed directly through each profile's 65-point `.cube` LUT.)*
 
 ## Quick Import into Adobe Lightroom
 
 1. Download `Masters_Lightroom_Profiles.zip` from the latest [GitHub Release](https://github.com/suarezmarco111/photographers-masters-profiles/releases) (or generate it locally with `scripts/build_xmp.py --build --verify --zip`), or import the `.xmp` files directly from [`lightroom-xmp/`](lightroom-xmp/).
 2. In **Lightroom Classic** (**Develop** module): **File → Import Develop Profiles and Presets…**
    In **Lightroom (Cloud / Desktop)**: **File → Import Profiles & Presets…**
-3. Open the **Profile Browser** (**Edit (`E`) → Profile → Browse**) to find all four groups:
+3. Open the **Profile Browser** (**Edit (`E`) → Profile → Browse**) to find all five groups:
    - **Masters — Origins of Photography**
    - **Masters — Darkroom, Landscape & Cibachrome**
    - **Masters — Street & Reportage**
    - **Masters — Anamorphic & CinemaScope**
+   - **Masters — Beyond the Visible**
 
 Full import and technical notes live in [`lightroom-xmp/README.md`](lightroom-xmp/README.md).
 
@@ -51,10 +53,10 @@ The ~355 MB of generated `luts/*.cube` files are omitted from Git history and ca
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 
-# Build & verify all 51 65-point .cube 3D LUTs
+# Build & verify all 54 65-point .cube 3D LUTs
 .venv/bin/python scripts/build_lut.py --build --verify
 
-# Build, round-trip verify & zip all 51 Lightroom .xmp Enhanced Profiles
+# Build, round-trip verify & zip all 54 Lightroom .xmp Enhanced Profiles
 .venv/bin/python scripts/build_xmp.py --build --verify --zip
 ```
 

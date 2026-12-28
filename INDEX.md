@@ -2,14 +2,14 @@
 
 **Version:** `v1.5.0` ([`CHANGELOG.md`](CHANGELOG.md))
 
-Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, and **Masters of Cinematography (1919–2023)** — **50 monographs, 51 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified; the 51st profile is `01c` `Figueroa — Scope Translation`, a color-translation companion study to `01`). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, **Masters of Cinematography (1919–2023)**, and **Beyond the Visible (1908–2011)** — **53 monographs, 54 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified; the 54th profile is `01c` `Figueroa — Scope Translation`, a color-translation companion study to `01`). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
 
 > **Accuracy note:** In this catalog, **"verified"** means the build and round-trip checks pass (LUT and XMP table values match within 16-bit quantization tolerance)—it does **not** mean a profile matches the original historical process. The **Part I (Origins)** profiles are tonal and color interpretations in the spirit of each process, not reproductions of its spectral response or materials.
 
 ## Naming & Numbering Standard
 - `[Surname] — [Work / Year]`
 - Optical/format tags (e.g., `Sirui 1.33x`, `Scope 2.39`, `Whole-Plate Daguerreotype`) live in monographs and sidecar metadata.
-- **Catalog IDs (`01`–`50`, plus `01c`):** IDs are permanent accession numbers assigned as entries were added so filenames and links never break. Within Part I, rows are ordered chronologically by reference year (so `43` sits between `26` and `27`); in Part IV, `01c` sits directly beneath `01` as its color-study companion.
+- **Catalog IDs (`01`–`53`, plus `01c`):** IDs are permanent accession numbers assigned as entries were added so filenames and links never break. Within Part I, rows are ordered chronologically by reference year (so `43` sits between `26` and `27`); in Part IV, `01c` sits directly beneath `01` as its color-study companion.
 
 ## Part I — Origins of Photography (1826–1907)
 
@@ -87,6 +87,16 @@ European 35mm Leica reportage, Japanese *Provoke* (*Are-Bure-Boke*) pushed high-
 | **40** | `Wolski — Dark City (1998)` | Dariusz Wolski | Color | [`monographs/40-wolski-dark-city-1998.md`](monographs/40-wolski-dark-city-1998.md) | `luts/Wolski_DarkCity_1998_65pt.cube` |
 | **41** | `Pope — The Matrix (1999)` | Bill Pope | Color | [`monographs/41-pope-the-matrix-1999.md`](monographs/41-pope-the-matrix-1999.md) | `luts/Pope_TheMatrix_1999_65pt.cube` |
 | **42** | `Miranda — Tron: Legacy (2010)` | Claudio Miranda | Color | [`monographs/42-miranda-tron-legacy-2010.md`](monographs/42-miranda-tron-legacy-2010.md) | `luts/Miranda_TronLegacy_2010_65pt.cube` |
+
+## Part V — Beyond the Visible (1908–2011)
+
+Simulations made from visible-light RGB evoking near-infrared monochrome, color-infrared false color, and narrowband solar hydrogen-alpha imaging—visible RGB holds no infrared or narrowband spectral data.
+
+| # | Profile Name | Attribution & Process | Mode | Monograph | 65pt `.cube` LUT |
+| --- | --- | --- | --- | --- | --- |
+| **51** | `Wood — Infrared Landscapes (1910)` | Robert W. Wood *(early near-infrared landscape; Wood effect)* | Mono | [`monographs/51-wood-infrared-landscapes-1910.md`](monographs/51-wood-infrared-landscapes-1910.md) | `luts/Wood_InfraredLandscapes_1910_65pt.cube` |
+| **52** | `Mosse — Infra (2011)` | Richard Mosse *(Kodak Aerochrome color-infrared interpretation)* | Color (Infrared) | [`monographs/52-mosse-infra-2011.md`](monographs/52-mosse-infra-2011.md) | `luts/Mosse_Infra_2011_65pt.cube` |
+| **53** | `Hale — Solar Hydrogen-Alpha (1908)` | George Ellery Hale *(Mount Wilson Hα spectroheliograph; modern gold false color)* | Toned Mono | [`monographs/53-hale-solar-h-alpha-1908.md`](monographs/53-hale-solar-h-alpha-1908.md) | `luts/Hale_SolarHAlpha_1908_65pt.cube` |
 
 ## Authoring & Verification
 - Generate & validate all 65pt `.cube` LUTs: `.venv/bin/python scripts/build_lut.py --build --verify`

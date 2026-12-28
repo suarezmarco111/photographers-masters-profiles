@@ -32,7 +32,7 @@ class DPProfileSpec:
     title: str
     dp_credit: str
     reference_work: str
-    mode: Literal["mono", "toned_mono", "color"]
+    mode: Literal["mono", "toned_mono", "color", "false_color"]
     size: int = DEFAULT_LUT_SIZE
     # Linear-light channel weights for monochrome / toned_mono conversion (must sum to 1.0)
     mono_weights: tuple[float, float, float] = (0.2126, 0.7152, 0.0722)
@@ -70,6 +70,11 @@ class DPProfileSpec:
     reversal_start: float = 0.55
     reversal_full: float = 1.00
     reversal_depth: float = 0.0
+    # Estimated near-infrared response: foliage lift applied in linear light (disabled when ir_gain == 0.0)
+    ir_gain: float = 0.0
+    # false_color only: linear-light rows for the green and blue outputs (red output = estimated infrared)
+    ir_green_row: tuple[float, float, float] = (0.85, 0.15, 0.0)
+    ir_blue_row: tuple[float, float, float] = (0.0, 0.85, 0.15)
     optical_note: str = ""
 
 
@@ -1176,6 +1181,62 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         reversal_depth=0.75,
         optical_note="Sabattier tonal reversal only; a per-pixel LUT cannot synthesize spatial Mackie lines.",
     ),
+    DPProfileSpec(
+        slug="wood-infrared-landscapes-1910",
+        filename="Wood_InfraredLandscapes_1910_65pt.cube",
+        title="Wood — Infrared Landscapes (1910)",
+        dp_credit="Robert W. Wood (early infrared landscape photography; the Wood effect)",
+        reference_work="Infrared landscape photographs (published 1910)",
+        mode="mono",
+        # Red-weighted base darkens blue sky; the foliage estimate lifts green to simulate the Wood effect.
+        mono_weights=(1.00, 0.25, -0.25),
+        ir_gain=9.0,
+        contrast=3.4,
+        pivot=0.46,
+        midtone_gamma=1.0,
+        black_floor=0.020,
+        white_ceiling=0.985,
+        optical_note="Simulated infrared: visible RGB holds no infrared data, so any green object glows.",
+    ),
+    DPProfileSpec(
+        slug="mosse-infra-2011",
+        filename="Mosse_Infra_2011_65pt.cube",
+        title="Mosse — Infra (2011)",
+        dp_credit="Richard Mosse (Kodak Aerochrome color-infrared film)",
+        reference_work="Infra (eastern Congo series, 2011)",
+        mode="false_color",
+        # Estimated infrared -> red, visible red -> green, visible green -> blue (color-infrared film layout).
+        mono_weights=(1.00, 0.25, -0.25),
+        ir_gain=8.0,
+        ir_green_row=(0.85, 0.15, 0.0),
+        ir_blue_row=(0.0, 0.85, 0.15),
+        saturation=0.92,
+        contrast=2.8,
+        pivot=0.46,
+        midtone_gamma=0.97,
+        black_floor=0.015,
+        white_ceiling=0.985,
+        optical_note="Simulated color infrared: visible RGB holds no infrared data, so any green object turns pink.",
+    ),
+    DPProfileSpec(
+        slug="hale-solar-h-alpha-1908",
+        filename="Hale_SolarHAlpha_1908_65pt.cube",
+        title="Hale — Solar Hydrogen-Alpha (1908)",
+        dp_credit="George Ellery Hale (solar spectroheliograph, Mount Wilson)",
+        reference_work="Hydrogen-alpha spectroheliograms (1908), with modern gold false color",
+        mode="toned_mono",
+        # Red-weighted mono, contrast centered on the solar disk tone, amber-to-gold false color.
+        mono_weights=(0.70, 0.25, 0.05),
+        tone_shadow_rgb=(1.35, 0.80, 0.15),
+        tone_mid_rgb=(1.24, 0.93, 0.32),
+        tone_highlight_rgb=(1.00, 0.82, 0.38),
+        contrast=5.0,
+        pivot=0.52,
+        midtone_gamma=1.0,
+        black_floor=0.0,
+        white_ceiling=1.0,
+        optical_note="Gold is a modern display convention; a LUT cannot isolate the 656.28 nm line.",
+    ),
 )
 
 
@@ -1215,6 +1276,30 @@ def filmic_s_curve(
     return black_floor + (white_ceiling - black_floor) * y
 
 
+def smoothstep(lo: float, hi: float, x: np.ndarray) -> np.ndarray:
+    """Cubic smoothstep from 0 at lo to 1 at hi."""
+    t = np.clip((x - lo) / (hi - lo), 0.0, 1.0)
+    return t * t * (3.0 - 2.0 * t)
+
+
+def estimate_infrared(
+    rgb_lin: np.ndarray,
+    weights: tuple[float, float, float],
+    gain: float,
+) -> np.ndarray:
+    """Guess a near-infrared luminance from visible RGB (linear light).
+
+    Visible RGB holds no infrared data. Green and yellow-green pixels are treated as foliage and
+    lifted; everything else keeps the weighted base. Neutral grays are unchanged.
+    """
+    r, g, b = rgb_lin[..., 0], rgb_lin[..., 1], rgb_lin[..., 2]
+    denom = g + 0.015  # tapers the mask to zero in deep shadow
+    mask = smoothstep(0.0, 0.60, (g - 0.5 * r - 0.5 * b) / denom) * smoothstep(0.0, 0.70, (g - b) / denom)
+    base = np.clip(np.tensordot(rgb_lin, np.asarray(weights, dtype=np.float64), axes=([-1], [0])), 0.0, 1.0)
+    leaf = np.maximum(1.0 - np.exp(-gain * g), base)
+    return base + (leaf - base) * mask
+
+
 def build_lattice(size: int) -> np.ndarray:
     """Build a 3D RGB lattice in Adobe .cube canonical order (R fastest, G middle, B slowest)."""
     grid = np.linspace(0.0, 1.0, size, dtype=np.float64)
@@ -1232,7 +1317,10 @@ def evaluate_profile(spec: DPProfileSpec) -> np.ndarray:
         weights = np.asarray(spec.mono_weights, dtype=np.float64)
         if not np.isclose(weights.sum(), 1.0, atol=1e-6):
             raise ValueError(f"{spec.slug}: mono_weights must sum to 1.0, got {weights.sum()}")
-        y_lin = np.tensordot(rgb_lin, weights, axes=([-1], [0]))
+        if spec.ir_gain > 0.0:
+            y_lin = estimate_infrared(rgb_lin, spec.mono_weights, spec.ir_gain)
+        else:
+            y_lin = np.tensordot(rgb_lin, weights, axes=([-1], [0]))
         y_srgb = linear_to_srgb(y_lin)
         y_curved = filmic_s_curve(
             y_srgb,
@@ -1344,6 +1432,25 @@ def evaluate_profile(spec: DPProfileSpec) -> np.ndarray:
             out
             + shadow_w * np.asarray(spec.split_shadow_rgb, dtype=np.float64)
             + highlight_w * np.asarray(spec.split_highlight_rgb, dtype=np.float64)
+        )
+        return np.clip(out, 0.0, 1.0)
+
+    if spec.mode == "false_color":
+        # Color-infrared film layout: infrared -> red, visible red -> green, visible green -> blue.
+        ir = estimate_infrared(rgb_lin, spec.mono_weights, spec.ir_gain)
+        green = np.tensordot(rgb_lin, np.asarray(spec.ir_green_row, dtype=np.float64), axes=([-1], [0]))
+        blue = np.tensordot(rgb_lin, np.asarray(spec.ir_blue_row, dtype=np.float64), axes=([-1], [0]))
+        shifted = np.stack([ir, green, blue], axis=-1)
+        rec709 = np.array([0.2126, 0.7152, 0.0722], dtype=np.float64)
+        y_lin = np.tensordot(shifted, rec709, axes=([-1], [0]))[..., np.newaxis]
+        shifted = np.clip(y_lin + spec.saturation * (shifted - y_lin), 0.0, 1.0)
+        out = filmic_s_curve(
+            linear_to_srgb(shifted),
+            contrast=spec.contrast,
+            pivot=spec.pivot,
+            midtone_gamma=spec.midtone_gamma,
+            black_floor=spec.black_floor,
+            white_ceiling=spec.white_ceiling,
         )
         return np.clip(out, 0.0, 1.0)
 
@@ -1564,6 +1671,17 @@ def verify_cube(path: Path, expected_spec: DPProfileSpec | None = None) -> tuple
                     "R-fastest 3D axis-order check failed: pure RGB primaries are channel-swapped "
                     f"(R->{pure_r.round(4).tolist()}, G->{pure_g.round(4).tolist()}, B->{pure_b.round(4).tolist()})"
                 )
+        elif expected_spec is not None and expected_spec.mode == "false_color":
+            # Expected color-infrared layout: green (foliage) -> red-dominant, blue -> blue-dominant,
+            # red -> yellow (red and green both well above blue). Neutrals must stay neutral.
+            if not (
+                pure_g[0] > pure_g[1] + 0.05
+                and pure_b[2] > pure_b[0] + 0.05
+                and min(pure_r[0], pure_r[1]) > pure_r[2] + 0.05
+            ):
+                errors.append("False-color channel layout is wrong or axes are swapped")
+            if float(np.max(np.abs(neutral - neutral[:, 0:1]))) > 1e-5:
+                errors.append("False-color profile tints neutral grays")
 
         meta.update(
             {
