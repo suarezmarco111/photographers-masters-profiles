@@ -1,6 +1,6 @@
 # Photographers & Masters Profiles
 
-**Version:** `v1.5.0` ([`CHANGELOG.md`](CHANGELOG.md))
+**Version:** `v1.6.0` ([`CHANGELOG.md`](CHANGELOG.md))
 
 Desktop-first, camera-literate catalog of **54 monographs** covering foundational photographers, cinematographers, and scientific imaging pioneers (**55 Lightroom `.xmp` Enhanced Profiles** and **65-point `.cube` 3D LUTs**, build- and round-trip-verified) spanning **1826–2023**. The 55th profile is `Figueroa — Scope Translation` (listed as `01c` in [`INDEX.md`](INDEX.md)), a color-translation companion study to Gabriel Figueroa's monochrome `01`.
 
@@ -33,7 +33,7 @@ See all 8 photo comparisons (two each from Parts I–IV), the programmatic color
 
 ## Quick Import into Adobe Lightroom
 
-1. Download `Masters_Lightroom_Profiles.zip` from the latest [GitHub Release](https://github.com/suarezmarco111/photographers-masters-profiles/releases) (or generate it locally with `scripts/build_xmp.py --build --verify --zip`), or import the `.xmp` files directly from [`lightroom-xmp/`](lightroom-xmp/).
+1. Download `Masters_Lightroom_Profiles.zip` from the latest [GitHub Release](https://github.com/suarezmarco111/photographers-masters-profiles/releases) (or generate it locally with `scripts/build_xmp.py --build --verify --zip`) and unzip it, or import the `.xmp` files directly from [`lightroom-xmp/`](lightroom-xmp/).
 2. In **Lightroom Classic** (**Develop** module): **File → Import Develop Profiles and Presets…**
    In **Lightroom (Cloud / Desktop)**: **File → Import Profiles & Presets…**
 3. Open the **Profile Browser** (**Edit (`E`) → Profile → Browse**) to find all five groups:
@@ -42,6 +42,8 @@ See all 8 photo comparisons (two each from Parts I–IV), the programmatic color
    - **Masters — Street & Reportage**
    - **Masters — Anamorphic & CinemaScope**
    - **Masters — Beyond the Visible**
+
+Some names end in `v2`: that is the current version. If you are updating, or Lightroom says a file "has already been imported", see [what to expect](lightroom-xmp/README.md#installing-or-updating-what-to-expect) and the [known Lightroom limitations](lightroom-xmp/README.md#known-lightroom-limitations).
 
 Full import and technical notes live in [`lightroom-xmp/README.md`](lightroom-xmp/README.md).
 

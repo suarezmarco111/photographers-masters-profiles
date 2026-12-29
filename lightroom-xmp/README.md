@@ -25,14 +25,46 @@ Ready-to-import Lightroom Enhanced Profiles (`crs:PresetType="Look"`) compiled d
 ### Lightroom (Cloud / Desktop)
 1. Open **Adobe Lightroom**.
 2. In the top menu bar, click **File → Import Profiles & Presets…**.
-3. Select `Masters_Lightroom_Profiles.zip` (from [GitHub Releases](https://github.com/suarezmarco111/photographers-masters-profiles/releases) or built locally) and click **Import**.
+3. Download `Masters_Lightroom_Profiles.zip` from [GitHub Releases](https://github.com/suarezmarco111/photographers-masters-profiles/releases) and unzip it first. Select all the `.xmp` files (`Cmd+A` on Mac, `Ctrl+A` on Windows) and click **Import**.
 4. Open any photo → press **`E`** (**Edit** panel) → **Profile** → **Browse** (4-square icon) to view all five groups *(profiles do not appear in the Presets panel)*.
 
 ---
 
-## Updating Profiles You Already Imported
+## Installing or Updating: What to Expect
 
-Lightroom keeps the copy it already has when a new file uses the same ID. Profiles that change therefore get a new ID and a version in their name, such as `v2`. Import the new files, then choose the `v2` entries. The old entries stay in the list, and photos already edited with them do not change.
+You don't need Terminal, Python or the scripts below for any of this.
+
+- **First install:** import the files as described above. Some names end in `v2`. That is the current version, not a missing first part.
+- **Updating from v1.5.0 or earlier:** import the new files the same way. The 26 black-and-white and toned profiles arrive as new `v2` entries. Use those and ignore the older entries with the same name.
+- **"This file has already been imported":** Lightroom already has that exact file. Click **OK**. Any new profiles in the same import are still added.
+- **A profile is missing:** quit and reopen Lightroom, and look in the Profile Browser, not the Presets panel.
+
+| Where | Status |
+| :--- | :--- |
+| Lightroom 10.1 on Mac | Install and update checked by hand for the full set; rendering checked with Solarization |
+| Lightroom Classic, Lightroom on Windows, mobile | Not tested yet. Reports are welcome in [GitHub Issues](https://github.com/suarezmarco111/photographers-masters-profiles/issues) |
+
+---
+
+## Known Lightroom Limitations
+
+Seen while testing these profiles in Lightroom 10.1 on a Mac in December 2026. Other versions may behave differently.
+
+| What Lightroom does | What we do about it |
+| :--- | :--- |
+| When a changed profile keeps its ID, Lightroom stores both copies but went on using the older one, with no warning. | Every changed profile gets a new ID. |
+| The Profile Browser shows only a name: no version, date or ID. | Changed profiles carry `v2` in their name. |
+| Long names are cut off in the list, which can hide the `v2`. | In our tests the older entry came first and `v2` second. |
+| "This file has already been imported" doesn't say which version is in use. | `lightroom_check.py` lists every stored copy and its version. |
+| We found no way to delete an imported profile inside the app. [Other users report the same](https://community.adobe.com/questions-680/how-can-i-delete-custom-profiles-from-lightroom-cc-911289). | `lightroom_retire.py` moves old versions to a backup folder, with undo. |
+
+None of this affects a first install. If you know a better way, please open a [GitHub Issue](https://github.com/suarezmarco111/photographers-masters-profiles/issues).
+
+---
+
+## For Developers: Checking, Updating and Cleaning Up
+
+Lightroom keeps the copy it already has when a new file uses the same ID. Profiles that change therefore get a new ID and a version in their name, such as `v2`. Import the new files, then choose the `v2` entries. The old entries stay in the list until you move them out (see below).
 
 `scripts/lightroom_check.py` helps with updates and testing on macOS. It only reads Lightroom's library:
 
@@ -42,6 +74,16 @@ Lightroom keeps the copy it already has when a new file uses the same ID. Profil
 .venv/bin/python scripts/lightroom_check.py test-copy Adams_MoonriseHernandez_1941
 .venv/bin/python scripts/lightroom_check.py compare original.jpg export.tif
 ```
+
+To move old versions out of the list, quit Lightroom and run:
+
+```bash
+.venv/bin/python scripts/lightroom_retire.py list            # preview, changes nothing
+.venv/bin/python scripts/lightroom_retire.py move            # move old versions to a backup folder in Documents
+.venv/bin/python scripts/lightroom_retire.py undo FOLDER     # put them back
+```
+
+It only moves a version whose replacement is installed. This works on files Adobe does not document, and was tried with Lightroom 10.1 on one Mac, so keep the backup folder until you have checked photos edited with the old versions.
 
 `compare` needs Pillow (`.venv/bin/python -m pip install pillow`) and an uncropped export with all metadata and no other edits.
 
