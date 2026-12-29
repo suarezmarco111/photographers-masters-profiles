@@ -1,6 +1,6 @@
 # Photographers & Masters Profiles
 
-**Version:** `v1.6.0` ([`CHANGELOG.md`](CHANGELOG.md))
+**Version:** `v1.6.1` ([`CHANGELOG.md`](CHANGELOG.md))
 
 Desktop-first, camera-literate catalog of **54 monographs** covering foundational photographers, cinematographers, and scientific imaging pioneers (**55 Lightroom `.xmp` Enhanced Profiles** and **65-point `.cube` 3D LUTs**, build- and round-trip-verified) spanning **1826–2023**. The 55th profile is `Figueroa — Scope Translation` (listed as `01c` in [`INDEX.md`](INDEX.md)), a color-translation companion study to Gabriel Figueroa's monochrome `01`.
 

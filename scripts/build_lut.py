@@ -75,6 +75,13 @@ class DPProfileSpec:
     # false_color only: linear-light rows for the green and blue outputs (red output = estimated infrared)
     ir_green_row: tuple[float, float, float] = (0.85, 0.15, 0.0)
     ir_blue_row: tuple[float, float, float] = (0.0, 0.85, 0.15)
+    # color only: palette remap. Warm (red) color is replaced by a color that depends on the red level,
+    # greens/teals and blues by one color each; neutral grays stay neutral (disabled when empty).
+    # Each stop is (red level, output RGB), in display (sRGB-encoded) values. When set, the matrix,
+    # white-balance, flash, sky, bleach-bypass and split-tone parameters are not used.
+    palette_warm_stops: tuple[tuple[float, tuple[float, float, float]], ...] = ()
+    palette_teal_rgb: tuple[float, float, float] = (0.0, 1.0, 1.0)
+    palette_blue_rgb: tuple[float, float, float] = (0.0, 0.0, 1.0)
     optical_note: str = ""
 
 
@@ -1244,12 +1251,17 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         dp_credit="Jeff Hester & Paul Scowen (Hubble WFPC2; sulfur/hydrogen/oxygen narrowband palette)",
         reference_work="Eagle Nebula (M16), Hubble Space Telescope (1995)",
         mode="color",
-        # Broadband look-alike of the SHO palette: reds -> gold, greens/teals -> blue, neutrals unchanged.
-        color_matrix=(
-            (0.88, 0.12, 0.00),
-            (0.40, 0.40, 0.20),
-            (-0.06, 0.53, 0.53),
+        # Broadband look-alike of a processed SHO image. Faint reds -> olive, mid reds -> gold,
+        # bright reds -> peach, greens/teals -> muted teal-blue. Neutrals unchanged.
+        palette_warm_stops=(
+            (0.00, (0.62, 0.56, 0.16)),
+            (0.30, (0.74, 0.60, 0.16)),
+            (0.55, (0.98, 0.66, 0.22)),
+            (0.80, (1.00, 0.66, 0.40)),
+            (1.00, (1.00, 0.74, 0.52)),
         ),
+        palette_teal_rgb=(0.12, 0.52, 0.66),
+        palette_blue_rgb=(0.34, 0.62, 0.95),
         saturation=1.12,
         contrast=2.6,
         pivot=0.43,
@@ -1301,6 +1313,46 @@ def smoothstep(lo: float, hi: float, x: np.ndarray) -> np.ndarray:
     """Cubic smoothstep from 0 at lo to 1 at hi."""
     t = np.clip((x - lo) / (hi - lo), 0.0, 1.0)
     return t * t * (3.0 - 2.0 * t)
+
+
+def monotone_interp(x: np.ndarray, xs: np.ndarray, ys: np.ndarray) -> np.ndarray:
+    """Smooth monotone cubic (Fritsch-Carlson/PCHIP) interpolation without overshoot; ys is (n, k)."""
+    h = np.diff(xs)[:, np.newaxis]
+    d = np.diff(ys, axis=0) / h
+    m = np.zeros_like(ys)
+    w1, w2 = 2.0 * h[1:] + h[:-1], h[1:] + 2.0 * h[:-1]
+    same = d[:-1] * d[1:] > 0.0
+    safe0, safe1 = np.where(same, d[:-1], 1.0), np.where(same, d[1:], 1.0)
+    m[1:-1] = np.where(same, (w1 + w2) / (w1 / safe0 + w2 / safe1), 0.0)
+    for end, d0, d1, h0, h1 in ((0, d[0], d[1], h[0], h[1]), (-1, d[-1], d[-2], h[-1], h[-2])):
+        e = ((2.0 * h0 + h1) * d0 - h0 * d1) / (h0 + h1)
+        e = np.where(np.sign(e) != np.sign(d0), 0.0, e)
+        m[end] = np.where((np.sign(d0) != np.sign(d1)) & (np.abs(e) > 3.0 * np.abs(d0)), 3.0 * d0, e)
+    i = np.clip(np.searchsorted(xs, x, side="right") - 1, 0, len(xs) - 2)
+    hi = h[i]
+    t = ((x - xs[i]) / hi[..., 0])[..., np.newaxis]
+    return (
+        (1.0 + 2.0 * t) * (1.0 - t) ** 2 * ys[i]
+        + t * (1.0 - t) ** 2 * hi * m[i]
+        + t**2 * (3.0 - 2.0 * t) * ys[i + 1]
+        + t**2 * (t - 1.0) * hi * m[i + 1]
+    )
+
+
+def remap_palette(rgb: np.ndarray, spec: DPProfileSpec) -> np.ndarray:
+    """Split each display-RGB color into gray + warm or cool color, and recolor only the color part."""
+    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    cool_mean = (g + b) / 2.0
+    gray = np.minimum(r, cool_mean)[..., np.newaxis]
+    warm = np.clip(r - cool_mean, 0.0, None)[..., np.newaxis]
+    cool = np.clip(cool_mean - r, 0.0, None)[..., np.newaxis]
+    levels = np.array([stop[0] for stop in spec.palette_warm_stops], dtype=np.float64)
+    colors = np.array([stop[1] for stop in spec.palette_warm_stops], dtype=np.float64)
+    blueness = smoothstep(-0.05, 0.35, b - g)[..., np.newaxis]  # keeps blue stars blue
+    cool_color = (1.0 - blueness) * np.asarray(spec.palette_teal_rgb) + blueness * np.asarray(spec.palette_blue_rgb)
+    out = gray + spec.saturation * (warm * monotone_interp(r, levels, colors) + cool * cool_color)
+    # Scale down instead of clipping, so bright colors keep their hue.
+    return out / np.maximum(out.max(axis=-1, keepdims=True), 1.0)
 
 
 def estimate_infrared(
@@ -1369,6 +1421,17 @@ def evaluate_profile(spec: DPProfileSpec) -> np.ndarray:
         h_tint = np.asarray(spec.tone_highlight_rgb, dtype=np.float64)
         tint = ((1.0 - t) ** 2) * s_tint + 2.0 * t * (1.0 - t) * m_tint + (t ** 2) * h_tint
         return np.clip(t * tint, 0.0, 1.0)
+
+    if spec.mode == "color" and spec.palette_warm_stops:
+        out = filmic_s_curve(
+            remap_palette(rgb, spec),
+            contrast=spec.contrast,
+            pivot=spec.pivot,
+            midtone_gamma=spec.midtone_gamma,
+            black_floor=spec.black_floor,
+            white_ceiling=spec.white_ceiling,
+        )
+        return np.clip(out, 0.0, 1.0)
 
     if spec.mode == "color":
         # 0a. Physical pre-flashing (uniform linear base exposure before tone curve).

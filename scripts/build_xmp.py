@@ -6,7 +6,7 @@ Implements the Adobe DNG SDK `dng_big_table` / `dng_rgb_table` binary format:
 - 16-bit unsigned mod-65536 delta encoding relative to the 32-point identity lattice
 - Little-endian binary stream: <4I header (1, 1, 3, size) + body (R-slowest, G-middle, B-fastest)
   + <3I footer (primaries=0 [sRGB], gamma=1 [sRGB], gamut=0 [clip]) + <2d amount range
-  (0.0, 2.0) for color modes, (0.0, 1.0) for mono and toned_mono
+  (0.0, 2.0) for color modes, (0.0, 1.0) for mono, toned_mono and palette-remap looks
 - Uncompressed stream MD5 fingerprint (`crs:RGBTable` / `crs:Table_<MD5>`)
 - Prefix <I uncompressed byte length + zlib stream, encoded with Adobe's 85-char XML-safe alphabet
 - Camera-agnostic (`crs:CameraModelRestriction=""`), `crs:ConvertToGrayscale="False"` so spectral
@@ -58,6 +58,10 @@ MONO_MODES = ("mono", "toned_mono")
 # therefore needs a new revision, which gives it a new UUID and a visible "v2" in its name.
 # Revision 2: Amount limited to 100% (all black-and-white looks).
 MONO_REVISION = 2
+# Other profiles whose table changed after their first release, keyed by slug.
+REVISIONS: dict[str, int] = {
+    "hester-scowen-pillars-of-creation-1995": 2,  # new peach, gold and olive palette
+}
 
 GROUP_ORIGINS = "Masters — Origins of Photography"
 GROUP_DARKROOM = "Masters — Darkroom, Landscape & Cibachrome"
@@ -306,7 +310,7 @@ def xmp_filename_for_spec(spec: build_lut.DPProfileSpec) -> str:
 
 def revision_for_spec(spec: build_lut.DPProfileSpec) -> int:
     """Lightroom revision of a profile. Raise it whenever the profile's table changes."""
-    return MONO_REVISION if spec.mode in MONO_MODES else 1
+    return REVISIONS.get(spec.slug, MONO_REVISION if spec.mode in MONO_MODES else 1)
 
 
 def deterministic_uuid_for_spec(spec: build_lut.DPProfileSpec, revision: int | None = None) -> str:
@@ -340,8 +344,11 @@ def evaluate_spec_rgb_order(spec: build_lut.DPProfileSpec, size: int = DEFAULT_X
 
 
 def max_amount_for_spec(spec: build_lut.DPProfileSpec) -> float:
-    """Upper limit of Lightroom's profile Amount: 1.0 for black-and-white looks, otherwise 2.0."""
-    return AMOUNT_MAX_MONO if spec.mode in MONO_MODES else AMOUNT_MAX
+    """Upper limit of Lightroom's profile Amount: 1.0 for black-and-white and palette-remap looks, else 2.0.
+
+    A palette remap replaces colors, so going past 100% overshoots (red turns gold, then green).
+    """
+    return AMOUNT_MAX_MONO if spec.mode in MONO_MODES or spec.palette_warm_stops else AMOUNT_MAX
 
 
 def write_xmp(spec: build_lut.DPProfileSpec, out_dir: Path = XMP_DIR, size: int = DEFAULT_XMP_LUT_SIZE) -> Path:

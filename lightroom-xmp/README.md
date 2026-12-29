@@ -36,6 +36,7 @@ You don't need Terminal, Python or the scripts below for any of this.
 
 - **First install:** import the files as described above. Some names end in `v2`. That is the current version, not a missing first part.
 - **Updating from v1.5.0 or earlier:** import the new files the same way. The 26 black-and-white and toned profiles arrive as new `v2` entries. Use those and ignore the older entries with the same name.
+- **Updating from v1.6.0:** only `Hester & Scowen — Pillars of Creation (1995)` changed. Import `HesterScowen_PillarsOfCreation_1995.xmp` and use the new `v2` entry.
 - **"This file has already been imported":** Lightroom already has that exact file. Click **OK**. Any new profiles in the same import are still added.
 - **A profile is missing:** quit and reopen Lightroom, and look in the Profile Browser, not the Presets panel.
 
