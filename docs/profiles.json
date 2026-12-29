@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "lut_size": 33,
   "strip_width": 1089,
   "strip_height": 33,
@@ -2839,8 +2839,8 @@
           "name": "Hester & Scowen — Pillars of Creation (1995)",
           "attribution": "Jeff Hester & Paul Scowen *(Hubble WFPC2; simulated SHO narrowband palette)*",
           "mode": "Color (SHO)",
-          "strength": 5.1,
-          "strength_label": "subtle",
+          "strength": 10.9,
+          "strength_label": "moderate",
           "lut_png": "luts/hester-scowen-pillars-of-creation-1995.png",
           "cube_file": "luts/HesterScowen_PillarsOfCreation_1995_65pt.cube",
           "monograph_path": "monographs/54-hester-scowen-pillars-of-creation-1995.md",
@@ -2866,15 +2866,15 @@
               },
               {
                 "label": "Lighting & Exposure",
-                "text": "Best on broadband color images of emission nebulae with a neutral dark sky background. On daylight photographs the effect is mild, and green foliage turns grayish."
+                "text": "Best on broadband color images of emission nebulae with a neutral dark sky background. Black-and-white frames do not change color. On daylight photographs reds turn peach or gold and green foliage turns nearly gray."
               },
               {
                 "label": "Optical Translation Caveat",
-                "text": "Stated plainly: **this is a look, not SHO data.** Singly ionized sulfur (`[S II]`) and hydrogen-alpha (`Hα`) both record as red in a broadband RGB camera, so **no LUT can separate them**. Instead, this profile maps broadband reds to gold and greens and teals to blue while keeping neutral grays strictly neutral (`saturation = 1.12`, `contrast = 2.6`, `pivot = 0.43`). It has not been tested on oxygen-rich nebulae."
+                "text": "Stated plainly: **this is a look, not SHO data.** Singly ionized sulfur (`[S II]`) and hydrogen-alpha (`Hα`) both record as red in a broadband RGB camera, so **no LUT can separate them**. Instead, this profile recolors broadband red by brightness: faint red becomes olive, mid red gold and bright red peach. Greens and teals become a muted teal-blue, and neutral grays stay strictly neutral (`saturation = 1.12`, `contrast = 2.6`, `pivot = 0.43`). The colors follow the look of modern amateur SHO processing, not the 1995 Hubble image. The brightness of the red stands in for chemistry it cannot measure. In Lightroom, Amount stops at 100% because higher values push the gold toward green. It has not been tested on oxygen-rich nebulae."
               },
               {
                 "label": "Failure Mode",
-                "text": "Images that are already narrowband SHO composites, images with a strong color-cast background, and terrestrial red subjects such as flowers or signs, which turn gold."
+                "text": "Images that are already narrowband SHO composites, images with a strong color-cast background, and terrestrial red subjects such as flowers or signs, which turn peach or gold."
               }
             ],
             "sources": [

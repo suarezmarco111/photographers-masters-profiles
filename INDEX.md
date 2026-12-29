@@ -1,6 +1,6 @@
 # Photographers & Masters Profiles: Full Catalog
 
-**Version:** `v1.6.0` ([`CHANGELOG.md`](CHANGELOG.md))
+**Version:** `v1.6.1` ([`CHANGELOG.md`](CHANGELOG.md))
 
 Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, **Masters of Cinematography (1919–2023)**, and **Beyond the Visible (1908–2011)** — **54 monographs, 55 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified; the 55th profile is `01c` `Figueroa — Scope Translation`, a color-translation companion study to `01`). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
 

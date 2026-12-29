@@ -2,6 +2,12 @@
 
 All notable changes to **Photographers & Masters Profiles** are documented here.
 
+## v1.6.1 — New Hubble Palette (54 Monographs / 55 Profiles)
+- Redesigned profile #54 `Hester & Scowen — Pillars of Creation (1995)`: faint red now becomes olive, mid red gold and bright red peach, with muted teal-blue for greens and teals. Neutral grays stay neutral. It remains a simulated look, not SHO data.
+- Limited #54's Lightroom Amount to 100%, because higher values push its gold toward green.
+- Gave #54 a new Lightroom ID and `v2` in its Lightroom name, so it installs beside the v1.6.0 version instead of being ignored.
+- The other 54 profiles are unchanged.
+
 ## v1.6.0 — Beyond the Visible & Lightroom Updates (54 Monographs / 55 Profiles)
 - Documented the browser viewer's 4096 px long-edge scaling limit in `README.md` and `docs/index.html`.
 - Added Part V (*Beyond the Visible*, 1908–2011) with three new monographs and profiles (`#51` Wood — Infrared Landscapes 1910, `#52` Mosse — Infra 2011, `#53` Hale — Solar Hydrogen-Alpha 1908), `ir_gain` foliage-lift and `false_color` LUT mode, and Lightroom group `Masters — Beyond the Visible`.
