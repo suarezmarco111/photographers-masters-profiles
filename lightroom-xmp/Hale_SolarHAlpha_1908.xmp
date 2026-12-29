@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="0C1D40ABB7A514E75EF31D9F2430196A"
+   crs:UUID="4B2E2E95EFA30C8363AA9DC56BF6A792"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Hale — Solar Hydrogen-Alpha (1908)</rdf:li>
+     <rdf:li xml:lang="x-default">Hale — Solar Hydrogen-Alpha (1908) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

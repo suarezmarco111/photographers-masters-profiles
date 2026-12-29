@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="4AB7E4375BB4007A3AB46BC459AF80B3"
+   crs:UUID="B9972CAE0FA66021E0CBCC8C5AA0CBA1"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Southworth &amp; Hawes — Boston Skylight Portraits (1850)</rdf:li>
+     <rdf:li xml:lang="x-default">Southworth &amp; Hawes — Boston Skylight Portraits (1850) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

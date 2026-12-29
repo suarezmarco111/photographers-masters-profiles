@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="BE5D5C68ADB797F885F75D544C31CF15"
+   crs:UUID="4E63D5D6ACBE5F3BF4BF71FCB87B17E7"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Daguerre — Boulevard du Temple (1838)</rdf:li>
+     <rdf:li xml:lang="x-default">Daguerre — Boulevard du Temple (1838) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

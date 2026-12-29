@@ -30,6 +30,23 @@ Ready-to-import Lightroom Enhanced Profiles (`crs:PresetType="Look"`) compiled d
 
 ---
 
+## Updating Profiles You Already Imported
+
+Lightroom keeps the copy it already has when a new file uses the same ID. Profiles that change therefore get a new ID and a version in their name, such as `v2`. Import the new files, then choose the `v2` entries. The old entries stay in the list, and photos already edited with them do not change.
+
+`scripts/lightroom_check.py` helps with updates and testing on macOS. It only reads Lightroom's library:
+
+```bash
+.venv/bin/python scripts/lightroom_check.py check        # what Lightroom has, compared with this repository
+.venv/bin/python scripts/lightroom_check.py stage        # copy only the files you need to import to a new folder
+.venv/bin/python scripts/lightroom_check.py test-copy Adams_MoonriseHernandez_1941
+.venv/bin/python scripts/lightroom_check.py compare original.jpg export.tif
+```
+
+`compare` needs Pillow (`.venv/bin/python -m pip install pillow`) and an uncropped export with all metadata and no other edits.
+
+---
+
 ## Rebuilding & Verifying `.xmp` Profiles
 
 Run from the repository root (or any working directory) using the repository `.venv`:

@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="4947FE57FDF3C7A1D1CFC83E2614CBBC"
+   crs:UUID="F93F8A3A00266F6BE188E4F7CA30A0C6"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Figueroa — Enamorada (1946)</rdf:li>
+     <rdf:li xml:lang="x-default">Figueroa — Enamorada (1946) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

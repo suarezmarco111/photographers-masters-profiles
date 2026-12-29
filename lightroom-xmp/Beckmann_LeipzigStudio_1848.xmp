@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="9206C802E109BA27FCC6AF8A2C9F8AB2"
+   crs:UUID="DA8CC8EF88FB1E127662F0A501D00877"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Beckmann — Leipzig Studio Portraits (1848)</rdf:li>
+     <rdf:li xml:lang="x-default">Beckmann — Leipzig Studio Portraits (1848) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

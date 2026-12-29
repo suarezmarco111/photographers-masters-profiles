@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="0220190685A47E879394D58F7883737E"
+   crs:UUID="BAA5C67D0ECBE1F0BCA80634B7BD81E3"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Cartier-Bresson — Gare Saint-Lazare (1932)</rdf:li>
+     <rdf:li xml:lang="x-default">Cartier-Bresson — Gare Saint-Lazare (1932) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="04D3CCCBA56CB8B7E2E7213A97A64579"
+   crs:UUID="EACC97E7A7A4FA2D9179DC73E4B60D27"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Atkins — British Algae Cyanotype (1843)</rdf:li>
+     <rdf:li xml:lang="x-default">Atkins — British Algae Cyanotype (1843) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

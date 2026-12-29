@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="268A303A709263790AB259B10BC86249"
+   crs:UUID="D29E11CD30511C5F24CFECF4D6B2E872"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Stieglitz — Winter, Fifth Avenue (1893)</rdf:li>
+     <rdf:li xml:lang="x-default">Stieglitz — Winter, Fifth Avenue (1893) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

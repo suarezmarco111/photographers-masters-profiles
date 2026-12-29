@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="100C0BF2E2D0915A5CB7E0B6B5E1A7C8"
+   crs:UUID="8D528538664A05E4B015DFE1D33B3F7F"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Adams — Moonrise, Hernandez (1941)</rdf:li>
+     <rdf:li xml:lang="x-default">Adams — Moonrise, Hernandez (1941) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="B44CEAA3BFE374A729E76C882F128731"
+   crs:UUID="E5C8059D90CD153E19AF8968E53A541A"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Man Ray &amp; Lee Miller — Solarization (c. 1930)</rdf:li>
+     <rdf:li xml:lang="x-default">Man Ray &amp; Lee Miller — Solarization (c. 1930) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

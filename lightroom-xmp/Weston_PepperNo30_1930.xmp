@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="EE4AF61149CAFD2B1CB6C70FE7ACD92B"
+   crs:UUID="8E032AFA3C4DB7C9DC21D05DFB898EEC"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Weston — Pepper No. 30 (1930)</rdf:li>
+     <rdf:li xml:lang="x-default">Weston — Pepper No. 30 (1930) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

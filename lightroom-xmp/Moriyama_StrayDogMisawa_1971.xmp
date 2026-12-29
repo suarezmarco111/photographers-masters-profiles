@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="22B457A334D59F83C2E15E34E3DB9E37"
+   crs:UUID="C844081E0FAAB11559478CF908FF9C43"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Moriyama — Stray Dog, Misawa (1971)</rdf:li>
+     <rdf:li xml:lang="x-default">Moriyama — Stray Dog, Misawa (1971) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="41792D54972DBC2A4B7F955989477EC5"
+   crs:UUID="5E8F75422E96B9355701F7AAAB9EE30E"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Watkins — Yosemite Valley (1866)</rdf:li>
+     <rdf:li xml:lang="x-default">Watkins — Yosemite Valley (1866) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

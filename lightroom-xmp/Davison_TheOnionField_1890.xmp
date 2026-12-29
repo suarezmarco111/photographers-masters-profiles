@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="7D2C6FC98AC3B90510DBFAB3C9089FA3"
+   crs:UUID="1ED61D33B360A0EB61730EC6EDE074AC"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Davison — The Onion Field (1890)</rdf:li>
+     <rdf:li xml:lang="x-default">Davison — The Onion Field (1890) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

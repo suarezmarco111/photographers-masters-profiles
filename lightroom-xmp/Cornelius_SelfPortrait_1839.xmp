@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="B558CFA0BA1109EF4F0B5305261E1073"
+   crs:UUID="84061AFDFFFD3621E26956969A88C790"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Cornelius — Self-Portrait (1839)</rdf:li>
+     <rdf:li xml:lang="x-default">Cornelius — Self-Portrait (1839) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

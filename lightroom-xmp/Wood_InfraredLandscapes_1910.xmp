@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Look"
    crs:Cluster=""
-   crs:UUID="7B8E9A64C229C67DFDA81D8C9D71DD44"
+   crs:UUID="ED935D1B0E438C8821307C4100B31019"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="False"
@@ -24,7 +24,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Wood — Infrared Landscapes (1910)</rdf:li>
+     <rdf:li xml:lang="x-default">Wood — Infrared Landscapes (1910) v2</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>

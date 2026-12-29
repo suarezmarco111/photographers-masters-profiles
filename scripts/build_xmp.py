@@ -54,6 +54,10 @@ AMOUNT_MAX = 2.0
 # own color back inverted (a red sign turns teal), so those modes stop at 100%.
 AMOUNT_MAX_MONO = 1.0
 MONO_MODES = ("mono", "toned_mono")
+# Lightroom keeps using the copy it already has when a new file reuses its UUID. A changed profile
+# therefore needs a new revision, which gives it a new UUID and a visible "v2" in its name.
+# Revision 2: Amount limited to 100% (all black-and-white looks).
+MONO_REVISION = 2
 
 GROUP_ORIGINS = "Masters — Origins of Photography"
 GROUP_DARKROOM = "Masters — Darkroom, Landscape & Cibachrome"
@@ -300,9 +304,31 @@ def xmp_filename_for_spec(spec: build_lut.DPProfileSpec) -> str:
     return f"{stem}.xmp"
 
 
-def deterministic_uuid_for_spec(spec: build_lut.DPProfileSpec) -> str:
-    """Generate a deterministic 32-char uppercase hex UUID (no hyphens) per profile slug."""
-    return hashlib.md5(f"masters-profiles-xmp/{spec.slug}".encode("utf-8")).hexdigest().upper()
+def revision_for_spec(spec: build_lut.DPProfileSpec) -> int:
+    """Lightroom revision of a profile. Raise it whenever the profile's table changes."""
+    return MONO_REVISION if spec.mode in MONO_MODES else 1
+
+
+def deterministic_uuid_for_spec(spec: build_lut.DPProfileSpec, revision: int | None = None) -> str:
+    """Generate a deterministic 32-char uppercase hex UUID (no hyphens) per profile slug and revision."""
+    revision = revision or revision_for_spec(spec)
+    suffix = "" if revision == 1 else f"/v{revision}"
+    return hashlib.md5(f"masters-profiles-xmp/{spec.slug}{suffix}".encode("utf-8")).hexdigest().upper()
+
+
+def lightroom_name_for_spec(spec: build_lut.DPProfileSpec) -> str:
+    """Name shown in Lightroom, with the revision when it is not the first."""
+    revision = revision_for_spec(spec)
+    return spec.title if revision == 1 else f"{spec.title} v{revision}"
+
+
+def retired_uuids() -> set[str]:
+    """UUIDs of earlier revisions, which may still be stored in Lightroom."""
+    return {
+        deterministic_uuid_for_spec(spec, old)
+        for spec in build_lut.PROFILE_SPECS
+        for old in range(1, revision_for_spec(spec))
+    }
 
 
 def evaluate_spec_rgb_order(spec: build_lut.DPProfileSpec, size: int = DEFAULT_XMP_LUT_SIZE) -> np.ndarray:
@@ -333,7 +359,7 @@ def write_xmp(spec: build_lut.DPProfileSpec, out_dir: Path = XMP_DIR, size: int 
         uuid=deterministic_uuid_for_spec(spec),
         md5=md5_hex,
         table=encoded,
-        name=xml_escape(spec.title),
+        name=xml_escape(lightroom_name_for_spec(spec)),
         sort_name=xml_escape(sort_name),
         group=xml_escape(group),
         description=xml_escape(description),
@@ -382,6 +408,8 @@ def verify_xmp(
         errors.append(f"PresetType must be 'Look', got {preset_type!r}")
     if len(uuid_val) != 32 or not all(c in "0123456789ABCDEF" for c in uuid_val):
         errors.append(f"UUID must be 32 uppercase hex chars, got {uuid_val!r}")
+    elif uuid_val != deterministic_uuid_for_spec(spec):
+        errors.append(f"UUID does not match revision {revision_for_spec(spec)} of {spec.slug}")
     if conv_gray != "False":
         errors.append(f"ConvertToGrayscale must be 'False' to preserve spectral LUT weights, got {conv_gray!r}")
     if supp_color != "True":
@@ -480,6 +508,8 @@ def verify_xmp(
 
     name_el = desc.find("crs:Name/rdf:Alt/rdf:li", ns)
     group_el = desc.find("crs:Group/rdf:Alt/rdf:li", ns)
+    if name_el is None or name_el.text != lightroom_name_for_spec(spec):
+        errors.append(f"Name must be {lightroom_name_for_spec(spec)!r}")
     info.update(
         {
             "uuid": uuid_val,
