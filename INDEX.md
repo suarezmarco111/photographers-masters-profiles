@@ -1,15 +1,15 @@
 # Photographers & Masters Profiles: Full Catalog
 
-**Version:** `v1.6.1` ([`CHANGELOG.md`](CHANGELOG.md))
+**Version:** `v1.7.0` ([`CHANGELOG.md`](CHANGELOG.md))
 
-Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, **Masters of Cinematography (1919–2023)**, and **Beyond the Visible (1908–2011)** — **54 monographs, 55 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified; the 55th profile is `01c` `Figueroa — Scope Translation`, a color-translation companion study to `01`). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
+Desktop-first, camera-literate catalog spanning the **Origins of Photography (1826–1907)**, **Darkroom, Landscape & Cibachrome (1866–1995)**, **Street & Reportage (1932–1980)**, **Masters of Cinematography (1919–2023)**, and **Beyond the Visible (1908–2013)** — **55 monographs, 56 Lightroom `.xmp` Enhanced Profiles & 65-point `.cube` LUTs** (build- and round-trip-verified; the extra profile is `01c` `Figueroa — Scope Translation`, a color-translation companion study to `01`). No mobile-first shortcuts, no pixie-dust gimmicks, no baked vignettes inside LUTs.
 
 > **Accuracy note:** In this catalog, **"verified"** means the build and round-trip checks pass (LUT and XMP table values match within 16-bit quantization tolerance)—it does **not** mean a profile matches the original historical process. The **Part I (Origins)** profiles are tonal and color interpretations in the spirit of each process, not reproductions of its spectral response or materials.
 
 ## Naming & Numbering Standard
 - `[Surname] — [Work / Year]`
 - Optical/format tags (e.g., `Sirui 1.33x`, `Scope 2.39`, `Whole-Plate Daguerreotype`) live in monographs and sidecar metadata.
-- **Catalog IDs (`01`–`54`, plus `01c`):** IDs are permanent accession numbers assigned as entries were added so filenames and links never break. Within Part I, rows are ordered chronologically by reference year (so `43` sits between `26` and `27`); in Part IV, `01c` sits directly beneath `01` as its color-study companion.
+- **Catalog IDs (`01`–`55`, plus `01c`):** IDs are permanent accession numbers assigned as entries were added so filenames and links never break. Within Part I, rows are ordered chronologically by reference year (so `43` sits between `26` and `27`); in Part IV, `01c` sits directly beneath `01` as its color-study companion.
 
 ## Part I — Origins of Photography (1826–1907)
 
@@ -88,9 +88,9 @@ European 35mm Leica reportage, Japanese *Provoke* (*Are-Bure-Boke*) pushed high-
 | **41** | `Pope — The Matrix (1999)` | Bill Pope | Color | [`monographs/41-pope-the-matrix-1999.md`](monographs/41-pope-the-matrix-1999.md) | `luts/Pope_TheMatrix_1999_65pt.cube` |
 | **42** | `Miranda — Tron: Legacy (2010)` | Claudio Miranda | Color | [`monographs/42-miranda-tron-legacy-2010.md`](monographs/42-miranda-tron-legacy-2010.md) | `luts/Miranda_TronLegacy_2010_65pt.cube` |
 
-## Part V — Beyond the Visible (1908–2011)
+## Part V — Beyond the Visible (1908–2013)
 
-Simulations made from visible-light RGB evoking near-infrared monochrome, color-infrared false color, and narrowband solar hydrogen-alpha imaging—visible RGB holds no infrared or narrowband spectral data.
+Simulations made from visible-light RGB evoking near-infrared monochrome, color-infrared false color, narrowband solar hydrogen-alpha imaging, and Hubble narrowband and infrared composites—visible RGB holds no infrared or narrowband spectral data.
 
 | # | Profile Name | Attribution & Process | Mode | Monograph | 65pt `.cube` LUT |
 | --- | --- | --- | --- | --- | --- |
@@ -98,6 +98,7 @@ Simulations made from visible-light RGB evoking near-infrared monochrome, color-
 | **52** | `Mosse — Infra (2011)` | Richard Mosse *(Kodak Aerochrome color-infrared interpretation)* | Color (Infrared) | [`monographs/52-mosse-infra-2011.md`](monographs/52-mosse-infra-2011.md) | `luts/Mosse_Infra_2011_65pt.cube` |
 | **53** | `Hale — Solar Hydrogen-Alpha (1908)` | George Ellery Hale *(Mount Wilson Hα spectroheliograph; modern gold false color)* | Toned Mono | [`monographs/53-hale-solar-h-alpha-1908.md`](monographs/53-hale-solar-h-alpha-1908.md) | `luts/Hale_SolarHAlpha_1908_65pt.cube` |
 | **54** | `Hester & Scowen — Pillars of Creation (1995)` | Jeff Hester & Paul Scowen *(Hubble WFPC2; simulated SHO narrowband palette)* | Color (SHO) | [`monographs/54-hester-scowen-pillars-of-creation-1995.md`](monographs/54-hester-scowen-pillars-of-creation-1995.md) | `luts/HesterScowen_PillarsOfCreation_1995_65pt.cube` |
+| **55** | `Hubble Heritage — Horsehead IR (2013)` | Hubble Heritage Team *(Hubble WFC3/IR; rust and silver-blue infrared palette)* | Color (Infrared) | [`monographs/55-hubble-heritage-horsehead-infrared-2013.md`](monographs/55-hubble-heritage-horsehead-infrared-2013.md) | `luts/HubbleHeritage_HorseheadInfrared_2013_65pt.cube` |
 
 ## Authoring & Verification
 - Generate & validate all 65pt `.cube` LUTs: `.venv/bin/python scripts/build_lut.py --build --verify`

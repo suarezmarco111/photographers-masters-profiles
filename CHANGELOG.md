@@ -2,6 +2,12 @@
 
 All notable changes to **Photographers & Masters Profiles** are documented here.
 
+## v1.7.0 — Hubble Infrared (55 Monographs / 56 Profiles)
+- Added monograph #55 and profile #55: `Hubble Heritage — Horsehead IR (2013)` in Part V (`Masters — Beyond the Visible`), a rust and silver-blue palette inspired by Hubble's two-filter infrared Horsehead Nebula. It is a color look: visible RGB holds no infrared data, and dust does not become transparent.
+- Its Lightroom Amount stops at 100%, like #54, because higher values push the colors toward green.
+- The LUT and XMP checks now compare a palette look's pure red, green and blue with its own design, because #55 turns bright red into silver-blue on purpose.
+- The existing 55 profiles are unchanged.
+
 ## v1.6.1 — New Hubble Palette (54 Monographs / 55 Profiles)
 - Redesigned profile #54 `Hester & Scowen — Pillars of Creation (1995)`: faint red now becomes olive, mid red gold and bright red peach, with muted teal-blue for greens and teals. Neutral grays stay neutral. It remains a simulated look, not SHO data.
 - Limited #54's Lightroom Amount to 100%, because higher values push its gold toward green.
