@@ -126,11 +126,12 @@ CURATORIAL_META: dict[str, tuple[str, str]] = {
     "cartier-bresson-gare-saint-lazare-1932": (GROUP_STREET, "01 Cartier-Bresson Gare Saint-Lazare 1932"),
     "moriyama-stray-dog-misawa-1971": (GROUP_STREET, "02 Moriyama Stray Dog Misawa 1971"),
     "gruyaert-made-in-belgium-1980": (GROUP_STREET, "03 Gruyaert Made in Belgium 1980"),
-    # Part V — Beyond the Visible (1908–2011)
+    # Part V — Beyond the Visible (1908–2013)
     "wood-infrared-landscapes-1910": (GROUP_BEYOND, "51 Wood Infrared Landscapes 1910"),
     "mosse-infra-2011": (GROUP_BEYOND, "52 Mosse Infra 2011"),
     "hale-solar-h-alpha-1908": (GROUP_BEYOND, "53 Hale Solar H-Alpha 1908"),
     "hester-scowen-pillars-of-creation-1995": (GROUP_BEYOND, "54 Hester Scowen Pillars of Creation 1995"),
+    "hubble-heritage-horsehead-infrared-2013": (GROUP_BEYOND, "55 Hubble Heritage Horsehead Infrared 2013"),
 }
 
 XMP_TEMPLATE = """<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
@@ -498,6 +499,12 @@ def verify_xmp(
             errors.append(f"R/B orientation mismatch: pure_r luma {luma_r:.4f} <= pure_b luma {luma_b:.4f}")
         elif w_b > w_r and not (luma_b > luma_r):
             errors.append(f"R/B orientation mismatch: pure_b luma {luma_b:.4f} <= pure_r luma {luma_r:.4f}")
+    elif spec.palette_warm_stops:
+        # A palette may turn bright red blue on purpose, so compare with the spec's own primaries.
+        if float(np.max(np.abs(np.stack([pure_r, pure_g, pure_b]) - build_lut.palette_primaries(spec)))) > 5e-5:
+            errors.append("R/G/B primary channel swap detected in decoded RGBTable")
+        if float(np.max(np.abs(neutral - neutral[:, 0:1]))) > 5e-5:
+            errors.append("Palette profile tints neutral grays")
     elif spec.mode == "color":
         if not (pure_r[0] > pure_r[2] and pure_b[2] > pure_b[0] and pure_g[1] > pure_g[0]):
             errors.append("R/G/B primary channel swap detected in decoded RGBTable")

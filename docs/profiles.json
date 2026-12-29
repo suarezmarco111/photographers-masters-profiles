@@ -1,10 +1,10 @@
 {
-  "version": "1.6.1",
+  "version": "1.7.0",
   "lut_size": 33,
   "strip_width": 1089,
   "strip_height": 33,
   "default_sample": "sample.jpg",
-  "profile_count": 55,
+  "profile_count": 56,
   "parts": [
     {
       "title": "Part I — Origins of Photography (1826–1907)",
@@ -2675,8 +2675,8 @@
       ]
     },
     {
-      "title": "Part V — Beyond the Visible (1908–2011)",
-      "summary": "Simulations made from visible-light RGB evoking near-infrared monochrome, color-infrared false color, and narrowband solar hydrogen-alpha imaging—visible RGB holds no infrared or narrowband spectral data.",
+      "title": "Part V — Beyond the Visible (1908–2013)",
+      "summary": "Simulations made from visible-light RGB evoking near-infrared monochrome, color-infrared false color, narrowband solar hydrogen-alpha imaging, and Hubble narrowband and infrared composites—visible RGB holds no infrared or narrowband spectral data.",
       "profiles": [
         {
           "id": "51",
@@ -2884,6 +2884,59 @@
               "Wikipedia, *Pillars of Creation* (secondary): https://en.wikipedia.org/wiki/Pillars_of_Creation (supports: summary of the 1995 April 1 WFPC2 composite color assignment: singly ionized sulfur in red, hydrogen in green, doubly ionized oxygen in blue)"
             ],
             "note": "No Hubble Space Telescope photographs are copied into this repository. This broadband LUT interpretation has not been tested on oxygen-rich nebulae."
+          }
+        },
+        {
+          "id": "55",
+          "slug": "hubble-heritage-horsehead-infrared-2013",
+          "name": "Hubble Heritage — Horsehead IR (2013)",
+          "attribution": "Hubble Heritage Team *(Hubble WFC3/IR; rust and silver-blue infrared palette)*",
+          "mode": "Color (Infrared)",
+          "strength": 9.7,
+          "strength_label": "moderate",
+          "lut_png": "luts/hubble-heritage-horsehead-infrared-2013.png",
+          "cube_file": "luts/HubbleHeritage_HorseheadInfrared_2013_65pt.cube",
+          "monograph_path": "monographs/55-hubble-heritage-horsehead-infrared-2013.md",
+          "companion_note": null,
+          "monograph": {
+            "heading": "55 — Hubble Heritage Team (*Horsehead Nebula in Infrared*, 2013)",
+            "fields": [
+              {
+                "label": "Profile Name",
+                "text": "`Hubble Heritage — Horsehead IR (2013)`"
+              },
+              {
+                "label": "Historical Process",
+                "text": "This profile is a tonal and color **interpretation** inspired by a published Hubble image—it implies no endorsement by the Hubble Heritage Team, NASA, ESA, STScI, or AURA. In October and November 2012, the Hubble Heritage Team imaged the Horsehead Nebula (**Barnard 33**) in Orion with the infrared channel of the Hubble Space Telescope's **Wide Field Camera 3 (WFC3/IR)**. The image was released on **April 19, 2013** for the telescope's 23rd anniversary. It combines two broad infrared filters: **F110W** (about `1.1 μm`), shown as **blue/cyan**, and **F160W** (about `1.6 μm`), shown as **red/orange**. Infrared light passes through much of the dust that makes the Horsehead a dark silhouette in visible light, so the nebula appears translucent."
+              },
+              {
+                "label": "Rule Broken",
+                "text": "Set aside the Horsehead's familiar black silhouette against glowing red hydrogen, and gave visible colors to infrared light the eye cannot see."
+              },
+              {
+                "label": "Reference",
+                "text": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA), *Horsehead Nebula* in infrared light, WFC3/IR, Hubble proposal 12812 (observed October 22 – November 7, 2012; released April 19, 2013)."
+              },
+              {
+                "label": "Lighting & Exposure",
+                "text": "Best on broadband color images of red emission nebulae with a neutral dark sky background. Black-and-white frames do not change color. On daylight photographs the effect is a cool, nearly monochrome look: sunlit stone turns pale silver, and green foliage turns dark gray."
+              },
+              {
+                "label": "Optical Translation Caveat",
+                "text": "Stated plainly: **this is a palette, not infrared data.** A visible-light RGB photograph contains no infrared, and **no LUT can make dust transparent**, so a dark Horsehead stays dark. The profile recolors broadband red by brightness: faint red becomes rust, mid red pale copper, and bright red silver-blue. Greens, teals and blues become cool blue, and neutral grays stay strictly neutral (`saturation = 1.05`, `contrast = 2.6`, `pivot = 0.43`). In the Hubble image the two colors come from two infrared filters; here the brightness of the red stands in for them. In Lightroom, Amount stops at 100% because higher values push the colors toward green."
+              },
+              {
+                "label": "Failure Mode",
+                "text": "Images with a strong color-cast background, noisy bright red areas (where grain can alternate between copper and silver-blue), and subjects whose red must stay red, such as flowers, signs or skin."
+              }
+            ],
+            "sources": [
+              "NASA Science, *Compass and Scale Image for Horsehead Nebula*: https://science.nasa.gov/asset/hubble/compass-and-scale-image-for-horsehead-nebula/ (supports: HST WFC3/IR, filters F110W and F160W, their blue/cyan and red/orange color assignment, exposure dates October 22 – November 7, 2012, Hubble Heritage Team, and April 19, 2013 release)",
+              "STScI / MAST, Hubble Heritage *Horsehead* data page: https://archive.stsci.edu/prepds/heritage/horsehead (supports: 23rd anniversary image, WFC3 infrared observations in October/November 2012, broad-band F110W and F160W filters, and proposal 12812)",
+              "ESA/Hubble, *New infrared view of the Horsehead Nebula* (`heic1307a`): https://esahubble.org/images/heic1307a/ (supports: Barnard 33 in Orion, 1.1 μm and 1.6 μm infrared bands, WFC3, and image credit)",
+              "ESA/Hubble photo release `heic1307`: https://esahubble.org/news/heic1307/ (supports: infrared light passing through the dust that normally hides the nebula's inner regions)"
+            ],
+            "note": "No Hubble Space Telescope photographs are copied into this repository."
           }
         }
       ]

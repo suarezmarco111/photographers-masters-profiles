@@ -1270,6 +1270,32 @@ PROFILE_SPECS: tuple[DPProfileSpec, ...] = (
         white_ceiling=0.990,
         optical_note="Simulated SHO palette: broadband RGB cannot separate sulfur from hydrogen emission.",
     ),
+    DPProfileSpec(
+        slug="hubble-heritage-horsehead-infrared-2013",
+        filename="HubbleHeritage_HorseheadInfrared_2013_65pt.cube",
+        title="Hubble Heritage — Horsehead IR (2013)",
+        dp_credit="Hubble Heritage Team (Hubble WFC3/IR; two-filter infrared composite)",
+        reference_work="Horsehead Nebula (Barnard 33), Hubble Space Telescope (2013)",
+        mode="color",
+        # Palette of the published infrared composite. Faint reds -> rust, mid reds -> pale copper,
+        # bright reds -> silver-blue, greens/teals and blues -> cool blue. Neutrals unchanged.
+        palette_warm_stops=(
+            (0.00, (0.70, 0.20, 0.12)),
+            (0.35, (0.78, 0.28, 0.19)),
+            (0.58, (0.86, 0.52, 0.42)),
+            (0.80, (0.80, 0.82, 0.86)),
+            (1.00, (0.80, 0.92, 1.00)),
+        ),
+        palette_teal_rgb=(0.20, 0.62, 0.88),
+        palette_blue_rgb=(0.34, 0.62, 0.95),
+        saturation=1.05,
+        contrast=2.6,
+        pivot=0.43,
+        midtone_gamma=1.0,
+        black_floor=0.010,
+        white_ceiling=0.990,
+        optical_note="Palette study only: visible RGB holds no infrared data and dust stays opaque.",
+    ),
 )
 
 
@@ -1355,6 +1381,24 @@ def remap_palette(rgb: np.ndarray, spec: DPProfileSpec) -> np.ndarray:
     return out / np.maximum(out.max(axis=-1, keepdims=True), 1.0)
 
 
+def evaluate_palette(rgb: np.ndarray, spec: DPProfileSpec) -> np.ndarray:
+    """Palette remap followed by the tone curve, for any array of display RGB colors."""
+    out = filmic_s_curve(
+        remap_palette(rgb, spec),
+        contrast=spec.contrast,
+        pivot=spec.pivot,
+        midtone_gamma=spec.midtone_gamma,
+        black_floor=spec.black_floor,
+        white_ceiling=spec.white_ceiling,
+    )
+    return np.clip(out, 0.0, 1.0)
+
+
+def palette_primaries(spec: DPProfileSpec) -> np.ndarray:
+    """Expected outputs for pure red, green and blue, computed without the 3D lattice."""
+    return evaluate_palette(np.eye(3), spec)
+
+
 def estimate_infrared(
     rgb_lin: np.ndarray,
     weights: tuple[float, float, float],
@@ -1423,15 +1467,7 @@ def evaluate_profile(spec: DPProfileSpec) -> np.ndarray:
         return np.clip(t * tint, 0.0, 1.0)
 
     if spec.mode == "color" and spec.palette_warm_stops:
-        out = filmic_s_curve(
-            remap_palette(rgb, spec),
-            contrast=spec.contrast,
-            pivot=spec.pivot,
-            midtone_gamma=spec.midtone_gamma,
-            black_floor=spec.black_floor,
-            white_ceiling=spec.white_ceiling,
-        )
-        return np.clip(out, 0.0, 1.0)
+        return evaluate_palette(rgb, spec)
 
     if spec.mode == "color":
         # 0a. Physical pre-flashing (uniform linear base exposure before tone curve).
@@ -1749,6 +1785,12 @@ def verify_cube(path: Path, expected_spec: DPProfileSpec | None = None) -> tuple
                     f"Axis-order / filter-weight mismatch: expected pure-blue luma ({luma_b:.4f}) "
                     f"> pure-red luma ({luma_r:.4f})"
                 )
+        elif expected_spec is not None and expected_spec.palette_warm_stops:
+            # A palette may turn bright red blue on purpose, so compare with the spec's own primaries.
+            if float(np.max(np.abs(np.stack([pure_r, pure_g, pure_b]) - palette_primaries(expected_spec)))) > 2e-6:
+                errors.append("R-fastest 3D axis-order check failed: pure RGB primaries do not match the palette")
+            if float(np.max(np.abs(neutral - neutral[:, 0:1]))) > 1.5e-6:
+                errors.append("Palette profile tints neutral grays")
         elif expected_spec is not None and expected_spec.mode == "color":
             if not (pure_r[0] > pure_r[2] and pure_b[2] > pure_b[0] and pure_g[1] > pure_g[0]):
                 errors.append(
